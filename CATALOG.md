@@ -2508,13 +2508,18 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 
 **What it is:** repo · local · Check two subtitle tracks for timing, coverage, pacing and bilingual glossary aliases\.
 
-- **Setup:** Python; use README examples and compare SRT files locally\.
+- **Setup:** Node\.js 20\+; no package installation\. From the repo, run node cuepair\.mjs examples/en\.srt examples/ne\.srt; use your own aligned SRT files locally\.
 - **Access and cost:** Free local MIT source\.
 - **License:** MIT
 - **Suggested model effort:** Suggested: Medium for timing checks; High for language review\.
 - **Limits / check first:** Timing and glossary matching do not establish translation accuracy\.
 - **Tags:** community, local, verified source, Video &amp; captions
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/cuepair>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/cuepair>) · [Source 2](<https://github.com/itsdways/cuepair#readme>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT\-licensed local CLI; no additional dependencies, accounts or uploads\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/cuepair#readme>)
+- Offline use: **yes** · After obtaining the repo and Node\.js, the CLI reads local SRT files and reports locally; no dependencies or account required\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/cuepair#readme>)
 
 ### [faster\-whisper](<https://github.com/systran/faster-whisper>)
 
@@ -4449,13 +4454,19 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 
 **What it is:** repo · local · Check whether PDF text is searchable; spot scanned\-only and mixed\-text pages; use Nepali Unicode checks\.
 
-- **Setup:** Python; follow README; optional PyMuPDF and local browser interface\.
+- **Setup:** Python 3\.10\+ virtual environment; install requirements\.txt to build and verify fixtures\. For the local searchability checker install requirements\-nepali\.txt, then run python searchability\_server\.py or python check\_searchability\.py file\.pdf\.
 - **Access and cost:** Free local MIT source; dependencies retain licenses\.
 - **License:** MIT
 - **Suggested model effort:** Suggested: Medium for routing pages; High for difficult OCR/Unicode cases\.
-- **Limits / check first:** Does not guarantee OCR accuracy or perform all OCR conversion\.
+- **Limits / check first:** The checker is read\-only; it flags likely image\-only or mixed\-text pages, does not add OCR, and cannot guarantee OCR or document\-search accuracy\. Dependency setup needs internet; routine use does not\.
 - **Tags:** community, local, verified source, Documents &amp; OCR
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/pdf-search-kit>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/pdf-search-kit>) · [Source 2](<https://github.com/itsdways/pdf-search-kit#readme>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT\-licensed source; local fixture builder and read\-only checker; dependency licenses and hardware separate\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/pdf-search-kit#readme>)
+- Offline use: **yes** · README explicitly states no network is needed after dependency installation; PDF checking remains local\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/pdf-search-kit#readme>)
+- Browser-based: **yes** · The optional local server provides a browser interface over loopback, without uploading a PDF to a remote service\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/pdf-search-kit#readme>)
 
 ### [PyMuPDF](<https://github.com/pymupdf/pymupdf>)
 
@@ -6540,13 +6551,19 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 
 **What it is:** repo · local · Measure long frames, frame pacing and first\-use stalls instead of relying on average FPS\.
 
-- **Setup:** Node\.js; clone and npm install as documented; add timings to browser app\.
+- **Setup:** Serve the cloned repo with python3 \-m http\.server 8000 and open localhost:8000; no npm install\. Add frame\-stall\.mjs to the game\. Node\.js 20\+ runs comparison CLI and tests\.
 - **Access and cost:** Free local MIT source; own hardware\.
 - **License:** MIT
 - **Suggested model effort:** Suggested: Medium for harness; High for interpreting GPU/CPU bottlenecks\.
 - **Limits / check first:** Timings are not GPU or paint attribution; use browser profilers too\.
 - **Tags:** community, local, verified source
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/framestall>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/framestall>) · [Source 2](<https://github.com/itsdways/framestall#readme>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT\-licensed dependency\-free browser recorder and local Node comparison scripts\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/framestall#readme>)
+- Offline use: **yes** · The demo serves the repository from localhost; recordings and comparisons stay on the machine without telemetry\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/framestall#readme>)
+- Browser-based: **yes** · The documented local browser demo records frame intervals; integration runs in the actual game page\. (2026-12-30) · [Evidence 1](<https://github.com/itsdways/framestall#readme>)
 
 ### [Future AGI](<https://github.com/future-agi/future-agi>)
 

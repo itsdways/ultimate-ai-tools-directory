@@ -13,7 +13,7 @@ Detailed profiles include original usage notes, setup guidance, cost/access and 
 
 The searchable directory distinguishes documented free local use from documented free hosted use, offline use, Mac compatibility, browser-based execution and Codex-specific workflow compatibility. A missing or inconclusive claim is **unknown**, not a negative result and not a match for a positive filter. Free source code does not establish free hosting, hardware, model weights, API use or an ongoing free plan.
 
-Capability counts (documented yes): Free local use: 42 · Free hosted use: 3 · Offline use: 26 · Mac compatibility: 78 · Browser-based: 40 · Codex workflow: 64.
+Capability counts (documented yes): Free local use: 45 · Free hosted use: 3 · Offline use: 29 · Mac compatibility: 78 · Browser-based: 42 · Codex workflow: 64.
 
 ## Start here
 
