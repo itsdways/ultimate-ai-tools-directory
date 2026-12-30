@@ -5,7 +5,7 @@
 **580 primary-verified entries · 547 repository links · 29 sites · 4 documentation links · 20 categories.**
 **297 detailed profiles · 283 compact verified link-index entries.**
 
-[Full detailed catalog](CATALOG.md) · [Machine-readable catalog](data/catalog.json) · [Download or clone this repository and open the offline search page](index.html) · [Model and effort guide](MODEL-GUIDE.md) · [Why this exists](WHY.md) · [Sources and coverage](SOURCES.md) · [Contributing](CONTRIBUTING.md)
+[Open the searchable directory website](https://itsdways.github.io/ultimate-ai-tools-directory/) · [Full detailed catalog](CATALOG.md) · [Machine-readable catalog](data/catalog.json) · [Download or clone this repository and open the offline search page](index.html) · [Model and effort guide](MODEL-GUIDE.md) · [Why this exists](WHY.md) · [Sources and coverage](SOURCES.md) · [Contributing](CONTRIBUTING.md)
 
 Detailed profiles include original usage notes, setup guidance, cost/access and license metadata when verified, limitations and source references. Compact link-index records verify the public destination but intentionally leave unreviewed metadata unknown. Model-effort suggestions are **editorial recommendations**, not benchmarks or guarantees. A linked project retains its own license, costs and terms; availability may change. Primary verification means the authoritative public resource was checked, not that every product was installed or independently benchmarked.
 
