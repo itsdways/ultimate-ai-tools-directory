@@ -86,3 +86,53 @@ python3 tools/catalog.py validate --catalog proposed.json
 ```
 
 Review duplicate conflict messages before replacing the public catalog. After replacement, rerun build, check, tests and review the release's coverage document.
+
+## Community discovery and evidence-based filters
+
+A community discussion is a discovery lead, not proof of a project's feature, current cost, quality, popularity or license. Independently confirm the original public destination and review applicable primary evidence. Use an optional `community_sources` array for actual public discussion URLs. The directory explicitly labels these as discovery references and keeps them separate from capability evidence.
+
+Optional `capabilities` may be added only for individually checked claims. Omitted keys mean **unknown**, not unsupported. Values are objects with `status` (`yes`, `no` or `unknown`), a short original `note`, `evidence_urls` and optional individual `verified_date` (defaults to the profile review date). For example (illustrative only):
+
+```json
+{
+  "capabilities": {
+    "offline": {
+      "status": "yes",
+      "note": "Official setup docs explicitly describe running the downloaded model without network access after installation.",
+      "evidence_urls": ["https://example.org/documentation/offline"],
+      "verified_date": "2026-12-30"
+    },
+    "free_hosted": {
+      "status": "unknown",
+      "note": "No current free hosted plan established by reviewed sources.",
+      "evidence_urls": []
+    }
+  },
+  "community_sources": ["https://news.ycombinator.com/item?id=123"]
+}
+```
+
+The allowed capability keys are:
+
+- `free_local`: explicit cost-free local operation; hardware, model weights, optional services and dependencies may still cost. Public source code alone is not evidence of a free usable product.
+- `free_hosted`: explicitly documented usable free hosted tier or demo, not a temporary trial or paid-only service.
+- `offline`: explicitly documented offline operation after installation or asset/model downloads, not just a local UI that calls a remote API.
+- `mac_compatible`: documented macOS support or a verified Mac-specific workflow; OS compatibility is not a hardware-performance guarantee.
+- `browser_based`: documented browser-executed application, user-facing browser tool or runtime, not just a website that hosts documentation.
+- `codex_compatible`: explicitly documented Codex integration or a verified Codex-specific workflow; a generic CLI does not establish this status automatically.
+
+Both positive and negative claims require at least one applicable primary evidence URL and a clear note. Community-only and conflicting evidence remains unknown. Unknown never passes a positive filter. Do not use legal, medical or other high-stakes claims as capability shorthand.
+
+To extend an existing public release without replacing its reviewed narrative and original dates, use the community update utility:
+
+```sh
+python3 tools/community_update.py \
+  --base data/catalog.json \
+  --backfill checked-existing-profiles.json \
+  --community reviewed-new-tools.json reviewed-discussions.json \
+  --verified-date 2026-12-30 \
+  --out proposed.json
+python3 tools/catalog.py validate --catalog proposed.json
+```
+
+Backfills must target existing identities. Community batches must have been independently primary-reviewed by the caller. The utility preserves original profiles and merges capability evidence and clearly identified discussion links; conflicting yes/no flags resolve to unknown rather than being silently selected. Review the generated report before replacing the catalog, then regenerate and test. To update the coverage document while retaining historical release figures, pass both `--sources-base SOURCES.md` and `--sources-out proposed-sources.md`.

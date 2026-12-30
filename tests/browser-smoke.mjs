@@ -44,6 +44,26 @@ try {
  await page.getByLabel("Suggested effort").selectOption("low");
  assert.equal(await page.locator(".card").count(),Math.min(30,data.filter(x=>/\blow\b/i.test(x.model_effort)).length));
  await page.getByRole("button",{name:"Reset",exact:true}).click();
+ // Capability filters must be evidence-based; unknown must never satisfy positive selectors.
+ const stat=(row,key)=>row.capabilities?.[key]?.status||"unknown";
+ const capFilterPairs=[["Offline use","offline"],["Mac compatible","mac_compatible"],["Browser-based","browser_based"],["Codex workflow","codex_compatible"]];
+ for(const [label,key] of capFilterPairs){
+   for(const status of ["yes","no","unknown"]){
+      await page.getByLabel(label,{exact:true}).selectOption(status);
+      assert.equal(await page.locator(".card").count(),Math.min(30,data.filter(x=>stat(x,key)===status).length),label+" "+status);
+   }
+   await page.getByRole("button",{name:"Reset",exact:true}).click();
+ }
+ for(const [value,predicate] of [
+   ["free-local",x=>stat(x,"free_local")==="yes"],["free-hosted",x=>stat(x,"free_hosted")==="yes"],
+   ["free-either",x=>stat(x,"free_local")==="yes"||stat(x,"free_hosted")==="yes"],
+   ["free-both",x=>stat(x,"free_local")==="yes"&&stat(x,"free_hosted")==="yes"],
+   ["unknown",x=>stat(x,"free_local")==="unknown"&&stat(x,"free_hosted")==="unknown"]
+ ]){
+   await page.getByLabel("Free access",{exact:true}).selectOption(value);
+   assert.equal(await page.locator(".card").count(),Math.min(30,data.filter(predicate).length),"Cost evidence "+value);
+ }
+ await page.getByRole("button",{name:"Reset",exact:true}).click();
  await page.getByLabel("Sort by").selectOption("name");
  const shownNames=await page.locator(".card").evaluateAll(cards=>cards.map(x=>x.dataset.resource));
  assert.equal(shownNames[0], [...data].sort((a,b)=>a.name.localeCompare(b.name,undefined,{sensitivity:"base"}))[0].name);
@@ -66,7 +86,7 @@ try {
  }
  assert.deepEqual(errors,[]);
  assert.deepEqual(remote,[]);
- console.log(JSON.stringify({entries:data.length,checks:"search, category, execution, kind, depth, effort, sorting, details, external links, small viewport, optional pagination",horizontalOverflow:false,pageErrors:errors.length,networkRequests:remote.length}));
+ console.log(JSON.stringify({entries:data.length,checks:"search, category, execution, kind, depth, effort, six evidence-based capabilities, unknown status, sorting, details, external links, small viewport, optional pagination",horizontalOverflow:false,pageErrors:errors.length,networkRequests:remote.length}));
 } finally {
  await browser.close();
 }

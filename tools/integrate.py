@@ -147,6 +147,10 @@ def reconcile(rows):
         # Never move a verified compact record's generic category over a detailed profile.
         if winner["category"]!=other["category"]:
             winner["tags"]=list(dict.fromkeys(winner["tags"]+[other["category"]]))
+        if "capabilities" in winner or "capabilities" in other:
+            winner["capabilities"]=catalog.merge_capabilities(winner.get("capabilities",{}),other.get("capabilities",{}))
+        if "community_sources" in winner or "community_sources" in other:
+            winner["community_sources"]=list(dict.fromkeys(winner.get("community_sources",[])+other.get("community_sources",[])))
         winner["verified_date"]=max(winner["verified_date"],other["verified_date"])
         dedup[key]=winner
     return catalog.sort_entries(catalog.validate_entries(list(dedup.values()),require_primary=True)), conflicts

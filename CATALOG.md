@@ -1,12 +1,24 @@
 # Detailed tool catalog
 
-580 primary-verified entries. [Short directory](README.md) · [Offline search](index.html).
+796 primary-verified entries. [Short directory](README.md) · [Offline search](index.html).
 
 Detailed profiles and compact verified links are separated below. A compact link is not a claim that installation, license, pricing, or functionality was fully reviewed.
 
 Model/effort suggestions are editorial recommendations. Costs and licenses may change; verify the original source before relying on them. Primary verification is a source check, not a performance test.
 
 ## 3D modeling &amp; animation
+
+### [ActionMeshV2](<https://github.com/facebookresearch/actionmeshv2>)
+
+**What it is:** repo · local · Research pipeline to drive a fixed 3D object or Gaussian splat with motion from a video, producing time\-varying geometry\.
+
+- **Setup:** Python/PyTorch 2\.4\+, NVIDIA CUDA GPU, model weights and reference footage that you can use\.
+- **Access and cost:** Royalty\-free permitted noncommercial research; hardware/compute required\.
+- **License:** FAIR Noncommercial Research License v1 for research materials\.
+- **Suggested model effort:** High
+- **Limits / check first:** Not suitable as an automatically commercial game asset pipeline; verify deforming geometry, retopology and video permissions\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/facebookresearch/actionmeshv2>) · [Source 2](<https://github.com/facebookresearch/ActionMeshV2>) · [Source 3](<https://github.com/facebookresearch/ActionMeshV2/blob/HEAD/README.md>) · [Source 4](<https://github.com/facebookresearch/ActionMeshV2/blob/HEAD/LICENSE.txt>) · [Source 5](<https://huggingface.co/facebook/ActionMeshV2>) · [Source 6](<https://huggingface.co/spaces/facebook/ActionMeshV2>)
 
 ### [Animated Drawings](<https://github.com/facebookresearch/animateddrawings>)
 
@@ -44,6 +56,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, 3D creation &amp; animation, 3D asset authoring
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/blender/blender>) · [Source 2](<https://github.com/blender/blender/blob/HEAD/README.md>) · [Source 3](<https://github.com/blender/blender/blob/HEAD/COPYING>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free and open source 3D creation suite; optional assets separate\. (2026-12-30) · [Evidence 1](<https://github.com/blender/blender/blob/HEAD/README.md>)
+
+### [Blender Workflows](<https://github.com/keianhzo/blender-workflows-addon>)
+
+**What it is:** repo · local · Build node\-based repetitive asset/export task pipelines\.
+
+- **Setup:** Install extension and assemble workflow graph\.
+- **Access and cost:** Free local code under MPL\-2\.0; dependencies and assets may carry separate terms\.
+- **License:** MPL\-2\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Node coverage evolves; run exports on copies first\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/keianhzo/Blender-Workflows-Addon>) · [Source 2](<https://blenderartists.org/t/workflows-add-on-free/1557152>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/workflows-add-on-free/1557152>)
+
 ### [blender\-to\-web](<https://github.com/cth9191/blender-to-web>)
 
 **What it is:** repo · unknown · Workflow guidance for matching Blender\-built assets in a Three\.js presentation\.
@@ -80,6 +110,53 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** 3d, cad &amp; pipelines, local, 3D, CAD &amp; pipelines, general, 3D reconstruction
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/colmap/colmap>) · [Source 2](<https://github.com/colmap/colmap/blob/main/README.md>) · [Source 3](<https://github.com/colmap/colmap/blob/main/LICENSE>) · [Source 4](<https://x.com/cryptowluha/status/2134960392505897367>)
 
+### [DragonGraph Geometry Nodes](<https://github.com/breathfang/breathfanggeonodes>)
+
+**What it is:** repo · local · Reuse procedural geometry node groups instead of reconstructing common generators\.
+
+- **Setup:** Download \.blend library and append appropriate nodes\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Author describes beta work; check Blender version/group interfaces\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Breathfang/BreathfangGeoNodes>) · [Source 2](<https://blenderartists.org/t/free-dragongraphs-toolset-packs-geometry-nodes-150-geometry-nodes-wip/1635458>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/free-dragongraphs-toolset-packs-geometry-nodes-150-geometry-nodes-wip/1635458>)
+
+### [EZ Curved Lines 2D](<https://github.com/teaching-myself-godot/ez-curved-lines-2d>)
+
+**What it is:** repo · local · Create editable vector curves and export native Godot shapes or sprites\.
+
+- **Setup:** Install Godot editor plugin; animate with AnimationPlayer\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Raster/shape export and complex visual effects differ\. Last repository push 2026\-12\-29\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Teaching-myself-Godot/ez-curved-lines-2d>) · [Source 2](<https://forum.godotengine.org/t/i-drew-a-my-little-pony-in-editor-using-my-plugin-would-love-some-feedback/135775>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/i-drew-a-my-little-pony-in-editor-using-my-plugin-would-love-some-feedback/135775>)
+
+### [Filament](<https://github.com/akshaymaloo/filament>)
+
+**What it is:** repo · local · Preview 3MF and STL files directly in the macOS file workflow\.
+
+- **Setup:** Review macOS Quick Look installation and signing guidance\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/akshaymaloo/filament>) · [Source 2](<https://github.com/akshaymaloo/filament/blob/main/README.md>) · [Source 3](<https://github.com/akshaymaloo/filament/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/prusa3d/comments/1us78ad/i_built_a_free_native_macos_quick_look_app_for>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README explicitly states local offline operation\. (2026-12-30) · [Evidence 1](<https://github.com/akshaymaloo/filament/blob/main/README.md>)
+- Mac compatibility: **yes** · README supports macOS 14\+, Apple silicon and Intel\. (2026-12-30) · [Evidence 1](<https://github.com/akshaymaloo/filament/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/prusa3d/comments/1us78ad/i_built_a_free_native_macos_quick_look_app_for>)
+
 ### [FreeCAD](<https://github.com/freecad/freecad>)
 
 **What it is:** repo · local · Parametric engineering models, drawings, and scripted CAD workflows\.
@@ -104,6 +181,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Character &amp; motion capture, Rigging and motion capture
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/freemocap/freemocap>) · [Source 2](<https://github.com/freemocap/freemocap/blob/HEAD/README.md>) · [Source 3](<https://github.com/freemocap/freemocap/blob/HEAD/LICENSE>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+### [Gaussian Splat Lite](<https://github.com/williamliu-1997/gaussian-splat-lite>)
+
+**What it is:** repo · local · Stream splat captures with LOD, edit appearance and composite depth against Three\.js geometry\.
+
+- **Setup:** Install npm package; follow Three\.js renderer examples\.
+- **Access and cost:** Free local code under Apache\-2\.0; dependencies and assets may carry separate terms\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** WebGPU/WebGL2 support differs; captured assets have separate rights\. Last repository push 2026\-12\-29\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite>) · [Source 2](<https://discourse.threejs.org/t/gaussian-splat-lite-1-0-webgpu-streaming-lod-and-depth-rendering-for-three-js/94234>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite>) · [Evidence 2](<https://discourse.threejs.org/t/gaussian-splat-lite-1-0-webgpu-streaming-lod-and-depth-rendering-for-three-js/94234>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/gaussian-splat-lite-1-0-webgpu-streaming-lod-and-depth-rendering-for-three-js/94234>)
+
 ### [gsplat](<https://github.com/nerfstudio-project/gsplat>)
 
 **What it is:** repo · local · CUDA rasterization building blocks for Gaussian splat training/render research\.
@@ -115,6 +210,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Higher\-level camera/capture/scene workflow needed; not native no\-GPU Mac\-first\. Do not confuse rendered appearance with metrically accurate geometry\.
 - **Tags:** general, 3D reconstruction, maps &amp; spatial, local, Maps &amp; spatial, Mapping &amp; spatial
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/nerfstudio-project/gsplat>) · [Source 2](<https://github.com/nerfstudio-project/gsplat/blob/HEAD/README.md>) · [Source 3](<https://github.com/nerfstudio-project/gsplat/blob/HEAD/LICENSE>) · [Source 4](<https://github.com/nerfstudio-project/gsplat/blob/main/README.md>) · [Source 5](<https://github.com/nerfstudio-project/gsplat/blob/main/LICENSE>)
+
+### [Harmonic Shape Transform](<https://github.com/sel8888/harmonic-shape-transform-2026-koncept>)
+
+**What it is:** repo · local · Experiment with mesh correspondence and automated weight\-transfer research\.
+
+- **Setup:** Follow Blender Python test/benchmark add\-on instructions\.
+- **Access and cost:** Public code visible; commercial rights/cost not verified\.
+- **License:** License not identified by primary repository metadata; verify explicit terms before reuse\.
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Author benchmark claims unreplicated; experimental not production rigging\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/sel8888/harmonic-shape-transform-2026-koncept>) · [Source 2](<https://blenderartists.org/t/hst-ultra-fast-semantic-correspondence-sota-results-i-need-your-help-community/1639799>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/hst-ultra-fast-semantic-correspondence-sota-results-i-need-your-help-community/1639799>)
 
 ### [Hunyuan3D 2\.1](<https://github.com/tencent-hunyuan/hunyuan3d-2.1>)
 
@@ -139,6 +248,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Review part\-library and trademark terms separately from tool source\.
 - **Tags:** general, CAD and 3D authoring
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/anteloc/ldraw-nova>) · [Source 2](<https://x.com/renproton/status/2134008163154403406>)
+
+### [Lottie Godot](<https://github.com/byyourself22/lottie-godot>)
+
+**What it is:** repo · local · Replay compatible Lottie vector animations in Godot\.
+
+- **Setup:** Install Godot integration; import supported Lottie JSON\.
+- **Access and cost:** Public code visible; commercial rights/cost not verified\.
+- **License:** License not identified by primary repository metadata; verify explicit terms before reuse\.
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Lottie features and mobile performance vary; unsupported effects need baking\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/byyourself22/Lottie-godot>) · [Source 2](<https://forum.godotengine.org/t/looking-for-advice-tips-and-tricks-on-playing-a-massive-2d-animation-on-mobile-phones/138624/17>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/looking-for-advice-tips-and-tricks-on-playing-a-massive-2d-animation-on-mobile-phones/138624/17>)
 
 ### [manifold](<https://github.com/elalish/manifold>)
 
@@ -212,6 +335,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, 3D asset creation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/meshy-dev/meshy-mcp-server>) · [Source 2](<https://x.com/renproton/status/2134008163154403406>)
 
+### [Mixaify Retarget](<https://github.com/netherby/mixaify-retarget>)
+
+**What it is:** repo · local · Transfer motion from Mixamo skeletons to a Rigify character\.
+
+- **Setup:** Blender 5\+; import FBX and retarget matching rigs\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Rig scale and pose require manual alignment; motion rights separate\. Last repository push 2026\-11\-03\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/netherby/mixaify-retarget>) · [Source 2](<https://blenderartists.org/t/addon-mixaify-mixamo-to-rigify/1630129>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/addon-mixaify-mixamo-to-rigify/1630129>)
+
 ### [ml\-sharp](<https://github.com/apple-aiml-research/ml-sharp>)
 
 **What it is:** repo · unknown · Estimate novel views from single\-image input for research and scene workflows\.
@@ -224,6 +361,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, 3D reconstruction
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/apple-aiml-research/ml-sharp>) · [Source 2](<https://x.com/cryptowluha/status/2134960392505897367>)
 
+### [N Bake Tools](<https://github.com/nicuefo/n_bake_tools>)
+
+**What it is:** repo · local · Automate node preparation for ambient occlusion and texture baking\.
+
+- **Setup:** Blender 4\.5; Cycles material preparation workflow\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Check UVs and procedural material results manually\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Nicuefo/N_Bake_Tools>) · [Source 2](<https://blenderartists.org/t/addon-n-bake-tools-automate-material-node-prep-for-ao-surface-detail-baking/1652708>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/addon-n-bake-tools-automate-material-node-prep-for-ao-surface-detail-baking/1652708>)
+
 ### [Nerfstudio](<https://github.com/nerfstudio-project/nerfstudio>)
 
 **What it is:** repo · local · Train and inspect NeRF/related 3D scene representations from captured photos or videos\.
@@ -235,6 +386,52 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Not automatically editable game geometry; capture rights, camera overlap and training quality matter\.
 - **Tags:** general, 3D reconstruction
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/nerfstudio-project/nerfstudio>) · [Source 2](<https://github.com/nerfstudio-project/nerfstudio/blob/HEAD/README.md>) · [Source 3](<https://github.com/nerfstudio-project/nerfstudio/blob/HEAD/LICENSE>)
+
+### [NodeKit](<https://github.com/j10er/nodekit>)
+
+**What it is:** repo · local · Export/import Blender Geometry Nodes as JSON for diffs and collaboration\.
+
+- **Setup:** Install released extension ZIP; export graph JSON\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Check round\-trip fidelity and node version compatibility before use\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/j10er/NodeKit>) · [Source 2](<https://blenderartists.org/t/add-on-nodekit-geometry-nodes-to-json-exporter-and-importer/1602858>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/add-on-nodekit-geometry-nodes-to-json-exporter-and-importer/1602858>)
+
+### [OctoRig Studio](<https://github.com/octonove/octorig-studio>)
+
+**What it is:** repo · local · Rig characters, map facial motion and export animated GLBs or editable Blender files\.
+
+- **Setup:** Python 3\.11\+, Blender; UniRig backend separate for auto\-rigging\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** GPU/checkpoint requirements for automatic rigging; facial landmarks need configuration\. Last repository push 2026\-12\-27\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Octonove/octorig-studio>) · [Source 2](<https://blenderartists.org/t/octorig-studio-for-rigging-and-animation-in-blender/1660304>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README gives local MCP setup for Codex\. (2026-12-30) · [Evidence 1](<https://github.com/Octonove/octorig-studio>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/octorig-studio-for-rigging-and-animation-in-blender/1660304>)
+
+### [Open Mocap Blender](<https://github.com/larenju-rai/open-mocap-blender>)
+
+**What it is:** repo · local · Extract body and hand motion and retarget it in Blender\.
+
+- **Setup:** Blender add\-on; follow model and dependency instructions\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Occlusion, pose quality and retargeting require visual review\. Last repository push 2025\-11\-30\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Larenju-Rai/open-mocap-blender>) · [Source 2](<https://blenderartists.org/t/open-mocap-addon-for-blender-4-0/1621443>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/open-mocap-addon-for-blender-4-0/1621443>)
 
 ### [Open3D](<https://github.com/isl-org/open3d>)
 
@@ -368,6 +565,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, 3D scientific visuals
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/pyvista/pyvista>) · [Source 2](<https://github.com/pyvista/pyvista/blob/HEAD/README.md>) · [Source 3](<https://github.com/pyvista/pyvista/blob/HEAD/LICENSE>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+### [Retarget](<https://github.com/kbsbaudrice/retarget>)
+
+**What it is:** repo · local · Convert skeleton rigs and transfer animations with presets\.
+
+- **Setup:** Install in Blender 5\+; verify source/target bone mapping\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Preset and custom rig coverage differs; inspect root motion\. Last repository push 2026\-12\-21\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/KBSBAUDRICE/Retarget>) · [Source 2](<https://blenderartists.org/t/addon-retarget-fork-of-expy-kit-and-animaide/1620437>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/addon-retarget-fork-of-expy-kit-and-animaide/1620437>)
+
 ### [Rhubarb Lip Sync](<https://github.com/danielswolf/rhubarb-lip-sync>)
 
 **What it is:** repo · local · Generate mouth\-shape timing charts from supplied narration to drive 2D/3D character lip\-sync\.
@@ -403,6 +614,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Complex character performance, lighting and timing need creative review\. README and repository identity checked; no installation, technical benchmark, or pricing verification performed\.
 - **Tags:** general, 2D character animation, animation &amp; motion graphics, Animation &amp; motion graphics
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/synfig/synfig>) · [Source 2](<https://github.com/synfig/synfig/blob/HEAD/README.md>) · [Source 3](<https://github.com/synfig/synfig/blob/HEAD/LICENSE>) · [Source 4](<https://github.com/synfig/synfig/blob/master/README.md>) · [Source 5](<https://github.com/synfig/synfig/blob/master/LICENSE>)
+
+### [TexOps](<https://github.com/jr3dful/texops>)
+
+**What it is:** repo · local · Pack channels and create converted/tileable texture maps in Blender\.
+
+- **Setup:** Install extension and use Image Editor\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Automated texture conversions need close\-up QC; preserve source artwork\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/JR3DFUL/texops>) · [Source 2](<https://blenderartists.org/t/texops-addon-extension/1625685>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/texops-addon-extension/1625685>)
 
 ### [text\-to\-cad](<https://github.com/earthtojake/text-to-cad>)
 
@@ -490,6 +715,74 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 
 ## Agents, MCP &amp; integrations
 
+### [A2UI](<https://github.com/a2ui-project/a2ui>)
+
+**What it is:** repo · both · Render schema\-described agent interfaces using application\-native components, rather than executing arbitrary generated UI code\.
+
+- **Setup:** Choose the matching framework renderer and local example; configure agent API separately\.
+- **Access and cost:** Free source framework; hosting and agent inference costs separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** Treat streamed UI descriptions as untrusted data; preserve authorization for actions and validate schemas\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/a2ui-project/a2ui>) · [Source 2](<https://github.com/a2ui-project/a2ui/blob/HEAD/README.md>) · [Source 3](<https://github.com/a2ui-project/a2ui/commit/93730e57acf2d653f9b572da1d2ed094840c03d7>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-25.md>)
+
+### [Agent Hangar](<https://github.com/valteresj2/agent-hangar>)
+
+**What it is:** repo · both · Orchestrate team agents in containers with explicit approvals and an audit trail\.
+
+- **Setup:** Use documented Docker or Kubernetes deployment; review agent credentials and gateway configuration\.
+- **Access and cost:** Apache source; hosting/model charges separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Early implementation; do not infer production security from a demo\. Sandbox, approval and secret scopes need testing\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/valteresj2/agent-hangar>) · [Source 2](<https://github.com/valteresj2/agent-hangar/blob/HEAD/README.md>) · [Source 3](<https://github.com/valteresj2/agent-hangar/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/valteresj/i-built-an-open-source-platform-where-ai-agents-work-like-governed-employees-and-now-they-can-use-1e0g>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Codex agent support documented (2026-12-30) · [Evidence 1](<https://github.com/valteresj2/agent-hangar/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/valteresj/i-built-an-open-source-platform-where-ai-agents-work-like-governed-employees-and-now-they-can-use-1e0g>)
+
+### [AI Workspace](<https://github.com/munraitoo13/obsidian-ai-workspace>)
+
+**What it is:** repo · unknown · Connect Obsidian to local agent CLIs over ACP with user\-reviewed permissions and vault context\.
+
+- **Setup:** Install desktop plugin and configure ACP client; reuse existing CLI authentication\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Mac experimental in announcement; note rollback cannot undo external shell side effects\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, obsidian\-forum
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/munraitoo13/obsidian-ai-workspace>) · [Source 2](<https://github.com/munraitoo13/obsidian-ai-workspace/blob/main/README.md>) · [Source 3](<https://github.com/munraitoo13/obsidian-ai-workspace/blob/main/LICENSE>) · [Source 4](<https://forum.obsidian.md/t/ai-workspace-connect-local-acp-ai-agents-antigravity-claude-code-codex-opencode-to-obsidian/122594>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README explicitly lists Codex ACP; macOS experimental, so no Mac flag\. (2026-12-30) · [Evidence 1](<https://github.com/munraitoo13/obsidian-ai-workspace/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.obsidian.md/t/ai-workspace-connect-local-acp-ai-agents-antigravity-claude-code-codex-opencode-to-obsidian/122594>)
+
+### [Amazon NeptuneMemory](<https://github.com/aws/neptune-memory>)
+
+**What it is:** repo · both · Back agent memory with a graph database and retrieval for connected workflows\.
+
+- **Setup:** Python3\.10–3\.13, Git and AWS credentials; review provisioning and daemon instructions first\.
+- **Access and cost:** Apache client; Neptune Analytics, Bedrock and S3 can incur charges\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Consider personal\-data retention and cloud costs; no independently verified token savings or hosted\-graph benchmark\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/aws/neptune-memory>) · [Source 2](<https://github.com/aws/neptune-memory/blob/HEAD/README.md>) · [Source 3](<https://github.com/aws/neptune-memory/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/damogallagher/neptunememory-open-source-graph-memory-for-coding-agents-on-neptune-analytics-33pb>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS launchd setup documented (2026-12-30) · [Evidence 1](<https://github.com/aws/neptune-memory/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/damogallagher/neptunememory-open-source-graph-memory-for-coding-agents-on-neptune-analytics-33pb>)
+
 ### [Chrome DevTools MCP](<https://github.com/chromedevtools/chrome-devtools-mcp>)
 
 **What it is:** repo · local · Direct browser\-developer tooling for network, console, page debugging and performance investigation\.
@@ -514,6 +807,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, MCP and agent integration
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/github/github-mcp-server>)
 
+### [Google Agents CLI](<https://github.com/google/agents-cli>)
+
+**What it is:** repo · both · Scaffold, evaluate and deploy ADK\-based agents in a local command workspace\.
+
+- **Setup:** Python3\.11\+, uv, Node; uvx 'google\-agents\-cli&gt;=2\.0\.0a0' ui for alpha workspace\.
+- **Access and cost:** Apache source; cloud resources and model requests billed separately\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** 2\.0 agent workspace is alpha; test isolated before adopting over existing 1\.x workflows\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/google/agents-cli>) · [Source 2](<https://github.com/google/agents-cli/blob/HEAD/README.md>) · [Source 3](<https://github.com/google/agents-cli/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Local command center UI (2026-12-30) · [Evidence 1](<https://github.com/google/agents-cli/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex supported in docs (2026-12-30) · [Evidence 1](<https://github.com/google/agents-cli/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf>)
+
 ### [Hugging Face MCP](<https://github.com/huggingface/hf-mcp-server>)
 
 **What it is:** repo · hosted · Model, dataset and Space discovery and selected HF\-enabled workflows through MCP\.
@@ -525,6 +837,56 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** README and repository identity checked; no installation, technical benchmark, or pricing verification performed\. Verify server permission scope and use least\-privilege credentials\.
 - **Tags:** general, MCP and agent integration, agents &amp; integrations, integration, Agents &amp; integrations
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/hf-mcp-server>) · [Source 2](<https://github.com/huggingface/hf-mcp-server/blob/main/README.md>) · [Source 3](<https://github.com/huggingface/hf-mcp-server/blob/main/LICENSE>)
+
+### [Kagent](<https://github.com/kagent-dev/kagent>)
+
+**What it is:** repo · both · Create agent workflows in a Kubernetes environment with explicit tool and deployment configuration\.
+
+- **Setup:** Kubernetes\-aware control plane and documented installation, model/tool credentials as needed\.
+- **Access and cost:** Public source; cluster, hosting and inference usage can cost\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** A complex infrastructure stack is unnecessary for small projects; review agent network and secret access\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kagent-dev/kagent>) · [Source 2](<https://github.com/kagent-dev/kagent/blob/HEAD/README.md>) · [Source 3](<https://github.com/kagent-dev/kagent/commit/4eee2347b8c06d84dc494120e6cb520021d800c0>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README names Codex among supported workflows; exact tool version must be checked\. (2026-12-30) · [Evidence 1](<https://github.com/kagent-dev/kagent/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-13.md>)
+
+### [LoopForge](<https://github.com/tencent/loopforge>)
+
+**What it is:** repo · both · Coordinate versioned agent/script/human\-gate workflows using isolated review and delivery stages\.
+
+- **Setup:** Self\-host Docker workflow server with compatible installed coding CLIs; review SOP and approval boundaries\.
+- **Access and cost:** Free source; model API, agent subscription and host compute separate\.
+- **License:** MIT \(upstream README; dependencies separate\)
+- **Suggested model effort:** High
+- **Limits / check first:** Orchestration can overcomplicate work; human gates remain essential and no quota bypass is implied\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/tencent/loopforge>) · [Source 2](<https://github.com/Tencent/LoopForge>) · [Source 3](<https://github.com/Tencent/LoopForge/blob/HEAD/README.md>) · [Source 4](<https://github.com/Tencent/LoopForge/commit/62081f2d6cfc49402530fa2ad64f6288104e5aef>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README lists Codex as an execution CLI and documents self\-hosting\. (2026-12-30) · [Evidence 1](<https://github.com/Tencent/LoopForge/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-25.md>)
+
+### [MCP Doctor](<https://github.com/chaladshop/mcp-doctor>)
+
+**What it is:** repo · local · Diagnose configured MCP server startup, tool discovery and schema/handshake readiness\.
+
+- **Setup:** Follow Python CLI docs and run only against a reviewed trusted stdio server\.
+- **Access and cost:** MIT code; target MCP service may have separate costs\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Launching a server executes its code; readiness is not a security certification\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/chaladshop/mcp-doctor>) · [Source 2](<https://github.com/chaladshop/mcp-doctor/blob/HEAD/README.md>) · [Source 3](<https://github.com/chaladshop/mcp-doctor/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
 
 ### [MCP Inspector](<https://github.com/modelcontextprotocol/inspector>)
 
@@ -549,6 +911,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, MCP and agent integration
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/modelcontextprotocol/servers>) · [Source 2](<https://github.com/modelcontextprotocol/servers/blob/main/LICENSE>)
+
+### [NVIDIA Open Computer Agent](<https://github.com/nvidia/noca>)
+
+**What it is:** repo · both · Experiment with a computer\-use agent against isolated target systems for controlled UI and terminal workflows\.
+
+- **Setup:** Install documented target/runtime in a separate environment; check hardware and model service requirements\.
+- **Access and cost:** Public source; GPU, model and remote system cost may apply\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Extra High
+- **Limits / check first:** Computer control is security\-sensitive and must remain scoped to authorized systems; no independent safety certification\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/nvidia/noca>) · [Source 2](<https://github.com/NVIDIA/NOCA>) · [Source 3](<https://github.com/NVIDIA/NOCA/blob/HEAD/README.md>) · [Source 4](<https://github.com/NVIDIA/NOCA/commit/647b9baf596c96cd6eae829515d32f01ec547674>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md>)
 
 ### [openai\-apps\-sdk\-examples](<https://github.com/openai/openai-apps-sdk-examples>)
 
@@ -586,6 +962,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Agent integration
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/EL4CTEO/rust-blender-mcp>) · [Source 2](<https://x.com/gyome1_/status/2133629667999449572>)
 
+### [Session Peer](<https://github.com/abruption/session-peer>)
+
+**What it is:** repo · local · Find and message existing local or SSH\-connected coding\-agent sessions through explicit destination selection\.
+
+- **Setup:** Python CLI, optional MCP or relay; local discovery can be used without remote setup\.
+- **Access and cost:** Free local CLI; relay infrastructure and host\-agent model costs may apply\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Receipt is not proof another agent read or completed the task; only authorized destinations and retain approvals\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/abruption/session-peer>) · [Source 2](<https://github.com/abruption/session-peer/blob/HEAD/README.md>) · [Source 3](<https://github.com/abruption/session-peer/commit/4daa519ea46ad300ae2583057ecb97cac23cc033>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly describes Codex CLI and macOS/Linux local/SSH pairing; read permissions before connecting\. (2026-12-30) · [Evidence 1](<https://github.com/abruption/session-peer/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README explicitly describes Codex CLI and macOS/Linux local/SSH pairing; read permissions before connecting\. (2026-12-30) · [Evidence 1](<https://github.com/abruption/session-peer/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/openai/codex/discussions/50547>)
+
 ### [Todoist MCP](<https://github.com/todoist/todoist-mcp>)
 
 **What it is:** repo · unknown · Official task\-management integration for controlled list/search and approved updates\.
@@ -622,7 +1017,250 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Game engines and agent integration
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/chongdashu/unreal-mcp>) · [Source 2](<https://x.com/0xmovez/status/2134006314221416458>)
 
+### [Wakeshift](<https://github.com/wakeshift/server>)
+
+**What it is:** repo · both · Relay MCP Events notifications to coding agents that are not continuously subscribed\.
+
+- **Setup:** Use documented Docker Compose setup; connect the runner and configure credentials/events\.
+- **Access and cost:** Apache server; hosting and model costs separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** An event is not authorization for a task; avoid duplicate schedules and narrow the allowed destinations/actions\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/wakeshift/server>) · [Source 2](<https://github.com/wakeshift/server/blob/HEAD/README.md>) · [Source 3](<https://github.com/wakeshift/server/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50634239>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Docker Desktop macOS instructions (2026-12-30) · [Evidence 1](<https://github.com/wakeshift/server/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex connector documented (2026-12-30) · [Evidence 1](<https://github.com/wakeshift/server/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50634239>)
+
 ## AI models &amp; inference
+
+### [Accelerate](<https://github.com/huggingface/accelerate>)
+
+**What it is:** repo · local · Simpler PyTorch distributed/device\-aware training and large\-model loading across compatible hardware\.
+
+- **Setup:** Python package, run configuration wizard or programmatic Accelerator, version\-match hardware backend\.
+- **Access and cost:** Free code; actual local/multi\-GPU or cloud hardware may cost\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Forum reports show device\-placement failures are model/backend\-specific; verify tensor placement and reproducibility\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/accelerate>) · [Source 2](<https://github.com/huggingface/accelerate/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/accelerate/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/accelerate/index>) · [Source 5](<https://discuss.huggingface.co/t/multi-gpu-inference-llama-3-2-vision-with-qlora/150685>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discuss.huggingface.co/t/multi-gpu-inference-llama-3-2-vision-with-qlora/150685>)
+
+### [aot\-llm](<https://github.com/p10node/aot-llm>)
+
+**What it is:** repo · local · Compile a supported GGUF model into a native binary or C library\.
+
+- **Setup:** Use documented Rust 1\.98\+ toolchain and supported architectures; optional Apple Metal backend\.
+- **Access and cost:** Apache compiler; source model license and hardware separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Experimental compiler; compiled weights and memory are still substantial; performance claims untested\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/p10node/aot-llm>) · [Source 2](<https://github.com/p10node/aot-llm/blob/HEAD/README.md>) · [Source 3](<https://github.com/p10node/aot-llm/blob/HEAD/LICENSE-APACHE>) · [Source 4](<https://news.ycombinator.com/item?id=50886364>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Apple Metal backend documented (2026-12-30) · [Evidence 1](<https://github.com/p10node/aot-llm/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50886364>)
+
+### [Axolotl](<https://github.com/axolotl-ai-cloud/axolotl>)
+
+**What it is:** repo · local · Config\-driven model post\-training for reusable LoRA/SFT runs and model experimentation with explicit settings\.
+
+- **Setup:** Python/CUDA stack and YAML training configuration; start with documented small training job\.
+- **Access and cost:** Free repository code; GPU and model/dataset access costs separate\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Environment version pinning, data permission and held\-out eval needed; avoid training large models by default\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/axolotl-ai-cloud/axolotl>) · [Source 2](<https://github.com/axolotl-ai-cloud/axolotl/blob/HEAD/README.md>) · [Source 3](<https://github.com/axolotl-ai-cloud/axolotl/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/hub/jobs-training>)
+
+### [bitsandbytes](<https://github.com/bitsandbytes-foundation/bitsandbytes>)
+
+**What it is:** repo · local · Quantized model loading and memory\-efficient optimizer operations for supported model/hardware platforms\.
+
+- **Setup:** Install compatible library/PyTorch backend and choose 4/8\-bit mode; verify supported device\.
+- **Access and cost:** Free source/local runtime; model licensing and hardware needs separate\.
+- **License:** MIT\.
+- **Suggested model effort:** High
+- **Limits / check first:** Quantization changes accuracy/numerics; some backend combos are unsupported, especially on constrained Macs\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/bitsandbytes-foundation/bitsandbytes>) · [Source 2](<https://github.com/bitsandbytes-foundation/bitsandbytes/blob/HEAD/README.md>) · [Source 3](<https://github.com/bitsandbytes-foundation/bitsandbytes/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/transformers/en/quantization/selecting>) · [Source 5](<https://huggingface.co/blog/diffusers-quantization>)
+
+### [Candle](<https://github.com/huggingface/candle>)
+
+**What it is:** repo · local · Rust ML framework for native compact inference applications, embeddings and selected browser/WASM demos\.
+
+- **Setup:** Rust/Cargo, select supported model/CPU/CUDA/Metal feature or WASM demo\.
+- **Access and cost:** Free local library; model weights and compute separate\.
+- **License:** MIT or Apache\-2\.0 dual license per repo\.
+- **Suggested model effort:** High
+- **Limits / check first:** Model/operator coverage and accelerator features vary; test target model and platform\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/candle>) · [Source 2](<https://github.com/huggingface/candle/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/candle/blob/HEAD/LICENSE-MIT>) · [Source 4](<https://huggingface.co/docs/transformers/community_integrations/candle>) · [Source 5](<https://huggingface.co/blog/santiagomed/building-a-rag-cli-application-application>) · [Source 6](<https://github.com/huggingface/candle/blob/HEAD/LICENSE-APACHE>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT/Apache\-2\.0 code supports local inference; model license separate\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/candle/blob/HEAD/README.md>)
+- Browser-based: **yes** · Rust WASM browser model demos explicitly documented\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/candle/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://huggingface.co/docs/transformers/community_integrations/candle>)
+
+### [Chat UI](<https://github.com/huggingface/chat-ui>)
+
+**What it is:** repo · unknown · Build a web interface for compatible chat\-completion APIs\.
+
+- **Setup:** Configure supported chat backend and deployment dependencies\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/chat-ui>) · [Source 2](<https://github.com/huggingface/chat-ui/blob/main/README.md>) · [Source 3](<https://github.com/huggingface/chat-ui/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README describes connecting through browser\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/chat-ui/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [ExLlamaV3](<https://github.com/turboderp-org/exllamav3>)
+
+**What it is:** repo · local · Run quantized EXL3 models with a GPU inference library\.
+
+- **Setup:** Check GPU support and model format; use supported backend\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** GPU\-specific acceleration; documented NVIDIA/AMD support, not generic Mac inference\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/turboderp-org/exllamav3>) · [Source 2](<https://github.com/turboderp-org/exllamav3/blob/master/README.md>) · [Source 3](<https://github.com/turboderp-org/exllamav3/blob/master/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1x0ye23>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1x0ye23>)
+
+### [Flashbang](<https://github.com/stuartriffle/flashbang>)
+
+**What it is:** repo · local · Inspect inference timing and resource bottlenecks with a local server and telemetry dashboard\.
+
+- **Setup:** Use the documented platform build/installer; verify supported GPUs/weights\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** CUDA and supported hardware required for Windows\. Project author performance claims untested\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/stuartriffle/flashbang>) · [Source 2](<https://github.com/StuartRiffle/Flashbang>) · [Source 3](<https://github.com/StuartRiffle/Flashbang/blob/main/README.md>) · [Source 4](<https://github.com/StuartRiffle/Flashbang/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README documents local telemetry dashboard\. (2026-12-30) · [Evidence 1](<https://github.com/StuartRiffle/Flashbang/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
+### [Hugging Face Hub SDK](<https://github.com/huggingface/huggingface_hub>)
+
+**What it is:** repo · both · Manage model/dataset revisions, selective downloads and local caches programmatically without handling giant artifacts manually\.
+
+- **Setup:** Python SDK or hf CLI; public access or scoped token only when needed; pin revision/select files\.
+- **Access and cost:** Free SDK/public downloads subject to conditions; hosted Jobs, endpoint or storage plans may cost\.
+- **License:** Apache\-2\.0 code; repository contents individually licensed\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Gated repos require authorized access; use minimal tokens and avoid downloading entire catalogs\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/huggingface_hub>) · [Source 2](<https://github.com/huggingface/huggingface_hub/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/huggingface_hub/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/hub/models-downloading>) · [Source 5](<https://huggingface.co/docs/huggingface_hub/index>)
+
+### [Jan](<https://github.com/janhq/jan>)
+
+**What it is:** repo · local · Run a desktop chat client for local and supported remote models\.
+
+- **Setup:** Install desktop app and download compatible model\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0 repository\.
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\. Limits depend on memory, model terms and provider selection; local mode is distinct from optional remote chat\.
+- **Tags:** community\-discovery, reddit, public repository, Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/janhq/jan>) · [Source 2](<https://github.com/janhq/jan/blob/main/README.md>) · [Source 3](<https://github.com/janhq/jan/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1t7vp9v>) · [Source 5](<https://github.com/janhq/jan/blob/HEAD/README.md>) · [Source 6](<https://github.com/janhq/jan/blob/HEAD/LICENSE>) · [Source 7](<https://huggingface.co/docs/hub/main/local-apps>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache\-licensed desktop application can run downloaded models locally\. (2026-12-30) · [Evidence 1](<https://github.com/janhq/jan/blob/HEAD/README.md>)
+- Offline use: **yes** · Hub local\-apps guide documents offline operation; remote providers are optional\. (2026-12-30) · [Evidence 1](<https://github.com/janhq/jan/blob/HEAD/README.md>) · [Evidence 2](<https://huggingface.co/docs/hub/main/local-apps>)
+- Mac compatibility: **yes** · README platform table includes macOS\. macOS 13\.6\+ minimum documented\. (2026-12-30) · [Evidence 1](<https://github.com/janhq/jan/blob/main/README.md>) · [Evidence 2](<https://github.com/janhq/jan/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1t7vp9v>)
+
+### [KoboldCpp](<https://github.com/lostruins/koboldcpp>)
+
+**What it is:** repo · local · Serve GGUF models with a standalone inference package and web interface\.
+
+- **Setup:** Download appropriate platform executable and GGUF weights\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** See repository license text
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/lostruins/koboldcpp>) · [Source 2](<https://github.com/LostRuins/koboldcpp>) · [Source 3](<https://github.com/LostRuins/koboldcpp/blob/concedo/README.md>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README explicitly describes free local model software\. (2026-12-30) · [Evidence 1](<https://github.com/LostRuins/koboldcpp/blob/concedo/README.md>)
+- Offline use: **yes** · Local GGUF execution on the user's own computer; initialize weights first\. (2026-12-30) · [Evidence 1](<https://github.com/LostRuins/koboldcpp/blob/concedo/README.md>)
+- Mac compatibility: **yes** · README lists macOS executables\. (2026-12-30) · [Evidence 1](<https://github.com/LostRuins/koboldcpp/blob/concedo/README.md>)
+- Browser-based: **yes** · README directs user to local browser interface\. (2026-12-30) · [Evidence 1](<https://github.com/LostRuins/koboldcpp/blob/concedo/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [KTransformers](<https://github.com/kvcache-ai/ktransformers>)
+
+**What it is:** repo · local · Experiment with heterogeneous inference and model\-specific optimizations\.
+
+- **Setup:** Follow GPU/CPU environment requirements and supported model list\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kvcache-ai/ktransformers>) · [Source 2](<https://github.com/kvcache-ai/ktransformers/blob/main/README.md>) · [Source 3](<https://github.com/kvcache-ai/ktransformers/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [LibreChat](<https://github.com/librechat-ai/librechat>)
+
+**What it is:** repo · local · Run a self\-hosted chat interface across multiple supported model providers\.
+
+- **Setup:** Use the documented deployment and configure credentials for chosen providers\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/librechat-ai/librechat>) · [Source 2](<https://github.com/LibreChat-AI/LibreChat>) · [Source 3](<https://github.com/LibreChat-AI/LibreChat/blob/main/README.md>) · [Source 4](<https://github.com/LibreChat-AI/LibreChat/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README documents browser\-based user and admin UI\. (2026-12-30) · [Evidence 1](<https://github.com/LibreChat-AI/LibreChat/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [Llama Runner](<https://github.com/merlinwarage/llama-runner>)
+
+**What it is:** repo · local · Manage local llama\.cpp configurations and experiments\.
+
+- **Setup:** Follow documented builds and compatible inference binaries\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Windows and Python 3\.10\+ only per current README\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/merlinwarage/llama-runner>) · [Source 2](<https://github.com/merlinwarage/Llama-Runner>) · [Source 3](<https://github.com/merlinwarage/Llama-Runner/blob/main/README.md>) · [Source 4](<https://github.com/merlinwarage/Llama-Runner/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
 
 ### [llama\.cpp](<https://github.com/ggml-org/llama.cpp>)
 
@@ -636,6 +1274,117 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Text &amp; scripting, Local models and inference
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ggml-org/llama.cpp>) · [Source 2](<https://github.com/ggml-org/llama.cpp/blob/HEAD/README.md>) · [Source 3](<https://github.com/ggml-org/llama.cpp/blob/HEAD/LICENSE>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Direct local inference from model files; software MIT, weights separate\. (2026-12-30) · [Evidence 1](<https://github.com/ggml-org/llama.cpp/blob/HEAD/README.md>)
+
+### [LlamaC](<https://github.com/merlinwarage/llamac>)
+
+**What it is:** repo · unknown · Use a compact Windows chat application for local model endpoints and local document reading\.
+
+- **Setup:** Portable Windows executable; connect supported model server\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Windows 10/11; December Reddit post described Vellium but current repository documents LlamaC\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/merlinwarage/llamac>) · [Source 2](<https://github.com/merlinwarage/LlamaC>) · [Source 3](<https://github.com/merlinwarage/LlamaC/blob/main/README.md>) · [Source 4](<https://github.com/merlinwarage/LlamaC/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
+### [LLM Compressor](<https://github.com/vllm-project/llm-compressor>)
+
+**What it is:** repo · local · Compress and quantize supported LLM checkpoints for vLLM deployment with explicit reproducible calibration settings\.
+
+- **Setup:** Python/GPU package, model and representative calibration dataset; evaluate before deployment\.
+- **Access and cost:** Free source; model weights and GPU compute separate\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Quantization can degrade task quality; hardware and kernel support must be verified\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vllm-project/llm-compressor>) · [Source 2](<https://github.com/vllm-project/llm-compressor/blob/HEAD/README.md>) · [Source 3](<https://github.com/vllm-project/llm-compressor/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/neuralmagic>) · [Source 5](<https://huggingface.co/context-labs/neuralmagic-llama-3.1-8b-instruct-FP8>)
+
+### [LobeHub](<https://github.com/lobehub/lobehub>)
+
+**What it is:** repo · unknown · Run a configurable conversational interface with integrations for LLMs\.
+
+- **Setup:** Follow repo's current self\-host setup; connect provider\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** LobeHub Community License \(commercial derivative restrictions\)
+- **Suggested model effort:** High
+- **Limits / check first:** Community license adds commercial derivative\-work restrictions\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/lobehub/lobehub>) · [Source 2](<https://github.com/lobehub/lobehub/blob/canary/README.md>) · [Source 3](<https://github.com/lobehub/lobehub/blob/canary/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [Magnitude](<https://github.com/magnitudedev/magnitude>)
+
+**What it is:** repo · local · Explore an inference engine that shares model storage and computation across available memory resources\.
+
+- **Setup:** Use supported install and a compatible local model; inspect RAM, GPU and disk requirements\.
+- **Access and cost:** Public source; model weights and hardware requirements vary, no guaranteed free performance\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** Publisher claims about large\-model capacity are not speed guarantees\. Mac memory and storage trade\-offs need real benchmarks\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/magnitudedev/magnitude>) · [Source 2](<https://github.com/magnitudedev/magnitude/blob/HEAD/README.md>) · [Source 3](<https://github.com/magnitudedev/magnitude/commit/0e9dec6e669cc40cbce0b1eea014e5f7d735b6fe>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README describes Apple Silicon/Mac\-compatible local install\. (2026-12-30) · [Evidence 1](<https://github.com/magnitudedev/magnitude/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-13.md>)
+
+### [mistral\.rs](<https://github.com/ericlbuehler/mistral.rs>)
+
+**What it is:** repo · local · Run accelerated inference in Rust through a server or embedded interface\.
+
+- **Setup:** Use binaries/build directions and compatible weights\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ericlbuehler/mistral.rs>) · [Source 2](<https://github.com/EricLBuehler/mistral.rs>) · [Source 3](<https://github.com/EricLBuehler/mistral.rs/blob/master/README.md>) · [Source 4](<https://github.com/EricLBuehler/mistral.rs/blob/master/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents macOS installation\. (2026-12-30) · [Evidence 1](<https://github.com/EricLBuehler/mistral.rs/blob/master/README.md>)
+- Browser-based: **yes** · README has Chat in Your Browser section\. (2026-12-30) · [Evidence 1](<https://github.com/EricLBuehler/mistral.rs/blob/master/README.md>)
+- Codex workflow: **yes** · README has explicit Codex endpoint configuration\. (2026-12-30) · [Evidence 1](<https://github.com/EricLBuehler/mistral.rs/blob/master/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [MLC LLM](<https://github.com/mlc-ai/mlc-llm>)
+
+**What it is:** repo · local · Compile and deploy supported LLMs across several device platforms using ML compiler/runtime tooling\.
+
+- **Setup:** Install platform\-specific MLC CLI/runtime, compatible compiled model configuration or conversion tools\.
+- **Access and cost:** Free local runtime; model terms and hardware costs separate\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Compilation support, quantization and platform backends are model\-specific; verify artifacts\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mlc-ai/mlc-llm>) · [Source 2](<https://github.com/mlc-ai/mlc-llm/blob/HEAD/README.md>) · [Source 3](<https://github.com/mlc-ai/mlc-llm/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/mlc-ai/Qwen3-8B-q4f16_1-MLC>)
+
+### [MLX](<https://github.com/ml-explore/mlx>)
+
+**What it is:** repo · local · Apple Silicon\-focused array and neural network framework used by lightweight local text, image and audio pipelines\.
+
+- **Setup:** Install Python MLX on supported Mac; choose a model\-specific MLX implementation\.
+- **Access and cost:** Free library and local computation\.
+- **License:** MIT\.
+- **Suggested model effort:** High
+- **Limits / check first:** Framework is not itself a creative model; hardware and converted model support determine quality and speed\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ml-explore/mlx>) · [Source 2](<https://github.com/ml-explore/mlx/blob/HEAD/README.md>) · [Source 3](<https://github.com/ml-explore/mlx/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/hub/main/local-apps>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT\-licensed native framework runs locally\. (2026-12-30) · [Evidence 1](<https://github.com/ml-explore/mlx/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Apple Silicon macOS installation documented\. (2026-12-30) · [Evidence 1](<https://github.com/ml-explore/mlx/blob/HEAD/README.md>)
+
 ### [MLX\-LM](<https://github.com/ml-explore/mlx-lm>)
 
 **What it is:** repo · local · Apple Silicon\-native text generation and LoRA experiments for creative scripts and local assistants\.
@@ -648,6 +1397,23 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Text &amp; scripting, Local models and inference
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ml-explore/mlx-lm>) · [Source 2](<https://github.com/ml-explore/mlx-lm/blob/HEAD/README.md>) · [Source 3](<https://github.com/ml-explore/mlx-lm/blob/HEAD/LICENSE>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT package generates locally; model licenses and memory separate\. (2026-12-30) · [Evidence 1](<https://github.com/ml-explore/mlx-lm/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Designed for Apple silicon; memory limits apply\. (2026-12-30) · [Evidence 1](<https://github.com/ml-explore/mlx-lm/blob/HEAD/README.md>)
+
+### [MS\-SWIFT 5](<https://github.com/modelscope/ms-swift>)
+
+**What it is:** repo · both · Unified training workflows for adapting multimodal or language models, reusable data/reward/sampling components and agent training\.
+
+- **Setup:** Python and suitable model/training backend; configure a bounded SFT or LoRA run before scaling; remote clusters optional\.
+- **Access and cost:** Apache source free; local GPU/training costs or explicitly paid remote service\.
+- **License:** Apache\-2\.0 code; datasets/checkpoints under separate terms\.
+- **Suggested model effort:** High
+- **Limits / check first:** Research training pipelines demand careful data permission, metrics and infrastructure; not automatically faster or better\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/modelscope/ms-swift>) · [Source 2](<https://github.com/modelscope/ms-swift/blob/HEAD/README.md>) · [Source 3](<https://github.com/modelscope/ms-swift/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age>)
+
 ### [Ollama](<https://github.com/ollama/ollama>)
 
 **What it is:** repo · both · Convenient local model lifecycle and inference interface for applications\.
@@ -658,7 +1424,134 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Small quantized model first; no need for frontier model for simple offline extraction\.
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Local models and inference
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ollama/ollama>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ollama/ollama>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) · [Source 3](<https://github.com/ollama/ollama/blob/HEAD/README.md>) · [Source 4](<https://docs.ollama.com/integrations/codex>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Local runtime available under MIT; model terms and hardware separate\. (2026-12-30) · [Evidence 1](<https://github.com/ollama/ollama/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Native macOS installer described\. (2026-12-30) · [Evidence 1](<https://github.com/ollama/ollama/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Maintainer documents using Codex CLI with Ollama; model weights and API path separate\. (2026-12-30) · [Evidence 1](<https://docs.ollama.com/integrations/codex>)
+
+### [ONNX Runtime](<https://github.com/microsoft/onnxruntime>)
+
+**What it is:** repo · local · Run exported ONNX graphs on supported CPUs, GPUs, mobile or browser execution providers\.
+
+- **Setup:** Install platform/runtime package and validated ONNX model; choose provider; compare output against reference\.
+- **Access and cost:** Free runtime; models and hardware separately licensed/costed\.
+- **License:** MIT\.
+- **Suggested model effort:** High
+- **Limits / check first:** Not all operations/accelerators supported on each platform; format export validation essential\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/onnxruntime>) · [Source 2](<https://github.com/microsoft/onnxruntime/blob/HEAD/README.md>) · [Source 3](<https://github.com/microsoft/onnxruntime/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/transformers.js/main/en/guides/webgpu>)
+
+### [Open WebUI](<https://github.com/open-webui/open-webui>)
+
+**What it is:** repo · local · Host a browser interface for local or remote models, chats and tools\.
+
+- **Setup:** Deploy using documented Docker setup or package; connect an inference provider\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Open WebUI License \(custom branding terms\)
+- **Suggested model effort:** High
+- **Limits / check first:** Custom Open WebUI license includes branding conditions; not plain BSD\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/open-webui/open-webui>) · [Source 2](<https://github.com/open-webui/open-webui/blob/main/README.md>) · [Source 3](<https://github.com/open-webui/open-webui/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README documents entirely offline use with local models; cloud APIs require network\. (2026-12-30) · [Evidence 1](<https://github.com/open-webui/open-webui/blob/main/README.md>)
+- Mac compatibility: **yes** · README documents macOS setup\. (2026-12-30) · [Evidence 1](<https://github.com/open-webui/open-webui/blob/main/README.md>)
+- Browser-based: **yes** · README documents self\-hosted web platform\. (2026-12-30) · [Evidence 1](<https://github.com/open-webui/open-webui/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [Optimum ONNX](<https://github.com/huggingface/optimum-onnx>)
+
+**What it is:** repo · local · Export and optimize supported transformer models for ONNX Runtime delivery and smaller deployment stacks\.
+
+- **Setup:** Python ONNX extras, compatible model, target opset/runtime; test exported model on target device\.
+- **Access and cost:** Free local code; runtime/hardware and model terms separate\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Unsupported operations, numerical changes and provider mismatches require comparison with original model\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/optimum-onnx>) · [Source 2](<https://github.com/huggingface/optimum-onnx/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/optimum-onnx/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/optimum-onnx/index>)
+
+### [oterm](<https://github.com/ggozad/oterm>)
+
+**What it is:** repo · local · Access Ollama locally through a terminal interface\.
+
+- **Setup:** Install terminal client; run Ollama endpoint\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ggozad/oterm>) · [Source 2](<https://github.com/ggozad/oterm/blob/main/README.md>) · [Source 3](<https://github.com/ggozad/oterm/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [OvertChat](<https://github.com/yoloyash/overtchat>)
+
+**What it is:** repo · local · Self\-host an interface combining local chat, speech and agent control\.
+
+- **Setup:** Review repository requirements and isolate execution permissions\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/yoloyash/overtchat>) · [Source 2](<https://github.com/yoloyash/overtchat/blob/main/README.md>) · [Source 3](<https://github.com/yoloyash/overtchat/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1wgcpww>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README lists direct macOS client\. (2026-12-30) · [Evidence 1](<https://github.com/yoloyash/overtchat/blob/main/README.md>)
+- Browser-based: **yes** · README includes Web client\. (2026-12-30) · [Evidence 1](<https://github.com/yoloyash/overtchat/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1wgcpww>)
+
+### [Parllama](<https://github.com/paulrobello/parllama>)
+
+**What it is:** repo · local · Manage and chat with Ollama models from a TUI\.
+
+- **Setup:** Install TUI; connect Ollama API\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/paulrobello/parllama>) · [Source 2](<https://github.com/paulrobello/parllama/blob/main/README.md>) · [Source 3](<https://github.com/paulrobello/parllama/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents native macOS support\. (2026-12-30) · [Evidence 1](<https://github.com/paulrobello/parllama/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+### [PEFT](<https://github.com/huggingface/peft>)
+
+**What it is:** repo · local · Parameter\-efficient model adaptation with LoRA and other small trainable adapters instead of full\-weight updates\.
+
+- **Setup:** Install Python library and compatible base model; train, save, reload adapter and compare fresh output\.
+- **Access and cost:** Free code; base weights and training hardware terms/cost separate\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Merging adapter/quantization versions has reported numerical pitfalls; verify trained and merged artifacts separately\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/peft>) · [Source 2](<https://github.com/huggingface/peft/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/peft/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/peft/index>) · [Source 5](<https://discuss.huggingface.co/t/five-more-measured-notes-for-peft-with-runnable-checks/192375>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discuss.huggingface.co/t/five-more-measured-notes-for-peft-with-runnable-checks/192375>)
+
+### [Safetensors](<https://github.com/huggingface/safetensors>)
+
+**What it is:** repo · local · Tensor checkpoint serialization with format parsing that avoids arbitrary pickle code execution; useful for handling trusted downloaded weights\.
+
+- **Setup:** Python/Rust bindings, check exact revision and inspect tensor names/shapes before conversion\.
+- **Access and cost:** Free library; checkpoint storage/download may vary\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Format safety is not a proof the model, accompanying code or contents are trustworthy; verify provenance and licenses\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/safetensors>) · [Source 2](<https://github.com/huggingface/safetensors/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/safetensors/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/safetensors/index>)
 
 ### [Sentence Transformers](<https://github.com/huggingface/sentence-transformers>)
 
@@ -672,6 +1565,96 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Local models and inference
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/sentence-transformers>)
 
+### [SGLang](<https://github.com/sgl-project/sglang>)
+
+**What it is:** repo · both · Optimized serving runtime for model APIs and batching with configurable cache/parallelism, useful only at measured inference scale\.
+
+- **Setup:** Python or compatible container, model checkpoint and GPU/backend\-specific settings; test local endpoint\.
+- **Access and cost:** Free code; cloud inference or managed endpoints billed separately\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Serving throughput claims vary by model, GPU and concurrency; small local users may not need infrastructure\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/sgl-project/sglang>) · [Source 2](<https://github.com/sgl-project/sglang/blob/HEAD/README.md>) · [Source 3](<https://github.com/sgl-project/sglang/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/transformers/en/community_integrations/sglang>) · [Source 5](<https://huggingface.co/docs/inference-endpoints/engines/sglang>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://huggingface.co/docs/transformers/en/community_integrations/sglang>)
+
+### [SillyTavern](<https://github.com/sillytavern/sillytavern>)
+
+**What it is:** repo · unknown · Build rich character\-chat and interactive fiction setups\.
+
+- **Setup:** Install frontend and connect a supported local or remote endpoint\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/sillytavern/sillytavern>) · [Source 2](<https://github.com/SillyTavern/SillyTavern>) · [Source 3](<https://github.com/SillyTavern/SillyTavern/blob/release/README.md>) · [Source 4](<https://github.com/SillyTavern/SillyTavern/blob/release/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1x80ci1>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1x80ci1>)
+
+### [TabbyAPI](<https://github.com/theroyallab/tabbyapi>)
+
+**What it is:** repo · local · Serve ExLlama models over a compatible HTTP API\.
+
+- **Setup:** Install supported environment and select compatible quantization\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/theroyallab/tabbyapi>) · [Source 2](<https://github.com/theroyallab/tabbyAPI>) · [Source 3](<https://github.com/theroyallab/tabbyAPI/blob/main/README.md>) · [Source 4](<https://github.com/theroyallab/tabbyAPI/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1x0ye23>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README documents built\-in browser chat client\. (2026-12-30) · [Evidence 1](<https://github.com/theroyallab/tabbyAPI/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1x0ye23>)
+
+### [Text Generation WebUI](<https://github.com/oobabooga/textgen>)
+
+**What it is:** repo · local · Explore local model inference using several compatible loaders\.
+
+- **Setup:** Use documented installer and supported loaders/weights\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/oobabooga/textgen>) · [Source 2](<https://github.com/oobabooga/textgen/blob/main/README.md>) · [Source 3](<https://github.com/oobabooga/textgen/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1x0ye23>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README explicitly states offline private mode\. (2026-12-30) · [Evidence 1](<https://github.com/oobabooga/textgen/blob/main/README.md>)
+- Mac compatibility: **yes** · README lists portable macOS builds\. (2026-12-30) · [Evidence 1](<https://github.com/oobabooga/textgen/blob/main/README.md>)
+- Browser-based: **yes** · README documents browser Web UI\. (2026-12-30) · [Evidence 1](<https://github.com/oobabooga/textgen/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1x0ye23>)
+
+### [Tokenizers](<https://github.com/huggingface/tokenizers>)
+
+**What it is:** repo · local · Fast text tokenization and custom vocabulary training for language datasets or model integration\.
+
+- **Setup:** Rust/Python/Node package with model tokenizer files; compare token counts against actual runtime\.
+- **Access and cost:** Free library; local computation\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Tokenizer choice differs by model, language and special tokens; counts don't directly predict agent bill\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/tokenizers>) · [Source 2](<https://github.com/huggingface/tokenizers/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/tokenizers/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/tokenizers/index>)
+
+### [torchao](<https://github.com/pytorch/ao>)
+
+**What it is:** repo · local · PyTorch\-native model quantization and optimization recipes for compression/accelerated execution on supported devices\.
+
+- **Setup:** Install matching PyTorch/torchao versions; calibrate or select appropriate mode; compare target backend\.
+- **Access and cost:** Free code; compute and weights separate\.
+- **License:** BSD\-3\-Clause repository license \(check individual contributions/deps\)\.
+- **Suggested model effort:** High
+- **Limits / check first:** Hardware\-dependent performance and numerical changes; not universal GPU acceleration\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/pytorch/ao>) · [Source 2](<https://github.com/pytorch/ao/blob/HEAD/README.md>) · [Source 3](<https://github.com/pytorch/ao/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/transformers/quantization/torchao>) · [Source 5](<https://huggingface.co/blog/diffusers-quantization>)
+
 ### [Transformers](<https://github.com/huggingface/transformers>)
 
 **What it is:** repo · local · Model loading/inference/training components for text, vision and other modalities\.
@@ -683,6 +1666,54 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Local models and inference
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/transformers>)
+
+### [Transformers\.js](<https://github.com/huggingface/transformers.js>)
+
+**What it is:** repo · local · Browser or Node inference for text/vision/audio tasks, e\.g\. local game classification, embedding and captions without a backend\.
+
+- **Setup:** JavaScript npm package; supported ONNX models, WASM CPU or compatible WebGPU; load/cache locally\.
+- **Access and cost:** Free code, on\-device inference; optional model download and device compute\.
+- **License:** Apache\-2\.0; model\-specific licensing\.
+- **Suggested model effort:** High
+- **Limits / check first:** Browser model/operator support and memory vary; check actual WebGPU/WASM fallback and quantized accuracy\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/transformers.js>) · [Source 2](<https://github.com/huggingface/transformers.js/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/transformers.js/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/ml-web-games>) · [Source 5](<https://huggingface.co/blog/transformersjs-v4>) · [Source 6](<https://huggingface.co/docs/transformers.js/index>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache\-licensed on\-device runtime; model terms remain separate\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/transformers.js/blob/HEAD/README.md>)
+- Offline use: **yes** · v4 official article documents offline operation after initial runtime/model cache; cache must remain available\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/transformers.js/blob/HEAD/README.md>) · [Evidence 2](<https://huggingface.co/blog/transformersjs-v4>)
+- Browser-based: **yes** · In\-browser inference via WASM/WebGPU\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/transformers.js/blob/HEAD/README.md>)
+
+### [TRL](<https://github.com/huggingface/trl>)
+
+**What it is:** repo · local · Post\-training workflows including supervised fine\-tuning and preference or reward\-based optimization for a focused model\.
+
+- **Setup:** Python package, compatible model/data and training setup; use documented algorithm and bounded eval\.
+- **Access and cost:** Free library; model, dataset, GPU and optional API costs\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Reward hacking and data leakage can distort apparent improvements; measure held\-out behavior\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/trl>) · [Source 2](<https://github.com/huggingface/trl/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/trl/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/unsloth-trl>) · [Source 5](<https://huggingface.co/docs/trl/index>)
+
+### [Unsloth](<https://github.com/unslothai/unsloth>)
+
+**What it is:** repo · both · Optimized fine\-tuning helpers for supported language and other models to experiment with bounded adapter training\.
+
+- **Setup:** Install supported GPU/Python stack or run configured HF Job; choose compatible model/data and verify training\.
+- **Access and cost:** Free source; paid product tiers or cloud GPU Jobs may cost, temporary promotions not assumed ongoing\.
+- **License:** Apache\-2\.0 core; AGPL\-3\.0 Desktop and Studio UI, as separately stated by repository; model licenses separate\.
+- **Suggested model effort:** High
+- **Limits / check first:** Claimed speedups are hardware/model specific; evaluate quality/VRAM locally before switching pipelines\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/unslothai/unsloth>) · [Source 2](<https://github.com/unslothai/unsloth/blob/HEAD/README.md>) · [Source 3](<https://github.com/unslothai/unsloth/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/unsloth-trl>) · [Source 5](<https://huggingface.co/blog/unsloth-jobs>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache core and AGPL UI support local models; hardware and weights separate\. (2026-12-30) · [Evidence 1](<https://github.com/unslothai/unsloth/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Desktop macOS build and Mac installation documented; accelerating training on a specific Mac must be checked separately\. (2026-12-30) · [Evidence 1](<https://github.com/unslothai/unsloth/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Official README explicitly supports Codex and documents unsloth start codex\. (2026-12-30) · [Evidence 1](<https://github.com/unslothai/unsloth/blob/HEAD/README.md>)
 
 ### [vLLM](<https://github.com/vllm-project/vllm>)
 
@@ -696,6 +1727,23 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Local models and inference
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vllm-project/vllm>)
 
+### [WebLLM](<https://github.com/mlc-ai/web-llm>)
+
+**What it is:** repo · local · WebGPU\-accelerated browser LLM runtime for local interactive chat/dialogue experiments and privacy\-preserving pages\.
+
+- **Setup:** Install npm library, supported compiled MLC weights and WebGPU browser; use worker to keep UI responsive\.
+- **Access and cost:** Free library/local inference; weights must be downloaded and licensed separately\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** No server doesn't mean all files work offline by default; cache and test devices, memory and model support\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mlc-ai/web-llm>) · [Source 2](<https://github.com/mlc-ai/web-llm/blob/HEAD/README.md>) · [Source 3](<https://github.com/mlc-ai/web-llm/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/llama32>) · [Source 5](<https://huggingface.co/mlc-ai/Qwen3-8B-q4f16_1-MLC>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache\-licensed on\-device runtime; models individually licensed\. (2026-12-30) · [Evidence 1](<https://github.com/mlc-ai/web-llm/blob/HEAD/README.md>)
+- Browser-based: **yes** · WebGPU inference runs in\-browser, no server needed\. (2026-12-30) · [Evidence 1](<https://github.com/mlc-ai/web-llm/blob/HEAD/README.md>)
+
 ## Audio, speech &amp; sound
 
 ### [Audacity](<https://github.com/audacity/audacity>)
@@ -708,7 +1756,31 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Low
 - **Limits / check first:** Noise reduction and gain can distort voice; test decoded export and levels\. Review narration, effects and ambience quality before export\.
 - **Tags:** general, Audio editing, Audio and speech
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/audacity/audacity>) · [Source 2](<https://github.com/audacity/audacity/blob/HEAD/README.md>) · [Source 3](<https://github.com/audacity/audacity/blob/HEAD/LICENSE.txt>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/audacity/audacity>) · [Source 2](<https://github.com/audacity/audacity/blob/HEAD/README.md>) · [Source 3](<https://github.com/audacity/audacity/blob/HEAD/LICENSE.txt>) · [Source 4](<https://www.audacityteam.org>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Developer explicitly describes free/open source desktop software\. (2026-12-30) · [Evidence 1](<https://www.audacityteam.org>)
+- Mac compatibility: **yes** · macOS listed among supported operating systems\. (2026-12-30) · [Evidence 1](<https://www.audacityteam.org>)
+
+### [Audacity MCP](<https://github.com/tachyonshuggy/audacity-mcp>)
+
+**What it is:** repo · local · Expose Audacity cleanup, fades, labels, import/export and macros to MCP clients\.
+
+- **Setup:** Enable Audacity mod\-script\-pipe and configure server per README\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Local process access; use a duplicate of audio; verify version compatibility\. Last repository push 2026\-05\-05\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/tachyonshuggy/audacity-mcp>) · [Source 2](<https://forum.audacityteam.org/t/audacity-mcp-control-audacity-with-natural-language-w-claude/152456>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **unknown** · Local Audacity pipe; agent model may need network\. (2026-12-30) · [Evidence 1](<https://github.com/tachyonshuggy/audacity-mcp>) · [Evidence 2](<https://forum.audacityteam.org/t/audacity-mcp-control-audacity-with-natural-language-w-claude/152456>)
+- Mac compatibility: **yes** · Maintainer explicitly documents macOS as supported\. (2026-12-30) · [Evidence 1](<https://github.com/tachyonshuggy/audacity-mcp>) · [Evidence 2](<https://forum.audacityteam.org/t/audacity-mcp-control-audacity-with-natural-language-w-claude/152456>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.audacityteam.org/t/audacity-mcp-control-audacity-with-natural-language-w-claude/152456>)
 
 ### [AudioCraft](<https://github.com/facebookresearch/audiocraft>)
 
@@ -733,6 +1805,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Language coverage and consent for reference voices must be checked; no claim of Nepali support\.
 - **Tags:** general, Voice generation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/QwenAudio/CosyVoice>) · [Source 2](<https://github.com/QwenAudio/CosyVoice/blob/HEAD/README.md>) · [Source 3](<https://github.com/QwenAudio/CosyVoice/blob/HEAD/LICENSE>)
+
+### [De\-Breather for Audacity](<https://github.com/meantemperature/debreather-for-audacity>)
+
+**What it is:** repo · local · Mark and reduce breaths in voiceover to preserve natural narration\.
+
+- **Setup:** Install Nyquist detect/reduce plug\-ins inside Audacity\.
+- **Access and cost:** Public code visible; commercial rights/cost not verified\.
+- **License:** License not identified by primary repository metadata; verify explicit terms before reuse\.
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Tuning required for different voices; confirm labels before reduction\. Last repository push 2026\-04\-28\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/MeanTemperature/DeBreather-for-Audacity>) · [Source 2](<https://forum.audacityteam.org/t/de-breather-spectral-breath-detection-and-reduction-for-spoken-word-recordings/152304>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.audacityteam.org/t/de-breather-spectral-breath-detection-and-reduction-for-spoken-word-recordings/152304>)
 
 ### [F5\-TTS](<https://github.com/swivid/f5-tts>)
 
@@ -770,6 +1856,44 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Voice generation, Audio and speech
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/hexgrad/kokoro>) · [Source 2](<https://github.com/hexgrad/kokoro/blob/HEAD/README.md>) · [Source 3](<https://github.com/hexgrad/kokoro/blob/HEAD/LICENSE>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents Apple silicon inference acceleration\. (2026-12-30) · [Evidence 1](<https://github.com/hexgrad/kokoro/blob/HEAD/README.md>)
+
+### [MLX Audio](<https://github.com/blaizzy/mlx-audio>)
+
+**What it is:** repo · local · Local speech/audio model inference on Apple Silicon; useful for captioning, original narration experiments and audio pipelines\.
+
+- **Setup:** Python/MLX package, compatible converted checkpoint; documented CLI/API or Swift\-specific integration\.
+- **Access and cost:** Free source local runtime; model access, file sizes and model license vary\.
+- **License:** MIT code; each model separately licensed\.
+- **Suggested model effort:** High
+- **Limits / check first:** Nepali not guaranteed by toolkit; verify speaker consent, language, memory and actual audio quality\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/blaizzy/mlx-audio>) · [Source 2](<https://github.com/blaizzy/mlx-audio/blob/HEAD/README.md>) · [Source 3](<https://github.com/blaizzy/mlx-audio/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/mlx-community/fish-audio-drama-3-4bit>) · [Source 5](<https://huggingface.co/aruntemme/maya2-native-mlx-bf16>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT code runs locally; compatible checkpoints separately licensed\. (2026-12-30) · [Evidence 1](<https://github.com/blaizzy/mlx-audio/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Apple Silicon M1–M4 support and macOS installation documented\. (2026-12-30) · [Evidence 1](<https://github.com/blaizzy/mlx-audio/blob/HEAD/README.md>)
+
+### [NeuTTS Mini 1](<https://github.com/neuphonic/neutts>)
+
+**What it is:** repo · local · On\-device TTS with streaming word timings for narration/caption synchronization on CPUs and Apple devices\.
+
+- **Setup:** Python package or documented Swift/C runtime; request access to Mini 1 weights; use permitted speaker references\.
+- **Access and cost:** No hosted API required after authorized download; research and limited commercial usage subject to license\.
+- **License:** NeuTTS Open License 1\.1 for Mini 1; encoder Apache\-2\.0, Japanese dictionary BSD\-3\-Clause; other variants differ\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Nine supported languages exclude Nepali; gated checkpoint needs consent/account; never clone a voice without permission; no measured audio quality here\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/neuphonic/neutts>) · [Source 2](<https://github.com/neuphonic/neutts/blob/HEAD/README.md>) · [Source 3](<https://github.com/neuphonic/neutts/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/neuphonic/neutts-mini-1>) · [Source 5](<https://huggingface.co/spaces/neuphonic/neutts-mini-1>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · Offline after authorized model download; text and audio stay on device\. (2026-12-30) · [Evidence 1](<https://github.com/neuphonic/neutts/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Apple Silicon macOS 13\+ explicitly documented\. (2026-12-30) · [Evidence 1](<https://github.com/neuphonic/neutts/blob/HEAD/README.md>)
+
 ### [Pedalboard](<https://github.com/spotify/pedalboard>)
 
 **What it is:** repo · local · Python batch processing of voice and sound effect tracks with compressors, EQ, filters and plugin automation\.
@@ -793,6 +1917,22 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Check language and individual voice rights; local CPU quality varies\.
 - **Tags:** general, Voice generation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/OHF-Voice/piper1-gpl>) · [Source 2](<https://github.com/OHF-Voice/piper1-gpl/blob/HEAD/README.md>) · [Source 3](<https://github.com/OHF-Voice/piper1-gpl/blob/HEAD/COPYING>) · [Source 4](<https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md>)
+
+### [Qwen3\-TTS](<https://github.com/qwenlm/qwen3-tts>)
+
+**What it is:** repo · local · Multilingual text\-to\-speech family with voice design, streaming and supported speaker\-reference modes for original narration\.
+
+- **Setup:** Python package and suitable official checkpoint, compatible PyTorch hardware; use consented voices\.
+- **Access and cost:** Free code and selected Apache\-licensed official weights; optional hosted inference/compute may cost\.
+- **License:** Apache\-2\.0 code and referenced 0\.6B Base/1\.7B VoiceDesign checkpoint cards\.
+- **Suggested model effort:** High
+- **Limits / check first:** Ten documented major languages do not include Nepali; validate actual narration and rights to speaker identity\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/qwenlm/qwen3-tts>) · [Source 2](<https://github.com/QwenLM/Qwen3-TTS>) · [Source 3](<https://github.com/QwenLM/Qwen3-TTS/blob/HEAD/README.md>) · [Source 4](<https://github.com/QwenLM/Qwen3-TTS/blob/HEAD/LICENSE>) · [Source 5](<https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base>) · [Source 6](<https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Repository and referenced official checkpoint cards use Apache\-2\.0; compatible device required\. (2026-12-30) · [Evidence 1](<https://github.com/QwenLM/Qwen3-TTS/blob/HEAD/README.md>) · [Evidence 2](<https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base>)
 
 ### [SAM Audio](<https://github.com/facebookresearch/sam-audio>)
 
@@ -818,6 +1958,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Audio assets and sound effects
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/wyzowl/sfx-kit>)
 
+### [sherpa\-onnx](<https://github.com/k2-fsa/sherpa-onnx>)
+
+**What it is:** repo · local · Portable local speech recognition, TTS, speaker and wake\-word functions using compatible ONNX models\.
+
+- **Setup:** Use platform packages/API or CLI and supported pretrained model; documented mobile/Mac/native/WASM paths\.
+- **Access and cost:** Free code/local runtime; weights have individual licenses and hardware needs\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Model quality, language support and platform coverage vary; confirm chosen checkpoints and voice permissions\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/k2-fsa/sherpa-onnx>) · [Source 2](<https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/README.md>) · [Source 3](<https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/spaces/k2-fsa/text-to-speech/blob/main/model.py>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache code; model terms separate\. (2026-12-30) · [Evidence 1](<https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/README.md>)
+- Offline use: **yes** · Offline ASR and TTS available with appropriate local models; streaming APIs differ\. (2026-12-30) · [Evidence 1](<https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Platform table explicitly includes macOS arm64 and x64\. (2026-12-30) · [Evidence 1](<https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/README.md>)
+- Browser-based: **yes** · WASM browser inference versions and examples documented\. (2026-12-30) · [Evidence 1](<https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/README.md>)
+
 ### [Soundstage Cues](<https://github.com/itsdways/soundstage-cues>)
 
 **What it is:** repo · local · Author repeatable spatial ambience and non\-musical interaction effects using editable cues and WAV exports\.
@@ -830,7 +1989,133 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** community, local, verified source, Audio &amp; speech
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/soundstage-cues>)
 
+### [Speakrail](<https://github.com/speakrail/speakrail>)
+
+**What it is:** repo · local · Experiment with a local full\-duplex speech agent\.
+
+- **Setup:** Follow supported GPU/model setup; benchmark on actual hardware\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Medium
+- **Limits / check first:** NVIDIA 12GB\+ GPU documented; author\-reported latency not independently benchmarked\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/speakrail/speakrail>) · [Source 2](<https://github.com/speakrail/speakrail/blob/main/README.md>) · [Source 3](<https://github.com/speakrail/speakrail/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLM/comments/1wz22gp/speakrail_a_local_voice_agent_that_rivals_gptlive>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README documents browser microphone frontend\. (2026-12-30) · [Evidence 1](<https://github.com/speakrail/speakrail/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLM/comments/1wz22gp/speakrail_a_local_voice_agent_that_rivals_gptlive>)
+
+### [Stem Fission](<https://github.com/facebookresearch/stem-fission>)
+
+**What it is:** repo · local · Separate stems of your own or authorized audio using a research model\.
+
+- **Setup:** Python3\.11\+; documented uv install; Large model requires several GB of model weights and GPU memory\.
+- **Access and cost:** MIT code/weights as documented; check dependency encoder licenses and compute costs\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** GPU strongly recommended; quality varies by source recording\. Do not extract externally protected music\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/facebookresearch/stem-fission>) · [Source 2](<https://github.com/facebookresearch/stem-fission/blob/HEAD/README.md>) · [Source 3](<https://github.com/facebookresearch/stem-fission/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51094636>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51094636>)
+
+### [Web Audio Three\.js Starter](<https://github.com/7g3n/web-audio-threejs-starter>)
+
+**What it is:** repo · local · Prototype local audio\-driven effects with React Three Fiber\.
+
+- **Setup:** Follow npm setup and use browser Web Audio controls\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Starter not full editing/export suite; browser autoplay constraints\. Last repository push 2026\-08\-01\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/7g3n/web-audio-threejs-starter>) · [Source 2](<https://discourse.threejs.org/t/audio-reactive-3d-visualizer-three-js-web-audio-api-with-in-browser-mp4-export/92234>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/7g3n/web-audio-threejs-starter>) · [Evidence 2](<https://discourse.threejs.org/t/audio-reactive-3d-visualizer-three-js-web-audio-api-with-in-browser-mp4-export/92234>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/audio-reactive-3d-visualizer-three-js-web-audio-api-with-in-browser-mp4-export/92234>)
+
 ## Automation &amp; productivity
+
+### [Agent HUD Open](<https://github.com/jazzenchen/agent-hud-open>)
+
+**What it is:** repo · local · View coding session activity, usage indicators and pending attention from one desktop HUD\.
+
+- **Setup:** Native desktop installer/CLI per upstream docs; review supported client fields\.
+- **Access and cost:** Source available to browse under Apache 2\.0; model calls and platform integration separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Medium
+- **Limits / check first:** Usage labels may be provider estimates; check official quotas before planning\. Session telemetry can contain private data\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/jazzenchen/agent-hud-open>) · [Source 2](<https://github.com/jazzenchen/agent-hud-open/blob/HEAD/README.md>) · [Source 3](<https://github.com/jazzenchen/agent-hud-open/commit/3b1f608357f6d0045dea1e2c75d0e4e01698ad23>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents Mac Homebrew and Codex support\. (2026-12-30) · [Evidence 1](<https://github.com/jazzenchen/agent-hud-open/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README documents Mac Homebrew and Codex support\. (2026-12-30) · [Evidence 1](<https://github.com/jazzenchen/agent-hud-open/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md>)
+
+### [Agent Standup](<https://github.com/atoll92/agent-standup>)
+
+**What it is:** repo · local · Observe existing coding\-agent sessions via visual replay and activity status instead of stopping runs for updates\.
+
+- **Setup:** VS Code extension, terminal command or macOS desktop app reads local rollout records\.
+- **Access and cost:** Free local viewer; optional reviewing agents may incur model usage\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Unofficial; session formats change; read\-only playback differs from optional reviewer and messaging modes that can transmit source data\. Default\-branch commit dated 2026\-12\-28\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/atoll92/agent-standup>) · [Source 2](<https://github.com/Atoll92/agent-standup>) · [Source 3](<https://github.com/Atoll92/agent-standup/blob/HEAD/README.md>) · [Source 4](<https://github.com/Atoll92/agent-standup/commit/9403fa7439b207a6ddadc23630db6c48903d2cac>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README offers free Mac download and documents Codex local rollouts\. (2026-12-30) · [Evidence 1](<https://github.com/Atoll92/agent-standup/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · README offers free Mac download and documents Codex local rollouts\. (2026-12-30) · [Evidence 1](<https://github.com/Atoll92/agent-standup/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README offers free Mac download and documents Codex local rollouts\. (2026-12-30) · [Evidence 1](<https://github.com/Atoll92/agent-standup/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/openai/codex/discussions/54333>)
+
+### [AI Memory](<https://github.com/akitaonrails/ai-memory>)
+
+**What it is:** repo · local · Capture selected project context and hand off work between local coding CLI sessions\.
+
+- **Setup:** Local service and optional client hooks; review data storage and synchronization before enabling\.
+- **Access and cost:** Free local source; model and embedding configuration may incur optional costs\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Reads and writes session content; review scope, backups, and offline configuration\. Don't enable unsafe modes\. Default\-branch commit dated 2026\-12\-27\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/akitaonrails/ai-memory>) · [Source 2](<https://github.com/akitaonrails/ai-memory/blob/HEAD/README.md>) · [Source 3](<https://github.com/akitaonrails/ai-memory/commit/5d22708a12e72bce1e5a69ca947abc1b20a37ad2>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents supported macOS and Codex, native menu bar and local capture\. (2026-12-30) · [Evidence 1](<https://github.com/akitaonrails/ai-memory/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README documents supported macOS and Codex, native menu bar and local capture\. (2026-12-30) · [Evidence 1](<https://github.com/akitaonrails/ai-memory/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [Anarlog](<https://github.com/fastrepl/anarlog>)
+
+**What it is:** repo · local · Keep privately controlled meeting notes and transcription workflow with local storage and bring\-your\-own\-key options\.
+
+- **Setup:** Native desktop app with documented Mac install path; configure permitted microphone and model connections only if wanted\.
+- **Access and cost:** Free source; optional provider keys and model usage may cost\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Meeting recording requires consent; local storage isn't proof remote inference is disabled\. Never send sensitive content without authorization\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/fastrepl/anarlog>) · [Source 2](<https://github.com/fastrepl/anarlog/blob/HEAD/README.md>) · [Source 3](<https://github.com/fastrepl/anarlog/commit/0f748311e2e3574a172b514b08e2e501be75a41e>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents native macOS app\. (2026-12-30) · [Evidence 1](<https://github.com/fastrepl/anarlog/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md>)
 
 ### [Anthropic Sandbox Runtime](<https://github.com/anthropics/sandbox-runtime>)
 
@@ -843,6 +2128,44 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Privacy and productivity
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/anthropics/sandbox-runtime>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [Beads](<https://github.com/gastownhall/beads>)
+
+**What it is:** repo · local · Track project issues and dependencies across agent sessions using durable structured tasks\.
+
+- **Setup:** Local CLI with Git\-oriented workflows; explicit optional agent integrations alter files and hooks\.
+- **Access and cost:** Free local source; model/tool costs separate\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Review generated task state and keep hook/config changes scoped; avoid duplicating existing project notes\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gastownhall/beads>) · [Source 2](<https://github.com/gastownhall/beads/blob/HEAD/README.md>) · [Source 3](<https://github.com/gastownhall/beads/commit/0c7c59330f4d47d492923af2575eee1e7051941f>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents macOS support and a Codex\-aware setup command\. (2026-12-30) · [Evidence 1](<https://github.com/gastownhall/beads/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README documents macOS support and a Codex\-aware setup command\. (2026-12-30) · [Evidence 1](<https://github.com/gastownhall/beads/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [Claude Handoff](<https://github.com/neoacar/claude-handoff>)
+
+**What it is:** repo · local · Export and import individual agent sessions when changing computers, with path remapping and redaction\.
+
+- **Setup:** Node CLI; inspect export and dry\-run before importing; actual agent login remains necessary\.
+- **Access and cost:** Free local tool; Codex or Claude account still required for resumed inference\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Not official sync; README says forks cannot be exported and macOS is not directly tested; encrypted summaries and account\-bound fields may differ\. Default\-branch commit dated 2026\-12\-26\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/neoacar/claude-handoff>) · [Source 2](<https://github.com/NeoAcar/claude-handoff>) · [Source 3](<https://github.com/NeoAcar/claude-handoff/blob/HEAD/README.md>) · [Source 4](<https://github.com/NeoAcar/claude-handoff/commit/387836a660201e1388ecd8f5401c0fb8d0c6aa9c>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README provides Codex export and resume; local processing without separate service\. (2026-12-30) · [Evidence 1](<https://github.com/NeoAcar/claude-handoff/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README provides Codex export and resume; local processing without separate service\. (2026-12-30) · [Evidence 1](<https://github.com/NeoAcar/claude-handoff/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/openai/codex/issues/47087>)
 
 ### [Claude\-Mem](<https://github.com/thedotmack/claude-mem>)
 
@@ -868,6 +2191,46 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Privacy and productivity
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/steipete/CodexBar>)
 
+### [Dardo](<https://github.com/manurueda/dardo>)
+
+**What it is:** repo · local · Use voice commands to interact with a desktop coding assistant\.
+
+- **Setup:** Review official macOS Apple silicon requirements and permissions; connect a supported signed\-in Claude or Codex CLI\.
+- **Access and cost:** MIT source; chosen AI account/API may cost\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Microphone, accessibility and screen access are sensitive; audit and authorize permissions rather than bypass safeguards\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/manurueda/dardo>) · [Source 2](<https://github.com/manurueda/dardo/blob/HEAD/README.md>) · [Source 3](<https://github.com/manurueda/dardo/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51011192>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Apple silicon macOS14\+ (2026-12-30) · [Evidence 1](<https://github.com/manurueda/dardo/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Documented Codex CLI backend (2026-12-30) · [Evidence 1](<https://github.com/manurueda/dardo/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51011192>)
+
+### [deja\-vu](<https://github.com/vshulcz/deja-vu>)
+
+**What it is:** repo · local · Search local session histories from several coding agents, returning prior project decisions and working remedies\.
+
+- **Setup:** Standalone Go binary with CLI, TUI and optional MCP; inspect documented per\-client configuration\.
+- **Access and cost:** Free local indexing and search; no model calls required for its own search\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Indexes private session files; inspect retention and project isolation before enabling optional hooks or cross\-machine sync\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vshulcz/deja-vu>) · [Source 2](<https://github.com/vshulcz/deja-vu/blob/HEAD/README.md>) · [Source 3](<https://github.com/vshulcz/deja-vu/commit/d82718ae85f2a5d36bef1d08815c0b025fd8419a>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Local search uses SQLite FTS and no LLM calls; README includes Homebrew and Codex setup\. (2026-12-30) · [Evidence 1](<https://github.com/vshulcz/deja-vu/blob/HEAD/README.md>)
+- Offline use: **yes** · Local search uses SQLite FTS and no LLM calls; README includes Homebrew and Codex setup\. (2026-12-30) · [Evidence 1](<https://github.com/vshulcz/deja-vu/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Local search uses SQLite FTS and no LLM calls; README includes Homebrew and Codex setup\. (2026-12-30) · [Evidence 1](<https://github.com/vshulcz/deja-vu/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Local search uses SQLite FTS and no LLM calls; README includes Homebrew and Codex setup\. (2026-12-30) · [Evidence 1](<https://github.com/vshulcz/deja-vu/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/openai/codex/discussions/43598>)
+
 ### [Dify](<https://github.com/langgenius/dify>)
 
 **What it is:** repo · both · Visual platform for building RAG and AI workflows with managed run logs\.
@@ -879,6 +2242,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Workflow automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/langgenius/dify>) · [Source 2](<https://github.com/langgenius/dify/blob/main/LICENSE>) · [Source 3](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [Karakeep](<https://github.com/karakeep-app/karakeep>)
+
+**What it is:** repo · unknown · Organize bookmarks and personal saved links with optional AI\-assisted metadata\.
+
+- **Setup:** Deploy self\-hosted setup; configure optional AI provider\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** Medium
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/karakeep-app/karakeep>) · [Source 2](<https://github.com/karakeep-app/karakeep/blob/main/README.md>) · [Source 3](<https://github.com/karakeep-app/karakeep/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1vb4s1n>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README lists official MCP server integration with Codex\. (2026-12-30) · [Evidence 1](<https://github.com/karakeep-app/karakeep/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1vb4s1n>)
 
 ### [Langflow](<https://github.com/langflow-ai/langflow>)
 
@@ -904,6 +2285,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Workflow automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/langchain-ai/langgraph>)
 
+### [Mailspring](<https://github.com/foundry376/mailspring>)
+
+**What it is:** repo · local · Manage mail with a desktop client supporting view plugins and optional AI assistance\.
+
+- **Setup:** Use official macOS, Windows or Linux distribution; inspect plugin permissions\.
+- **Access and cost:** GPL\-3\.0 source; mail and AI providers have their own accounts and costs\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Mail retrieval needs provider access; plugins can handle sensitive mail, so audit scopes\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Foundry376/Mailspring>) · [Source 2](<https://github.com/Foundry376/Mailspring/blob/HEAD/README.md>) · [Source 3](<https://github.com/Foundry376/Mailspring/blob/HEAD/LICENSE.md>) · [Source 4](<https://news.ycombinator.com/item?id=50937849>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Official macOS client (2026-12-30) · [Evidence 1](<https://github.com/Foundry376/Mailspring/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50937849>)
+
 ### [n8n](<https://github.com/n8n-io/n8n>)
 
 **What it is:** repo · both · Visual multi\-step workflows for connectors, alerts and scheduled tasks, avoiding bespoke scripts for routine orchestration\.
@@ -916,6 +2315,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Workflow automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/n8n-io/n8n>) · [Source 2](<https://github.com/n8n-io/n8n/blob/master/LICENSE.md>) · [Source 3](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+### [n8n Werk](<https://github.com/n8n-io/werk>)
+
+**What it is:** repo · local · Experiment with a desktop agent workspace that can schedule specialized work\.
+
+- **Setup:** Use official research\-preview installer; macOS Apple silicon 12\+, Windows/Linux documented\.
+- **Access and cost:** Apache source; backend models and subscriptions may cost\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Research preview; performance or token savings have not been independently verified\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/n8n-io/werk>) · [Source 2](<https://github.com/n8n-io/werk/blob/HEAD/README.md>) · [Source 3](<https://github.com/n8n-io/werk/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50992747>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Apple silicon macOS12\+ (2026-12-30) · [Evidence 1](<https://github.com/n8n-io/werk/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50992747>)
+
 ### [OpenAI Symphony](<https://github.com/openai/symphony>)
 
 **What it is:** repo · both · Experimental reference architecture for isolated autonomous coding\-agent runs with issue tracking and evidence of completed work\.
@@ -927,6 +2344,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Workflow automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/symphony>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [Paperclip](<https://github.com/paperclipai/paperclip>)
+
+**What it is:** repo · both · Organize agent tasks, roles, execution tracking and budget visibility in a shared workspace\.
+
+- **Setup:** Self\-host with documented Node CLI and adapter configuration; provide your own permitted provider credentials\.
+- **Access and cost:** Public source; agent provider calls, hosting and optional integrations may cost\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Avoid excessive autonomous roles, looping tasks or external spending; set approvals and explicit finish lines\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/paperclipai/paperclip>) · [Source 2](<https://github.com/paperclipai/paperclip/blob/HEAD/README.md>) · [Source 3](<https://github.com/paperclipai/paperclip/commit/3f27081d379ddfbdecb6318d7a88fe8522c01c25>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README documents Codex harness test\-drive and providers\. (2026-12-30) · [Evidence 1](<https://github.com/paperclipai/paperclip/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md>)
 
 ### [Paperless\-ngx](<https://github.com/paperless-ngx/paperless-ngx>)
 
@@ -951,6 +2386,27 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Workflow automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/PrefectHQ/prefect>)
+
+### [PromptHub](<https://github.com/neo466-eacc/obsidian-prompthub>)
+
+**What it is:** repo · local · Collect and search your own prompts from multiple local coding\-agent histories\.
+
+- **Setup:** Install desktop Obsidian plugin and choose specific source folders\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Index and mirrors are plaintext, redaction is best effort; do not sync or share sensitive history\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, obsidian\-forum
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/neo466-eacc/obsidian-prompthub>) · [Source 2](<https://github.com/neo466-eacc/obsidian-prompthub/blob/main/README.md>) · [Source 3](<https://github.com/neo466-eacc/obsidian-prompthub/blob/main/LICENSE>) · [Source 4](<https://forum.obsidian.md/t/prompthub-collect-and-reuse-prompts-from-local-ai-coding-tools-in-obsidian/122873>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README explicitly says free with no payment\-gated features\. (2026-12-30) · [Evidence 1](<https://github.com/neo466-eacc/obsidian-prompthub/blob/main/README.md>)
+- Offline use: **yes** · README states no network requests/telemetry\. (2026-12-30) · [Evidence 1](<https://github.com/neo466-eacc/obsidian-prompthub/blob/main/README.md>)
+- Mac compatibility: **yes** · README reports isolated host checks on Apple Silicon\. (2026-12-30) · [Evidence 1](<https://github.com/neo466-eacc/obsidian-prompthub/blob/main/README.md>)
+- Codex workflow: **yes** · README lists Codex prompt history import\. (2026-12-30) · [Evidence 1](<https://github.com/neo466-eacc/obsidian-prompthub/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.obsidian.md/t/prompthub-collect-and-reuse-prompts-from-local-ai-coding-tools-in-obsidian/122873>)
 
 ### [restic](<https://github.com/restic/restic>)
 
@@ -1011,6 +2467,26 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Workflow automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/temporalio/temporal>)
+
+### [Yogurt](<https://github.com/frigadehq/yogurt>)
+
+**What it is:** repo · local · Capture consented meetings, derive local transcripts and summaries without an account\.
+
+- **Setup:** Official macOS install via brew install yogurt; Apple silicon macOS 14\.4\+ and at least 8 GB; Windows/Linux alternatives documented\.
+- **Access and cost:** Free local MIT application\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Get recording consent; model downloads and optional sharing are separate from offline transcription\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/FrigadeHQ/yogurt>) · [Source 2](<https://github.com/FrigadeHQ/yogurt/blob/HEAD/README.md>) · [Source 3](<https://github.com/FrigadeHQ/yogurt/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50454625>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free app and no account (2026-12-30) · [Evidence 1](<https://github.com/FrigadeHQ/yogurt/blob/HEAD/README.md>)
+- Offline use: **yes** · Local offline transcription and summaries after setup (2026-12-30) · [Evidence 1](<https://github.com/FrigadeHQ/yogurt/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Apple silicon macOS14\.4\+ (2026-12-30) · [Evidence 1](<https://github.com/FrigadeHQ/yogurt/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50454625>)
 
 ## CAD &amp; engineering
 
@@ -1112,6 +2588,11 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Speech recognition &amp; captions, Audio and speech, Audio, speech &amp; sound
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/whisper>) · [Source 2](<https://github.com/openai/whisper/blob/HEAD/README.md>) · [Source 3](<https://github.com/openai/whisper/blob/HEAD/LICENSE>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT code/model weights; local Python execution and compute\. (2026-12-30) · [Evidence 1](<https://github.com/openai/whisper/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · README provides Homebrew FFmpeg setup and Python usage\. (2026-12-30) · [Evidence 1](<https://github.com/openai/whisper/blob/HEAD/README.md>)
+
 ### [whisper\.cpp](<https://github.com/ggml-org/whisper.cpp>)
 
 **What it is:** repo · local · Compact C/C\+\+ local transcription with quantized models; especially practical on Apple Silicon\.
@@ -1123,6 +2604,13 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Different model sizes and quantization affect multilingual accuracy; check actual captions\.
 - **Tags:** general, Speech recognition &amp; captions
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ggml-org/whisper.cpp>) · [Source 2](<https://github.com/ggml-org/whisper.cpp/blob/HEAD/README.md>) · [Source 3](<https://github.com/ggml-org/whisper.cpp/blob/HEAD/LICENSE>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT inference code, local model file required\. (2026-12-30) · [Evidence 1](<https://github.com/ggml-org/whisper.cpp/blob/HEAD/README.md>)
+- Offline use: **yes** · Documented offline on\-device example; download a model first\. (2026-12-30) · [Evidence 1](<https://github.com/ggml-org/whisper.cpp/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Intel/Arm macOS support, Metal/Core ML acceleration\. (2026-12-30) · [Evidence 1](<https://github.com/ggml-org/whisper.cpp/blob/HEAD/README.md>)
+- Browser-based: **yes** · WebAssembly browser examples are documented\. (2026-12-30) · [Evidence 1](<https://github.com/ggml-org/whisper.cpp/blob/HEAD/README.md>)
 
 ### [WhisperX](<https://github.com/m-bain/whisperx>)
 
@@ -1137,6 +2625,39 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/m-bain/whisperX>) · [Source 2](<https://github.com/m-bain/whisperX/blob/HEAD/README.md>) · [Source 3](<https://github.com/m-bain/whisperX/blob/HEAD/LICENSE>)
 
 ## Coding agents &amp; skills
+
+### [Addy Osmani Agent Skills](<https://github.com/addyosmani/agent-skills>)
+
+**What it is:** repo · local · Use scoped engineering and quality\-review guidance for coding agents, including test and release\-oriented tasks\.
+
+- **Setup:** Review individual skill files and declared host install instructions before enabling\.
+- **Access and cost:** Public source; host agent costs and model quota separate\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Adopt one relevant skill, not all defaults; project\-specific evidence comes first\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/addyosmani/agent-skills>) · [Source 2](<https://github.com/addyosmani/agent-skills/blob/HEAD/README.md>) · [Source 3](<https://github.com/addyosmani/agent-skills/commit/abeb209c43eb9fff62ab078d48c16d8d11d6257c>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [Agent Context Economy](<https://github.com/grafikerdem/agent-context-economy>)
+
+**What it is:** repo · local · Reduce verbose codebase navigation and build/test output for coding\-agent sessions\.
+
+- **Setup:** Review PowerShell or documented Unix wrapper scripts before enabling\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/grafikerdem/agent-context-economy>) · [Source 2](<https://github.com/grafikerdem/agent-context-economy/blob/main/README.md>) · [Source 3](<https://github.com/grafikerdem/agent-context-economy/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/codex/comments/1ulrwi7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README includes macOS Bash wrappers\. (2026-12-30) · [Evidence 1](<https://github.com/grafikerdem/agent-context-economy/blob/main/README.md>)
+- Codex workflow: **yes** · README explicitly supports Codex and documents usage\. (2026-12-30) · [Evidence 1](<https://github.com/grafikerdem/agent-context-economy/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/codex/comments/1ulrwi7>)
 
 ### [Agent Rule Check](<https://github.com/itsdways/agent-rule-check>)
 
@@ -1161,6 +2682,44 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Coding agents and skills
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/agentsmd/agents.md>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [AI\-DLC Workflows](<https://github.com/awslabs/aidlc-workflows>)
+
+**What it is:** repo · local · Use staged software\-development guidance with explicit scope and human feedback checkpoints\.
+
+- **Setup:** Review specific Markdown/agent workflow rules before using in a new project\.
+- **Access and cost:** Free source; coding\-agent vendor costs separate\.
+- **License:** MIT\-0
+- **Suggested model effort:** Medium
+- **Limits / check first:** Project ceremony can duplicate work and consume context; use only relevant steps\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/awslabs/aidlc-workflows>) · [Source 2](<https://github.com/awslabs/aidlc-workflows/blob/HEAD/README.md>) · [Source 3](<https://github.com/awslabs/aidlc-workflows/commit/4b7f7f26736a05b7dc9fb479bc26746b699077de>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README describes Codex and macOS support for workflow setup\. (2026-12-30) · [Evidence 1](<https://github.com/awslabs/aidlc-workflows/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README describes Codex and macOS support for workflow setup\. (2026-12-30) · [Evidence 1](<https://github.com/awslabs/aidlc-workflows/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-25.md>)
+
+### [AIChat](<https://github.com/sigoden/aichat>)
+
+**What it is:** repo · unknown · Use a terminal interface for model chat, shells and workflows\.
+
+- **Setup:** Install CLI and set model configuration\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** See repository license text
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/sigoden/aichat>) · [Source 2](<https://github.com/sigoden/aichat/blob/main/README.md>) · [Source 3](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README lists prebuilt macOS binaries\. (2026-12-30) · [Evidence 1](<https://github.com/sigoden/aichat/blob/main/README.md>)
+- Browser-based: **yes** · README documents web application\. (2026-12-30) · [Evidence 1](<https://github.com/sigoden/aichat/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
 
 ### [Aider](<https://github.com/aider-ai/aider>)
 
@@ -1197,6 +2756,44 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Select the small set relevant to the existing engine, not every skill\.
 - **Tags:** general, Agent workflows and game engines
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gamedev-skills/awesome-gamedev-agent-skills>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [Be4fter](<https://github.com/timeqx/be4fter>)
+
+**What it is:** repo · local · Record local project goals and verify progress against deterministic checkpoint evidence\.
+
+- **Setup:** npm install \-g be4fter@0\.4\.1 or build Rust CLI; use documented init/checkpoint flow\.
+- **Access and cost:** MIT CLI; local deterministic commands require no model payment\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** A checkpoint is only as good as the acceptance criteria and evidence supplied\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/timeqx/Be4fter>) · [Source 2](<https://github.com/timeqx/Be4fter/blob/HEAD/README.md>) · [Source 3](<https://github.com/timeqx/Be4fter/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/timeqx/be4fter-for-ai-assisted-development-vibe-coding-3j2h>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Deterministic CLI no model calls (2026-12-30) · [Evidence 1](<https://github.com/timeqx/Be4fter/blob/HEAD/README.md>)
+- Offline use: **yes** · Local Git checkpoints without server or model calls (2026-12-30) · [Evidence 1](<https://github.com/timeqx/Be4fter/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · macOS support documented (2026-12-30) · [Evidence 1](<https://github.com/timeqx/Be4fter/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/timeqx/be4fter-for-ai-assisted-development-vibe-coding-3j2h>)
+
+### [Chat Project Router](<https://github.com/claudio-nuzzo/chat-project-router>)
+
+**What it is:** repo · local · Offer project organization suggestions when conversations become ongoing work\.
+
+- **Setup:** Review skill instructions and add to a compatible host\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Skill cannot guarantee ability to list or move chats; host permissions matter\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, openai\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/claudio-nuzzo/chat-project-router>) · [Source 2](<https://github.com/claudio-nuzzo/chat-project-router/blob/main/README.md>) · [Source 3](<https://github.com/claudio-nuzzo/chat-project-router/blob/main/LICENSE>) · [Source 4](<https://community.openai.com/t/chat-project-router-an-open-source-skill-for-suggesting-projects-in-codex/1437396>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README documents Codex installation and invocation\. (2026-12-30) · [Evidence 1](<https://github.com/claudio-nuzzo/chat-project-router/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://community.openai.com/t/chat-project-router-an-open-source-skill-for-suggesting-projects-in-codex/1437396>)
 
 ### [Claude Agent SDK Python](<https://github.com/anthropics/claude-agent-sdk-python>)
 
@@ -1270,6 +2867,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Coding agents and skills
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/cloudflare/skills>)
 
+### [CodeRelay](<https://github.com/aymanahsan/coderelay>)
+
+**What it is:** repo · both · Coordinate team handoffs by pinning task contracts to Git revisions and agent contexts\.
+
+- **Setup:** Follow documented Mac/Linux/Windows packages or inspected source; connect supported existing agent CLI\.
+- **Access and cost:** MIT source; own model subscription and team hub costs separate\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Some binaries are unsigned; review source and require consent for cross\-developer handoffs or merges\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/AymanAhsan/CodeRelay>) · [Source 2](<https://github.com/AymanAhsan/CodeRelay/blob/HEAD/README.md>) · [Source 3](<https://github.com/AymanAhsan/CodeRelay/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/emberman/i-built-an-open-source-tool-that-lets-ai-coding-agents-collaborate-across-developers-25bo>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS packages documented (2026-12-30) · [Evidence 1](<https://github.com/AymanAhsan/CodeRelay/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Works with signed\-in Codex (2026-12-30) · [Evidence 1](<https://github.com/AymanAhsan/CodeRelay/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/emberman/i-built-an-open-source-tool-that-lets-ai-coding-agents-collaborate-across-developers-25bo>)
+
 ### [Codex CLI](<https://github.com/openai/codex>)
 
 **What it is:** repo · local · Terminal coding agent with repository awareness, edits, tests and task execution; use for an existing project rather than spawning a new workflow\.
@@ -1280,7 +2896,107 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Astra Medium/Standard by default; High for bounded difficult debugging\.
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Coding agents and skills
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/codex>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/codex>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) · [Source 3](<https://github.com/openai/codex/blob/HEAD/README.md>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Official CLI has Mac installer instructions\. (2026-12-30) · [Evidence 1](<https://github.com/openai/codex/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Official Codex CLI; account/model usage terms separate\. (2026-12-30) · [Evidence 1](<https://github.com/openai/codex/blob/HEAD/README.md>)
+
+### [Codex Desktop Auto Title](<https://github.com/jinxlori/codex-desktop-auto-title>)
+
+**What it is:** repo · local · Rename stale task titles at deliberate milestones in a local Codex desktop session\.
+
+- **Setup:** Inspect plugin source and install only in intended Codex environment\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Independent tool runs a hook; trust and inspect behavior first\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, openai\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/jinxlori/codex-desktop-auto-title>) · [Source 2](<https://github.com/JinxLori/codex-desktop-auto-title>) · [Source 3](<https://github.com/JinxLori/codex-desktop-auto-title/blob/main/README.md>) · [Source 4](<https://github.com/JinxLori/codex-desktop-auto-title/blob/main/LICENSE>) · [Source 5](<https://community.openai.com/t/codex-session-title-updater-for-windows/1428883>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **no** · Current documented platform is Windows only\. (2026-12-30) · [Evidence 1](<https://github.com/JinxLori/codex-desktop-auto-title/blob/main/README.md>)
+- Codex workflow: **yes** · README documents Windows Codex Desktop integration\. (2026-12-30) · [Evidence 1](<https://github.com/JinxLori/codex-desktop-auto-title/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://community.openai.com/t/codex-session-title-updater-for-windows/1428883>)
+
+### [Codex Prediction Archive](<https://github.com/wzhs-114/codex-prediction-archive>)
+
+**What it is:** repo · local · Keep suggested next\-message text accessible without deleting an existing draft\.
+
+- **Setup:** See portable Windows companion setup and inspect data access\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Windows only; unofficial companion; review local session access\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, openai\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/wzhs-114/codex-prediction-archive>) · [Source 2](<https://github.com/wzhs-114/codex-prediction-archive/blob/main/README.md>) · [Source 3](<https://github.com/wzhs-114/codex-prediction-archive/blob/main/LICENSE>) · [Source 4](<https://community.openai.com/t/i-used-codex-to-build-a-little-tool-for-codex/1449346>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **no** · Current documented platform is Windows only\. (2026-12-30) · [Evidence 1](<https://github.com/wzhs-114/codex-prediction-archive/blob/main/README.md>)
+- Codex workflow: **yes** · README describes companion for Codex prediction suggestions\. (2026-12-30) · [Evidence 1](<https://github.com/wzhs-114/codex-prediction-archive/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://community.openai.com/t/i-used-codex-to-build-a-little-tool-for-codex/1449346>)
+
+### [CodexLoop](<https://github.com/kunkunzhishan/codexloop>)
+
+**What it is:** repo · unknown · Maintain a local checklist and review log for multi\-stage Codex CLI tasks\.
+
+- **Setup:** Review loop controller, define a budget and set stop criteria\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Autonomous repetitive loops risk token waste and unintended shell actions; approvals and finite limits essential\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, openai\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kunkunzhishan/codexloop>) · [Source 2](<https://github.com/kunkunzhishan/codexloop/blob/main/README.md>) · [Source 3](<https://github.com/kunkunzhishan/codexloop/blob/main/LICENSE>) · [Source 4](<https://community.openai.com/t/experimenting-with-codex-deciding-its-own-next-steps/1380898>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README describes local Codex CLI console\. (2026-12-30) · [Evidence 1](<https://github.com/kunkunzhishan/codexloop/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://community.openai.com/t/experimenting-with-codex-deciding-its-own-next-steps/1380898>)
+
+### [Compound Engineering Plugin](<https://github.com/everyinc/compound-engineering-plugin>)
+
+**What it is:** repo · local · Reference planned implementation, review and lesson\-capture workflows for coding agents\.
+
+- **Setup:** Inspect selected plugin skills rather than installing whole set by default\.
+- **Access and cost:** Free source; agent and other requested tool use separate\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Keep stable project instructions; evidence that generic workflow packs help is task\-dependent\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/everyinc/compound-engineering-plugin>) · [Source 2](<https://github.com/EveryInc/compound-engineering-plugin>) · [Source 3](<https://github.com/EveryInc/compound-engineering-plugin/blob/HEAD/README.md>) · [Source 4](<https://github.com/EveryInc/compound-engineering-plugin/commit/0352f7cf2ca479365503629f964d7b67432e6375>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README explicitly names Codex integration\. (2026-12-30) · [Evidence 1](<https://github.com/EveryInc/compound-engineering-plugin/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-13.md>)
+
+### [Context Mode](<https://github.com/mksglu/context-mode>)
+
+**What it is:** repo · both · Capture large tool outputs and search local indexed context instead of repeatedly inserting raw output\.
+
+- **Setup:** Node24\.15\+; install using documented Codex plugin workflow and review sandbox boundaries\.
+- **Access and cost:** Free local plugin; Elastic License 2\.0 source\-available, not permissive OSS; optional hosted gateway separate\.
+- **License:** Elastic License 2\.0 \(source\-available\)
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** May omit relevant detail; verify raw evidence when critical, and never treat reported token reductions as guaranteed\. Primary documentation reviewed; runtime and performance not independently tested\. Claims about token savings are publisher benchmarks, not universal; real issue reports document potential startup and hook conflicts\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** community, dev\-community, general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mksglu/context-mode>) · [Source 2](<https://github.com/mksglu/context-mode/blob/HEAD/README.md>) · [Source 3](<https://github.com/mksglu/context-mode/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/noor4tech/context-mode-keep-tool-output-out-of-your-agent-context-window-569k>) · [Source 5](<https://raw.githubusercontent.com/mksglu/context-mode/HEAD/LICENSE>) · [Source 6](<https://github.com/mksglu/context-mode/commit/a83ffa2990c9edf24938900ad706f21929f4cdfa>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free local plugin\. Current upstream README says free local plugin works offline after installation; describes Codex and cross\-platform hook checks\. (2026-12-30) · [Evidence 1](<https://github.com/mksglu/context-mode/blob/HEAD/README.md>)
+- Offline use: **yes** · Local plugin works offline after installation\. Current upstream README says free local plugin works offline after installation; describes Codex and cross\-platform hook checks\. (2026-12-30) · [Evidence 1](<https://github.com/mksglu/context-mode/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Current upstream README says free local plugin works offline after installation; describes Codex and cross\-platform hook checks\. (2026-12-30) · [Evidence 1](<https://github.com/mksglu/context-mode/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex plugin documented\. Current upstream README says free local plugin works offline after installation; describes Codex and cross\-platform hook checks\. (2026-12-30) · [Evidence 1](<https://github.com/mksglu/context-mode/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/noor4tech/context-mode-keep-tool-output-out-of-your-agent-context-window-569k>) · [Discussion 2](<https://github.com/anthropics/claude-code/issues/31279>)
 
 ### [Continue](<https://github.com/continuedev/continue>)
 
@@ -1305,6 +3021,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Agent SDK and orchestration
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/crewAIInc/crewAI>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [ECC](<https://github.com/affaan-m/ecc>)
+
+**What it is:** repo · local · Find agent harness components for memory, project conventions and review, then compare selected additions against baseline\.
+
+- **Setup:** Repository offers configurable skills and platform\-specific instructions; inspect isolated installation choices\.
+- **Access and cost:** Free public source; model usage and third\-party tools remain separate\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Do not apply an entire agent harness uncritically; broad packs may increase context and reduce task performance\. Default\-branch commit dated 2026\-12\-28\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/affaan-m/ecc>) · [Source 2](<https://github.com/affaan-m/ECC>) · [Source 3](<https://github.com/affaan-m/ECC/blob/HEAD/README.md>) · [Source 4](<https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
 
 ### [Gemini Skills](<https://github.com/google-gemini/gemini-skills>)
 
@@ -1342,6 +3072,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Game engines and agent workflows
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/htdt/godogen>) · [Source 2](<https://x.com/renproton/status/2134008163154403406>)
 
+### [gptme](<https://github.com/gptme/gptme>)
+
+**What it is:** repo · unknown · Run an interactive command\-line assistant with tools for code and files\.
+
+- **Setup:** Install CLI and select permitted tools/model\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gptme/gptme>) · [Source 2](<https://github.com/gptme/gptme/blob/master/README.md>) · [Source 3](<https://github.com/gptme/gptme/blob/master/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README release notes document desktop Mac app\. (2026-12-30) · [Evidence 1](<https://github.com/gptme/gptme/blob/master/README.md>)
+- Codex workflow: **yes** · README release notes explicitly document Codex cross\-harness memory integration\. (2026-12-30) · [Evidence 1](<https://github.com/gptme/gptme/blob/master/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1oclug7>)
+
 ### [gstack](<https://github.com/garrytan/gstack>)
 
 **What it is:** repo · local · Task\-oriented coding and product\-review skills for an agent workflow; useful as a candidate for selective review practices\.
@@ -1354,6 +3103,70 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Coding agents and skills
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/garrytan/gstack>)
 
+### [Hermes Agent](<https://github.com/nousresearch/hermes-agent>)
+
+**What it is:** repo · unknown · Run a model\-connected assistant for long\-running tool workflows\.
+
+- **Setup:** Install agent and configure provider and tool permissions\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/nousresearch/hermes-agent>) · [Source 2](<https://github.com/NousResearch/hermes-agent>) · [Source 3](<https://github.com/NousResearch/hermes-agent/blob/main/README.md>) · [Source 4](<https://github.com/NousResearch/hermes-agent/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1x80ci1>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README includes macOS installation and app\. (2026-12-30) · [Evidence 1](<https://github.com/NousResearch/hermes-agent/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1x80ci1>)
+
+### [Kilo Code](<https://github.com/kilo-org/kilocode>)
+
+**What it is:** repo · unknown · Integrate model\-assisted coding into an editor workflow\.
+
+- **Setup:** Install extension/CLI with chosen provider configuration\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kilo-org/kilocode>) · [Source 2](<https://github.com/Kilo-Org/kilocode>) · [Source 3](<https://github.com/Kilo-Org/kilocode/blob/main/README.md>) · [Source 4](<https://github.com/Kilo-Org/kilocode/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1x80ci1>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1x80ci1>)
+
+### [Matt Pocock Engineering Skills](<https://github.com/mattpocock/skills>)
+
+**What it is:** repo · local · Choose task\-specific workflows for defining issues, debugging, architecture and automated software development\.
+
+- **Setup:** Inspect selected skill definitions and install only those compatible with the chosen agent\.
+- **Access and cost:** Public skill source; underlying coding agent needs its normal access and quota\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Too many generic process rules can add context or conflict with project instructions; benchmark a selected skill\. Default\-branch commit dated 2026\-12\-28\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mattpocock/skills>) · [Source 2](<https://github.com/mattpocock/skills/blob/HEAD/README.md>) · [Source 3](<https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [MemDSL](<https://github.com/liyuan1992/memdsl>)
+
+**What it is:** repo · local · Represent long\-term project rules and decisions as a reviewable structured language instead of free\-form memory\.
+
+- **Setup:** Python with optional stdio MCP adapter; keep rules in source\-controlled files if suitable\.
+- **Access and cost:** Free local source; model or host usage separate\.
+- **License:** MIT code; specification CC BY 4\.0 \(upstream README\)
+- **Suggested model effort:** Medium
+- **Limits / check first:** Schema enforcement only applies when consuming agents actually follow and validate records; review generated decisions\. Default\-branch commit dated 2026\-12\-22\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/liyuan1992/memdsl>) · [Source 2](<https://github.com/Liyuan1992/memdsl>) · [Source 3](<https://github.com/Liyuan1992/memdsl/blob/HEAD/README.md>) · [Source 4](<https://github.com/Liyuan1992/memdsl/commit/e1fbbcc1482297a0e2b52219c281afb9c617b1b9>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Creator Codex discussion and README describe stdio MCP workflow\. (2026-12-30) · [Evidence 1](<https://github.com/Liyuan1992/memdsl/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/openai/codex/discussions/42277>)
+
 ### [Microsoft Agent Framework](<https://github.com/microsoft/agent-framework>)
 
 **What it is:** repo · local · Current Microsoft\-recommended successor for new work to AutoGen, with SDK and agent/workflow abstractions\.
@@ -1365,6 +3178,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Agent SDK and orchestration
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/agent-framework>)
+
+### [Modern Web Guidance](<https://github.com/googlechrome/modern-web-guidance>)
+
+**What it is:** repo · local · Give coding agents current browser\-platform guidance and scan old frontend code for obsolete patterns\.
+
+- **Setup:** Node 22\+; run npx modern\-web\-guidance@latest install; review the skills and legacy\-scan output\.
+- **Access and cost:** Apache code; local tool, model and dependency costs separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Check compatibility and fallbacks on actual target browsers; modern APIs are not universally supported\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/GoogleChrome/modern-web-guidance>) · [Source 2](<https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md>) · [Source 3](<https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50443812>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50443812>)
 
 ### [OpenAI Agents SDK Python](<https://github.com/openai/openai-agents-python>)
 
@@ -1400,7 +3227,11 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Medium to adapt one plugin, deterministic tools for repeated steps\.
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Coding agents and skills
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/plugins>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/plugins>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) · [Source 3](<https://github.com/openai/plugins/blob/HEAD/README.md>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Official repository contains Codex plugin examples and manifests\. (2026-12-30) · [Evidence 1](<https://github.com/openai/plugins/blob/HEAD/README.md>)
 
 ### [OpenAI Skills](<https://github.com/openai/skills>)
 
@@ -1425,6 +3256,114 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Coding agents and skills
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/anomalyco/opencode>)
+
+### [OpenFactory](<https://github.com/agentlylabs/openfactory>)
+
+**What it is:** repo · local · Coordinate builder/tester/reviewer agents using existing signed\-in terminal harnesses\.
+
+- **Setup:** npm install \-g @agentlylabs/openfactory; configure a reviewed agent pipeline and merge rules\.
+- **Access and cost:** MIT code; existing model quota/plan not additional free credits\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** No universal harness guarantee; audit automatic merges and permissions before execution\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/AgentlyLabs/OpenFactory>) · [Source 2](<https://github.com/AgentlyLabs/OpenFactory/blob/HEAD/README.md>) · [Source 3](<https://github.com/AgentlyLabs/OpenFactory/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/hiroki-ii-ai/ai-daily-digest-december-28-2026-the-full-bsd-proof-drops-deepmind-locks-gemini-away-from-crypto-33bo>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Signed\-in Codex integration documented (2026-12-30) · [Evidence 1](<https://github.com/AgentlyLabs/OpenFactory/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/hiroki-ii-ai/ai-daily-digest-december-28-2026-the-full-bsd-proof-drops-deepmind-locks-gemini-away-from-crypto-33bo>)
+
+### [Pi](<https://github.com/earendil-works/pi>)
+
+**What it is:** repo · local · Explore a minimal extensible coding\-agent CLI and reusable model/provider abstractions\.
+
+- **Setup:** Node CLI, provider credentials and inspectable extensions; choose one harness for new work\.
+- **Access and cost:** Free tool source; model access costs based on configured provider\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Do not add broad or untrusted extensions; run with appropriate permissions\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/earendil-works/pi>) · [Source 2](<https://github.com/earendil-works/pi/blob/HEAD/README.md>) · [Source 3](<https://github.com/earendil-works/pi/commit/6549fef836a13f6e9e8a073761c809616e5dd19a>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly supports macOS; not a Codex plugin\. (2026-12-30) · [Evidence 1](<https://github.com/earendil-works/pi/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-25.md>)
+
+### [Plannotator](<https://github.com/backnotprop/plannotator>)
+
+**What it is:** repo · local · Review implementation plans, diffs and supporting documents in a visual local workspace\.
+
+- **Setup:** Follow official installer or standalone TUI brew install plannotator/tap/plannotator\-tui; use documented Codex skill\.
+- **Access and cost:** Apache source; model subscription and optional team sharing separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Review sensitive artifacts and get permission before sharing outside the workspace\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/backnotprop/plannotator>) · [Source 2](<https://github.com/backnotprop/plannotator/blob/HEAD/README.md>) · [Source 3](<https://github.com/backnotprop/plannotator/blob/HEAD/LICENSE-APACHE>) · [Source 4](<https://dev.to/noor4tech/plannotator-review-your-ai-coding-agents-plans-and-code-before-they-run-1g8d>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS Homebrew instructions (2026-12-30) · [Evidence 1](<https://github.com/backnotprop/plannotator/blob/HEAD/README.md>)
+- Browser-based: **yes** · Local browser plan review interface (2026-12-30) · [Evidence 1](<https://github.com/backnotprop/plannotator/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex integration documented (2026-12-30) · [Evidence 1](<https://github.com/backnotprop/plannotator/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/noor4tech/plannotator-review-your-ai-coding-agents-plans-and-code-before-they-run-1g8d>)
+
+### [Serena](<https://github.com/oraios/serena>)
+
+**What it is:** repo · local · Give coding agents semantic code navigation/editing via language\-server\-backed tools\.
+
+- **Setup:** Configure MCP server and appropriate language server\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** GPL\-3\.0\-or\-later; SolidLSP MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/oraios/serena>) · [Source 2](<https://github.com/oraios/serena/blob/main/README.md>) · [Source 3](<https://github.com/oraios/serena/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/codex/comments/1ulrwi7>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README lists Codex CLI and Codex App integration\. (2026-12-30) · [Evidence 1](<https://github.com/oraios/serena/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/codex/comments/1ulrwi7>)
+
+### [Skillshare](<https://github.com/runkids/skillshare>)
+
+**What it is:** repo · local · Maintain shared approved skill files across coding tools and coordinate synchronization\.
+
+- **Setup:** Local CLI with source/target configuration and preview workflow; inspect exact target files\.
+- **Access and cost:** Free tool source; hosted sync infrastructure or agent use may cost independently\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Syncing untrusted hooks or conflicting skills may alter behavior; ensure one trusted copy and avoid broad installs\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/runkids/skillshare>) · [Source 2](<https://github.com/runkids/skillshare/blob/HEAD/README.md>) · [Source 3](<https://github.com/runkids/skillshare/commit/9d496622e6ba68a80703c451bad0ec97c1fc312a>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [Somnia](<https://github.com/cliping2077/somnia>)
+
+**What it is:** repo · local · Store candidate rules from idle coding conversations with source quotes, project scope and reviewable journal\.
+
+- **Setup:** Node/host adapter or MCP; inspect dry\-run and consent before wiring multi\-client hooks\.
+- **Access and cost:** Local default with no model calls; optional consolidation choices can change cost\.
+- **License:** MPL\-2\.0 core; MIT host adapters \(upstream README\)
+- **Suggested model effort:** Medium
+- **Limits / check first:** Small author\-run synthetic evaluation, not independent; explicit AGENTS\.md did better in the cited test; avoid saving private conversation material without need\. Default\-branch commit dated 2026\-12\-07\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/cliping2077/somnia>) · [Source 2](<https://github.com/Cliping2077/somnia>) · [Source 3](<https://github.com/Cliping2077/somnia/blob/HEAD/README.md>) · [Source 4](<https://github.com/Cliping2077/somnia/commit/a1824f0293b17598c8885dcbeecb3d4d6cf744ad>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README and creator discussion document local default, no network/model calls, and Codex support\. (2026-12-30) · [Evidence 1](<https://github.com/Cliping2077/somnia/blob/HEAD/README.md>)
+- Offline use: **yes** · README and creator discussion document local default, no network/model calls, and Codex support\. (2026-12-30) · [Evidence 1](<https://github.com/Cliping2077/somnia/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README and creator discussion document local default, no network/model calls, and Codex support\. (2026-12-30) · [Evidence 1](<https://github.com/Cliping2077/somnia/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/google-gemini/gemini-cli/discussions/30666>)
 
 ### [Supabase Agent Skills](<https://github.com/supabase/agent-skills>)
 
@@ -1462,6 +3401,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Agent workflow
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/pingdotgg/t3code>) · [Source 2](<https://x.com/0xmovez/status/2134006314221416458>)
 
+### [TaskCarry](<https://github.com/bryan123466/taskcarry>)
+
+**What it is:** repo · local · Record versioned local tasks and file handoffs for agents across sessions\.
+
+- **Setup:** Configure Python/SQLite MCP service as documented\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/bryan123466/taskcarry>) · [Source 2](<https://github.com/bryan123466/taskcarry/blob/main/README.md>) · [Source 3](<https://github.com/bryan123466/taskcarry/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README documents local project board in browser\. (2026-12-30) · [Evidence 1](<https://github.com/bryan123466/taskcarry/blob/main/README.md>)
+- Codex workflow: **yes** · README explicitly lists Codex MCP integration\. (2026-12-30) · [Evidence 1](<https://github.com/bryan123466/taskcarry/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1ygs31b>)
+
 ### [threejs\-game\-skills](<https://github.com/majidmanzarpour/threejs-game-skills>)
 
 **What it is:** repo · unknown · Guide development of interactive Three\.js scenes, game UI, and playtest checks\.
@@ -1473,6 +3431,26 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Keep guidance relevant to the selected engine and scope\.
 - **Tags:** general, Game engines and agent workflows
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/majidmanzarpour/threejs-game-skills>) · [Source 2](<https://x.com/0xpromptz/status/2133940464193507428>)
+
+### [TokenEconomizer](<https://github.com/microsoft/tokeneconomizer>)
+
+**What it is:** repo · local · Apply black\-box command hints to reduce repeated failed tool calls and inspect cost behavior in controlled coding sessions\.
+
+- **Setup:** Documented local plugin/CLI; add only after a reproducible baseline\. It does not need provider keys of its own\.
+- **Access and cost:** Free source; underlying coding\-agent use unchanged\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Publisher's study does not establish universal token savings; context packaging may change by agent version\. Default\-branch commit dated 2026\-12\-18\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/tokeneconomizer>) · [Source 2](<https://github.com/microsoft/TokenEconomizer>) · [Source 3](<https://github.com/microsoft/TokenEconomizer/blob/HEAD/README.md>) · [Source 4](<https://github.com/microsoft/TokenEconomizer/commit/7cdeb264383e9600445b1d86a6d5a4304a540ead>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README explicitly names Codex and macOS, says plugin itself does not use API keys; ordinary agent costs remain\. (2026-12-30) · [Evidence 1](<https://github.com/microsoft/TokenEconomizer/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · README explicitly names Codex and macOS, says plugin itself does not use API keys; ordinary agent costs remain\. (2026-12-30) · [Evidence 1](<https://github.com/microsoft/TokenEconomizer/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README explicitly names Codex and macOS, says plugin itself does not use API keys; ordinary agent costs remain\. (2026-12-30) · [Evidence 1](<https://github.com/microsoft/TokenEconomizer/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-13.md>)
 
 ### [Transcript Coverage Audit](<https://github.com/itsdways/transcript-coverage-audit>)
 
@@ -1511,6 +3489,18 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Large force layouts can obscure patterns or cause slowdowns\.
 - **Tags:** data visualization, local, Data visualization
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vasturiano/3d-force-graph>) · [Source 2](<https://github.com/vasturiano/3d-force-graph/blob/master/README.md>) · [Source 3](<https://github.com/vasturiano/3d-force-graph/blob/master/LICENSE>)
+
+### [Argilla](<https://github.com/argilla-io/argilla>)
+
+**What it is:** repo · both · Human review and annotation of model outputs, feedback datasets and label curation workflows\.
+
+- **Setup:** Deploy local server or compatible hosted instance; define schema and review guidelines\.
+- **Access and cost:** Free source; managed hosting/model APIs may cost\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Annotation quality depends on reviewers; avoid uploading private medical/study/personal data without authorization\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/argilla-io/argilla>) · [Source 2](<https://github.com/argilla-io/argilla/blob/HEAD/README.md>) · [Source 3](<https://github.com/argilla-io/argilla/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/hub/main/en/datasets-argilla>) · [Source 5](<https://huggingface.co/blog/argilla-chatbot>)
 
 ### [arxiv\-mcp\-server](<https://github.com/blazickjp/arxiv-mcp-server>)
 
@@ -1559,6 +3549,42 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Developer must choose correct data encodings\.
 - **Tags:** data visualization, local, Data visualization
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/d3/d3>) · [Source 2](<https://github.com/d3/d3/blob/main/README.md>) · [Source 3](<https://github.com/d3/d3/blob/main/LICENSE>)
+
+### [Datasets](<https://github.com/huggingface/datasets>)
+
+**What it is:** repo · local · Efficient dataset loading, streaming and transformations, useful for reproducibly comparing training data and evaluating study or creative pipelines\.
+
+- **Setup:** Python library, documented local files or Hub datasets; choose small sample and pin revision\.
+- **Access and cost:** Free library; datasets storage and cloud computation may cost\.
+- **License:** Apache\-2\.0 code; datasets have independent licenses\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Preserve dataset provenance; streaming requires access to network source unless already local; inspect personal data rights\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/datasets>) · [Source 2](<https://github.com/huggingface/datasets/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/datasets/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/datasets/index>)
+
+### [DataTrove](<https://github.com/huggingface/datatrove>)
+
+**What it is:** repo · local · Large\-scale dataset filtering, processing and deduplication using configurable pipeline blocks\.
+
+- **Setup:** Python package; local subset before distributed data jobs, choose parsers/filters and track provenance\.
+- **Access and cost:** Free source; storage/CPU/distributed processing may be expensive\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Filtering/heuristics can remove useful language data; dataset licenses and privacy must be preserved\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/datatrove>) · [Source 2](<https://github.com/huggingface/datatrove/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/datatrove/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/datasets/HuggingFaceFW/fineweb>)
+
+### [Distilabel](<https://github.com/argilla-io/distilabel>)
+
+**What it is:** repo · both · Generate and curate synthetic instruction/preference datasets using repeatable pipelines and model feedback\.
+
+- **Setup:** Python library, compatible model providers and a small test dataset; record inputs/scoring\.
+- **Access and cost:** Free code; inference calls or cloud models may cost\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Synthetic data can amplify bias, errors and contamination; independent human evaluation needed\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/argilla-io/distilabel>) · [Source 2](<https://github.com/argilla-io/distilabel/blob/HEAD/README.md>) · [Source 3](<https://github.com/argilla-io/distilabel/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/hub/main/datasets-distilabel>) · [Source 5](<https://huggingface.co/blog/dvilasuero/synthetic-data-with-llama3-distilabel>)
 
 ### [DuckDB](<https://github.com/duckdb/duckdb>)
 
@@ -1631,6 +3657,18 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Data and science
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/jupyterlab/jupyterlab>)
+
+### [LeRobot](<https://github.com/huggingface/lerobot>)
+
+**What it is:** repo · local · Learn and evaluate benign robot imitation/motion policies and simulation datasets with reusable data tooling\.
+
+- **Setup:** Python/PyTorch environment, documented simulator or supported robotics hardware; controlled safe simulation first\.
+- **Access and cost:** Free library; physical robots, GPUs and datasets access may incur costs\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Physical robot hardware is not necessary for simulations; policy safety and model/data licenses require assessment\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/lerobot>) · [Source 2](<https://github.com/huggingface/lerobot/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/lerobot/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/lerobot/index>)
 
 ### [marimo](<https://github.com/marimo-team/marimo>)
 
@@ -1727,6 +3765,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Data and science
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/pola-rs/polars>)
+
+### [Poldrix](<https://github.com/poldrix-org/poldrix>)
+
+**What it is:** repo · local · Self\-host a data pipeline, warehouse and reporting environment\.
+
+- **Setup:** Use documented Docker Compose on a Linux server, at least 4 CPUs,16 GB RAM,60 GB disk\.
+- **Access and cost:** AGPL\-3\.0 platform; server/storage/model usage and some component terms separate\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Heavy stack; do not treat as a lightweight offline utility for a constrained laptop\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/poldrix-org/poldrix>) · [Source 2](<https://github.com/poldrix-org/poldrix/blob/HEAD/README.md>) · [Source 3](<https://github.com/poldrix-org/poldrix/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51085264>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51085264>)
 
 ### [scientific\-agent\-skills](<https://github.com/k-dense-ai/scientific-agent-skills>)
 
@@ -1826,6 +3878,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 
 ## Deployment &amp; operations
 
+### [Better Auth](<https://github.com/better-auth/better-auth>)
+
+**What it is:** repo · both · Implement application authentication with conventional TypeScript APIs and vetted integration patterns\.
+
+- **Setup:** Install package in compatible app, choose supported storage/adapter; configure secure OAuth/session flow\.
+- **Access and cost:** Free source; identity providers, hosting and paid extensions may incur cost\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Authentication changes require security review; use official configuration and protect secrets, sessions and consent\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/better-auth/better-auth>) · [Source 2](<https://github.com/better-auth/better-auth/blob/HEAD/README.md>) · [Source 3](<https://github.com/better-auth/better-auth/commit/498825473a8b1482ed39ac1a1e897db96a9214c3>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md>)
+
 ### [Coolify](<https://github.com/coollabsio/coolify>)
 
 **What it is:** repo · both · Self\-hosted app deployment and service management; alternative when managed hosting limits are problematic\.
@@ -1838,6 +3904,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Deployment
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/coollabsio/coolify>)
 
+### [CubeSandbox](<https://github.com/tencentcloud/cubesandbox>)
+
+**What it is:** repo · local · Evaluate isolated execution environments for agent\-created jobs and disposable testing workspaces\.
+
+- **Setup:** Self\-host runtime with required virtualization/container infrastructure; follow supported platform docs\.
+- **Access and cost:** Public source; compute instances, image downloads and hosting may cost\.
+- **License:** Apache\-2\.0 \(upstream README\)
+- **Suggested model effort:** High
+- **Limits / check first:** Isolation depends on deployed kernel/runtime configuration; do not assume a universal sandbox or Mac compatibility\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/tencentcloud/cubesandbox>) · [Source 2](<https://github.com/TencentCloud/CubeSandbox>) · [Source 3](<https://github.com/TencentCloud/CubeSandbox/blob/HEAD/README.md>) · [Source 4](<https://github.com/TencentCloud/CubeSandbox/commit/c1bbe829df48c85ddfe7af35435d2ba261289dfe>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
 ### [Docker Compose](<https://github.com/docker/compose>)
 
 **What it is:** repo · local · Declare multi\-service development environments and reproducible integration stacks\.
@@ -1849,6 +3929,53 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Deployment
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/docker/compose>)
+
+### [Infisical](<https://github.com/infisical/infisical>)
+
+**What it is:** repo · both · Centralize secrets and scoped agent/service access rather than hard\-coding keys in repositories\.
+
+- **Setup:** Self\-host or managed service with configured auth, access policies and compatible integration\.
+- **Access and cost:** MIT core; vendor commercial enterprise and cloud offerings have separate terms\.
+- **License:** MIT core; enterprise directories separately licensed \(upstream README\)
+- **Suggested model effort:** High
+- **Limits / check first:** A secret manager needs carefully defined permissions, key rotation and backup; never grant broad access by default\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/infisical/infisical>) · [Source 2](<https://github.com/Infisical/infisical>) · [Source 3](<https://github.com/Infisical/infisical/blob/HEAD/README.md>) · [Source 4](<https://github.com/Infisical/infisical/commit/93de1f840cbd306afc026de09db9bfd52eb5eecb>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/kouweizhu/agents-radar/issues/1252>)
+
+### [Lightkeeper](<https://github.com/kalaksi/lightkeeper>)
+
+**What it is:** repo · local · Inspect Linux hosts over SSH and expose reviewed host operations to agents if desired\.
+
+- **Setup:** Official Flatpak Linux client; configure SSH, and separately review optional service/MCP setup\.
+- **Access and cost:** AGPL\-3\.0 source, alternative licenses and component terms documented; server costs separate\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Remote operations need narrow credential scopes and approval; optional daemon changes host state\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kalaksi/lightkeeper>) · [Source 2](<https://github.com/kalaksi/lightkeeper/blob/HEAD/README.md>) · [Source 3](<https://github.com/kalaksi/lightkeeper/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51048980>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51048980>)
+
+### [OpenSpans](<https://github.com/openspans/openspans>)
+
+**What it is:** repo · both · Route, sample and redact OpenTelemetry traces before handing them to a chosen destination\.
+
+- **Setup:** Docker Compose or npx openspans; configure destination credentials and redaction rules\.
+- **Access and cost:** Apache source; storage, hosted observability and vendor usage may cost\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Test redaction with synthetic secrets; routing is not a guarantee that all private data is removed\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openspans/openspans>) · [Source 2](<https://github.com/openspans/openspans/blob/HEAD/README.md>) · [Source 3](<https://github.com/openspans/openspans/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50936318>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS installation documented (2026-12-30) · [Evidence 1](<https://github.com/openspans/openspans/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex CLI integration documented (2026-12-30) · [Evidence 1](<https://github.com/openspans/openspans/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50936318>)
 
 ### [Podman](<https://github.com/podman-container-tools/podman>)
 
@@ -1900,6 +4027,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 
 ## Developer environments
 
+### [CC Switch](<https://github.com/farion1231/cc-switch>)
+
+**What it is:** repo · local · Inspect and manage selected coding\-client configuration or provider profiles from a desktop interface\.
+
+- **Setup:** Use authoritative desktop release; back up configuration and review changes manually\.
+- **Access and cost:** Public source; chosen services may require paid account/API usage\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Handles credentials and client configuration; do not bypass provider restrictions or auto\-rewrite sensitive settings\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/farion1231/cc-switch>) · [Source 2](<https://github.com/farion1231/cc-switch/blob/HEAD/README.md>) · [Source 3](<https://github.com/farion1231/cc-switch/commit/26d6ac196b409287f0d5f15e9845e997b99ffd8c>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly documents macOS and Codex client support\. (2026-12-30) · [Evidence 1](<https://github.com/farion1231/cc-switch/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README explicitly documents macOS and Codex client support\. (2026-12-30) · [Evidence 1](<https://github.com/farion1231/cc-switch/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-25.md>)
+
 ### [code\-server](<https://github.com/coder/code-server>)
 
 **What it is:** repo · both · VS Code\-style editing in a browser on a machine you control\.
@@ -1924,6 +4070,184 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Local and cloud IDE
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/coder/coder>)
 
+### [Gradio](<https://github.com/gradio-app/gradio>)
+
+**What it is:** repo · both · Python interface framework to make shareable local ML/tool prototypes and preview workflows before production UI design\.
+
+- **Setup:** Python package, wire functions and define input/output; host local or deploy to Spaces if desired\.
+- **Access and cost:** Free local\. HF Spaces CPU Basic hardware has no hourly cost, but creating a Gradio or Docker compute Space requires a paid plan; optional inference and GPU upgrades separately billed\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** A demo UI is not a production auth/security boundary; hosting configuration and data upload need consideration\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gradio-app/gradio>) · [Source 2](<https://github.com/gradio-app/gradio/blob/HEAD/README.md>) · [Source 3](<https://github.com/gradio-app/gradio/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/gradio-spaces>) · [Source 5](<https://huggingface.co/docs/hub/spaces-sdks-gradio>) · [Source 6](<https://huggingface.co/docs/hub/spaces-overview>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache\-licensed framework supports localhost development\. (2026-12-30) · [Evidence 1](<https://github.com/gradio-app/gradio/blob/HEAD/README.md>)
+- Free hosted use: **no** · HF Spaces CPU Basic hardware has no hourly cost but creating compute\-backed Gradio or Docker Space now requires paid plan; static Spaces are different\. (2026-12-30) · [Evidence 1](<https://github.com/gradio-app/gradio/blob/HEAD/README.md>) · [Evidence 2](<https://huggingface.co/docs/hub/spaces-overview>)
+- Codex workflow: **yes** · Official README describes Gradio skill installed into \.agents/skills for Codex\. (2026-12-30) · [Evidence 1](<https://github.com/gradio-app/gradio/blob/HEAD/README.md>)
+
+### [Kiri](<https://github.com/erikhellman/kiri>)
+
+**What it is:** repo · local · Open large text files and edit Markdown with previews in a native lightweight interface\.
+
+- **Setup:** Official macOS 26 download and source repository\.
+- **Access and cost:** Apache source; no paid\-service claim\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** A text editor rather than a complete IDE or agent; macOS version requirement excludes older systems\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ErikHellman/kiri>) · [Source 2](<https://github.com/ErikHellman/kiri/blob/HEAD/README.md>) · [Source 3](<https://github.com/ErikHellman/kiri/blob/HEAD/LICENSE-APACHE>) · [Source 4](<https://news.ycombinator.com/item?id=51051509>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS26 native (2026-12-30) · [Evidence 1](<https://github.com/ErikHellman/kiri/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51051509>)
+
+### [Meta CLI](<https://github.com/gitkb/meta>)
+
+**What it is:** repo · local · Coordinate several Git repositories and worktrees with an explicit dependency/workspace map\.
+
+- **Setup:** brew install gitkb/tap/meta\-cli; configure \.meta\.yaml and use dry\-run before cross\-repo execution\.
+- **Access and cost:** MIT source; local tool\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Bulk commands can modify multiple projects; validate paths and permissions before writes\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gitkb/meta>) · [Source 2](<https://github.com/gitkb/meta/blob/HEAD/README.md>) · [Source 3](<https://github.com/gitkb/meta/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50746858>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS Homebrew documented (2026-12-30) · [Evidence 1](<https://github.com/gitkb/meta/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50746858>)
+
+### [Offdesk](<https://github.com/zalify/offdesk>)
+
+**What it is:** repo · both · Manage work across a user\-controlled multi\-machine coding setup using role and session views\.
+
+- **Setup:** Self\-hosted hub/client with signed macOS app option and existing coding\-agent CLIs\.
+- **Access and cost:** Public source; underlying provider quotas and network/compute infrastructure costs remain\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Remote access and file/session sharing expand sensitive scope; isolate devices and keep approval gates intact\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/zalify/offdesk>) · [Source 2](<https://github.com/zalify/offdesk/blob/HEAD/README.md>) · [Source 3](<https://github.com/zalify/offdesk/commit/75c23f1f6d49e12e5fb211492378ef7fdb82d4dd>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly documents native macOS hub/client and Codex engine\. (2026-12-30) · [Evidence 1](<https://github.com/zalify/offdesk/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README explicitly documents native macOS hub/client and Codex engine\. (2026-12-30) · [Evidence 1](<https://github.com/zalify/offdesk/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [Onlook](<https://github.com/onlook-dev/onlook>)
+
+**What it is:** repo · local · Edit a web project visually while using an existing coding\-agent subscription\.
+
+- **Setup:** Follow official desktop install for macOS or Windows and connect the coding agent\.
+- **Access and cost:** Free editor; AI provider subscription or usage separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Code stays local, but connected models receive requests; do not assume assets share the code license\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/onlook-dev/onlook>) · [Source 2](<https://github.com/onlook-dev/onlook/blob/HEAD/README.md>) · [Source 3](<https://github.com/onlook-dev/onlook/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50562320>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free editor, excludes AI provider cost (2026-12-30) · [Evidence 1](<https://github.com/onlook-dev/onlook/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Apple and Intel macOS (2026-12-30) · [Evidence 1](<https://github.com/onlook-dev/onlook/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Supports signed\-in Codex (2026-12-30) · [Evidence 1](<https://github.com/onlook-dev/onlook/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50562320>)
+
+### [Scuro](<https://github.com/frizzoot/scuro>)
+
+**What it is:** repo · local · Experiment with a Linux microVM runtime for isolated development workloads\.
+
+- **Setup:** Follow official release instructions on supported Linux ARM64/x86\_64 or Windows11 WSL2; inspect privilege requirements\.
+- **Access and cost:** Apache source; local compute separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Alpha software, not certified security isolation\. No native macOS deployment claim\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/frizzoot/Scuro>) · [Source 2](<https://github.com/frizzoot/Scuro/blob/HEAD/README.md>) · [Source 3](<https://github.com/frizzoot/Scuro/blob/HEAD/LICENSE.txt>) · [Source 4](<https://news.ycombinator.com/item?id=51057430>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51057430>)
+
+### [Swift Native](<https://github.com/cl3m/swift-native>)
+
+**What it is:** repo · local · Experiment with SwiftUI\-style views on iOS and Android without custom webview interfaces\.
+
+- **Setup:** Clone, install dependencies, run npm run doctor; Expo SDK 58, Swift and native toolchains required\.
+- **Access and cost:** MIT source; development/distribution tools may have their own charges\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Alpha proof of concept, no npm release, not a reason to migrate an established native app\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/cl3m/swift-native>) · [Source 2](<https://github.com/cl3m/swift-native/blob/HEAD/README.md>) · [Source 3](<https://github.com/cl3m/swift-native/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51049676>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51049676>)
+
+### [Teleharness](<https://github.com/al3x4kov/teleharness>)
+
+**What it is:** repo · both · Control local coding CLI sessions via a self\-hosted web interface with separate worktree views\.
+
+- **Setup:** Node\.js app with existing locally signed\-in agent CLIs; optional Docker sandbox/Temporal infrastructure\.
+- **Access and cost:** Free source; existing provider usage and remote networking/hosting may cost\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Do not expose CLI or files publicly; preserve per\-agent approval controls and secure LAN access\. Default\-branch commit dated 2026\-12\-28\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/al3x4kov/teleharness>) · [Source 2](<https://github.com/al3x4kov/teleharness/blob/HEAD/README.md>) · [Source 3](<https://github.com/al3x4kov/teleharness/commit/b0ef0ecb2788f936e73ccef295fbaab91e7055b6>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents self\-hosted PWA, Codex handoff and macOS Seatbelt option\. (2026-12-30) · [Evidence 1](<https://github.com/al3x4kov/teleharness/blob/HEAD/README.md>)
+- Browser-based: **yes** · README documents self\-hosted PWA, Codex handoff and macOS Seatbelt option\. (2026-12-30) · [Evidence 1](<https://github.com/al3x4kov/teleharness/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README documents self\-hosted PWA, Codex handoff and macOS Seatbelt option\. (2026-12-30) · [Evidence 1](<https://github.com/al3x4kov/teleharness/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/hesreallyhim/awesome-claude-code/issues/3936>)
+
+### [TUIOS](<https://github.com/gaurav-gosain/tuios>)
+
+**What it is:** repo · local · Organize long\-running terminal sessions and panes with resumable workspaces and status visibility\.
+
+- **Setup:** Local TUI via Homebrew or documented package/build path; test separate terminals first\.
+- **Access and cost:** Free local source; ordinary shell and model costs separate\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** A terminal multiplexer isn't a model supervisor or sandbox; take care not to expose terminal outputs\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gaurav-gosain/tuios>) · [Source 2](<https://github.com/Gaurav-Gosain/tuios>) · [Source 3](<https://github.com/Gaurav-Gosain/tuios/blob/HEAD/README.md>) · [Source 4](<https://github.com/Gaurav-Gosain/tuios/commit/56d48616c162571e3c6b1cfb363e722e99e69bfe>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly supports macOS and Homebrew\. (2026-12-30) · [Evidence 1](<https://github.com/Gaurav-Gosain/tuios/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-13.md>)
+
+### [Vibegarden](<https://github.com/lunox-work/vibegarden>)
+
+**What it is:** repo · local · Inspect frontend routes and screenshots to keep generated UI work organized\.
+
+- **Setup:** Run npx vibegarden in a reviewed Vite or Next project; inspect init modifications before accepting\.
+- **Access and cost:** Apache source; development and agent costs separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Early implementation; read\-only inspection differs from init and some illustrated workflows remain aspirational\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/lunox-work/vibegarden>) · [Source 2](<https://github.com/lunox-work/vibegarden/blob/HEAD/README.md>) · [Source 3](<https://github.com/lunox-work/vibegarden/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51084251>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser route inspector (2026-12-30) · [Evidence 1](<https://github.com/lunox-work/vibegarden/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex plugin instructions (2026-12-30) · [Evidence 1](<https://github.com/lunox-work/vibegarden/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51084251>)
+
 ### [VS Code source \(Code \- OSS\)](<https://github.com/microsoft/vscode>)
 
 **What it is:** repo · local · Open\-source editor codebase behind VS Code; useful for extensions and editor development\.
@@ -1935,6 +4259,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Local and cloud IDE
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/vscode>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
+
+### [Worktrunk](<https://github.com/max-sixty/worktrunk>)
+
+**What it is:** repo · local · Create and organize separate Git worktrees for parallel agent changes without colliding in same checkout\.
+
+- **Setup:** Local wt CLI, optional agent plugin and project hooks; inspect any hook commands before enabling\.
+- **Access and cost:** Free local worktree management; model\-based optional functions use provider usage\.
+- **License:** MIT OR Apache\-2\.0 \(upstream plugin manifest; GitHub labels Apache\-2\.0\)
+- **Suggested model effort:** Medium
+- **Limits / check first:** Merging and hooks can edit shared history or trigger commands; parallel work still requires scoped ownership and review\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/max-sixty/worktrunk>) · [Source 2](<https://github.com/max-sixty/worktrunk/blob/HEAD/README.md>) · [Source 3](<https://github.com/max-sixty/worktrunk/commit/3d5c2d5491b66c5bebbc0135f857ea087edc39f8>) · [Source 4](<https://github.com/max-sixty/worktrunk/blob/main/plugins/worktrunk/.codex-plugin/plugin.json>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Official repo includes a Codex plugin manifest; user issue discusses practical CLI worktree switching\. (2026-12-30) · [Evidence 1](<https://github.com/max-sixty/worktrunk/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/max-sixty/worktrunk/issues/2761>)
 
 ## Documents, PDF &amp; OCR
 
@@ -1984,7 +4326,32 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Medium for routine setup; High for difficult integration or review\. Recommendation, not a benchmark\.
 - **Limits / check first:** Check export and collaboration requirements\.
 - **Tags:** documents &amp; diagramming, local, hosted, Documents &amp; diagramming
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/excalidraw/excalidraw>) · [Source 2](<https://github.com/excalidraw/excalidraw/blob/master/README.md>) · [Source 3](<https://github.com/excalidraw/excalidraw/blob/master/LICENSE>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/excalidraw/excalidraw>) · [Source 2](<https://github.com/excalidraw/excalidraw/blob/master/README.md>) · [Source 3](<https://github.com/excalidraw/excalidraw/blob/master/LICENSE>) · [Source 4](<https://github.com/excalidraw/excalidraw/blob/HEAD/README.md>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT self\-hostable editor\. (2026-12-30) · [Evidence 1](<https://github.com/excalidraw/excalidraw/blob/HEAD/README.md>)
+- Free hosted use: **yes** · Public free editor at excalidraw\.com, separate paid Plus workspace\. (2026-12-30) · [Evidence 1](<https://github.com/excalidraw/excalidraw/blob/HEAD/README.md>)
+- Offline use: **yes** · PWA explicitly supports offline use\. (2026-12-30) · [Evidence 1](<https://github.com/excalidraw/excalidraw/blob/HEAD/README.md>)
+- Browser-based: **yes** · Web editor and embeddable React component\. (2026-12-30) · [Evidence 1](<https://github.com/excalidraw/excalidraw/blob/HEAD/README.md>)
+
+### [Inkswell](<https://github.com/leethobbit/obsidian-inkswell-plugin>)
+
+**What it is:** repo · local · Outline and organize long\-form fiction in local Markdown with a structured writing/publishing workflow\.
+
+- **Setup:** Install Obsidian community plugin; configure local writing project\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Not an AI generation model; machine\-drafted translations may need editorial review\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, obsidian\-forum
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/leethobbit/obsidian-inkswell-plugin>) · [Source 2](<https://github.com/leethobbit/obsidian-inkswell-plugin/blob/main/README.md>) · [Source 3](<https://github.com/leethobbit/obsidian-inkswell-plugin/blob/main/LICENSE>) · [Source 4](<https://forum.obsidian.md/t/inkswell-write-novels-series-web-serials-and-fanfiction-outline-track-and-compile-chapters-to-post-or-publish/123052>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README says no network calls, no telemetry, and local notes\. (2026-12-30) · [Evidence 1](<https://github.com/leethobbit/obsidian-inkswell-plugin/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.obsidian.md/t/inkswell-write-novels-series-web-serials-and-fanfiction-outline-track-and-compile-chapters-to-post-or-publish/123052>)
 
 ### [markitdown](<https://github.com/microsoft/markitdown>)
 
@@ -2022,6 +4389,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, OCR &amp; document processing, OCR, PDF and document tooling
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ocrmypdf/OCRmyPDF>) · [Source 2](<https://github.com/ocrmypdf/OCRmyPDF/blob/HEAD/README.md>) · [Source 3](<https://github.com/ocrmypdf/OCRmyPDF/blob/HEAD/LICENSE>)
 
+### [OpenNotes](<https://github.com/mathnotes-app/opennotes>)
+
+**What it is:** repo · local · Annotate PDFs and handwritten notes locally with Apple Pencil\.
+
+- **Setup:** Use official iOS/iPadOS app; Android development requires native development client, not Expo Go\.
+- **Access and cost:** Free open\-source app; Apache code\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Imported PDFs do not recreate editable strokes; test export and backups before moving notes\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mathnotes-app/OpenNotes>) · [Source 2](<https://github.com/mathnotes-app/OpenNotes/blob/HEAD/README.md>) · [Source 3](<https://github.com/mathnotes-app/OpenNotes/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50920818>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free local app (2026-12-30) · [Evidence 1](<https://github.com/mathnotes-app/OpenNotes/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50920818>)
+
 ### [PaddleOCR](<https://github.com/paddlepaddle/paddleocr>)
 
 **What it is:** repo · local · OCR/layout extraction for images and documents, especially mixed text and structure\.
@@ -2045,6 +4430,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, OCR, PDF and document tooling
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/jgm/pandoc>) · [Source 2](<https://github.com/jgm/pandoc/blob/main/README.md>)
+
+### [Paperwise](<https://github.com/zellux/paperwise>)
+
+**What it is:** repo · unknown · Explore document organization, OCR and source\-grounded questions in a self\-hosted app\.
+
+- **Setup:** Deploy as documented; configure extraction and model providers\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** See repository license text
+- **Suggested model effort:** Medium
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/zellux/paperwise>) · [Source 2](<https://github.com/zellux/paperwise/blob/main/README.md>) · [Source 3](<https://www.reddit.com/r/Paperlessngx/comments/1teife4>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/Paperlessngx/comments/1teife4>)
 
 ### [PDF Search Kit](<https://github.com/itsdways/pdf-search-kit>)
 
@@ -2082,6 +4481,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** documents &amp; diagramming, local, Documents &amp; diagramming
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/slidevjs/slidev>) · [Source 2](<https://github.com/slidevjs/slidev/blob/main/README.md>) · [Source 3](<https://github.com/slidevjs/slidev/blob/main/LICENSE>)
 
+### [SmallDocs](<https://github.com/espressoplease/smalldocs>)
+
+**What it is:** repo · unknown · Read Markdown locally and selectively share links\.
+
+- **Setup:** Use documented app or local setup; check sharing privacy\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Elastic\-2\.0 \(source\-available\)
+- **Suggested model effort:** Medium
+- **Limits / check first:** Elastic License 2\.0 restricts hosted/managed\-service redistribution; cloud sharing differs from local URL mode\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/espressoplease/smalldocs>) · [Source 2](<https://github.com/espressoplease/smalldocs/blob/main/README.md>) · [Source 3](<https://github.com/espressoplease/smalldocs/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/opensourcealternative/comments/1v1eart>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README describes Markdown rendering in browser\. (2026-12-30) · [Evidence 1](<https://github.com/espressoplease/smalldocs/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/opensourcealternative/comments/1v1eart>)
+
 ### [surya](<https://github.com/datalab-to/surya>)
 
 **What it is:** repo · local · Extract text, layout and reading order from scanned documents\.
@@ -2117,6 +4534,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Nepali requires correct language data and verification of Unicode rendering; mixed layout needs pre\-processing\.
 - **Tags:** general, OCR &amp; document processing, OCR, PDF and document tooling
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/tesseract-ocr/tesseract>) · [Source 2](<https://github.com/tesseract-ocr/tesseract/blob/HEAD/README.md>) · [Source 3](<https://github.com/tesseract-ocr/tesseract/blob/HEAD/LICENSE>)
+
+### [Verso Inline](<https://github.com/jerrychaox/verso-inline-ai>)
+
+**What it is:** repo · unknown · Edit Markdown in place with reviewable diffs and preserve linked PDF figure crops\.
+
+- **Setup:** Install plugin; configure supported local endpoint, CLI or own API key\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** Source\-available proprietary \(review/personal\-use terms\)
+- **Suggested model effort:** High
+- **Limits / check first:** Source\-available, not open\-source; limited hosted trials are not an ongoing free tier\. Local CLI bridge may still use hosted inference\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, obsidian\-forum
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/jerrychaox/verso-inline-ai>) · [Source 2](<https://github.com/JerryChaox/verso-inline-ai>) · [Source 3](<https://github.com/JerryChaox/verso-inline-ai/blob/main/README.md>) · [Source 4](<https://github.com/JerryChaox/verso-inline-ai/blob/main/LICENSE>) · [Source 5](<https://forum.obsidian.md/t/verso-inline-ai-inline-editing-with-rendered-diffs-and-split-screen-pdf-linking/122477>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README says local AI usage is free with user\-supplied model/endpoint; provider costs separate\. (2026-12-30) · [Evidence 1](<https://github.com/JerryChaox/verso-inline-ai/blob/main/README.md>)
+- Codex workflow: **yes** · README explicitly documents Codex CLI integration\. (2026-12-30) · [Evidence 1](<https://github.com/JerryChaox/verso-inline-ai/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.obsidian.md/t/verso-inline-ai-inline-editing-with-rendered-diffs-and-split-screen-pdf-linking/122477>)
 
 ## Games, shaders &amp; graphics
 
@@ -2252,6 +4688,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Game physics
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/erincatto/box2d>) · [Source 2](<https://github.com/erincatto/box2d/blob/HEAD/README.md>) · [Source 3](<https://github.com/erincatto/box2d/blob/HEAD/LICENSE>)
 
+### [Box3D WASM](<https://github.com/monteslu/box3d-wasm>)
+
+**What it is:** repo · local · Use a WASM port of Box3D for rigid\-body simulation in browser games\.
+
+- **Setup:** Use repository WASM build/example and Three\.js adapter\.
+- **Access and cost:** Public code visible; commercial rights/cost not verified\.
+- **License:** License not identified by primary repository metadata; verify explicit terms before reuse\.
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Experimental integration; performance and physics behavior need own tests\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/monteslu/box3d-wasm>) · [Source 2](<https://discourse.threejs.org/t/preferred-physics-engine-cannon-js-ammo-js-diy/1565/22>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/monteslu/box3d-wasm>) · [Evidence 2](<https://discourse.threejs.org/t/preferred-physics-engine-cannon-js-ammo-js-diy/1565/22>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/preferred-physics-engine-cannon-js-ammo-js-diy/1565/22>)
+
 ### [Building a photorealistic browser game with Astra](<https://developers.openai.com/blog/building-afterlight-with-astra>)
 
 **What it is:** docs · unknown · Technical case study of lighting, reflections and playable visual iteration\.
@@ -2287,6 +4741,70 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Avoid imitating protected characters, brands or distinctive third\-party artwork\.
 - **Tags:** general, Motion graphics and video
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/artemnovitckii/claude-animation-skills>) · [Source 2](<https://x.com/renproton/status/2134008163154403406>)
+
+### [EulerJS](<https://github.com/qusaialbonni/eulerjs>)
+
+**What it is:** repo · local · Prototype Three\.js rigid\-body simulation with collision and constraints\.
+
+- **Setup:** Install package and use Three\.js examples\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Author notes incomplete continuous collision and controller support\. Last repository push 2026\-11\-03\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/QusaiAlbonni/eulerjs>) · [Source 2](<https://discourse.threejs.org/t/eulerjs-rigid-body-physics-built-for-three-js-with-cannon-ess-ease-and-physics-you-can-trust/95815>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/QusaiAlbonni/eulerjs>) · [Evidence 2](<https://discourse.threejs.org/t/eulerjs-rigid-body-physics-built-for-three-js-with-cannon-ess-ease-and-physics-you-can-trust/95815>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/eulerjs-rigid-body-physics-built-for-three-js-with-cannon-ess-ease-and-physics-you-can-trust/95815>)
+
+### [Feather Engine](<https://github.com/mariojgt/featherengine>)
+
+**What it is:** repo · local · Prototype 3D browser games with visual scripting and live preview\.
+
+- **Setup:** Follow engine editor setup; use a disposable project\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Early engine, not a proven replacement for established projects\. Last repository push 2026\-10\-08\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mariojgt/featherEngine>) · [Source 2](<https://discourse.threejs.org/t/github-mariojgt-featherengine-agentic-browser-based-3d-game-engine-editor-with/92049>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/mariojgt/featherEngine>) · [Evidence 2](<https://discourse.threejs.org/t/github-mariojgt-featherengine-agentic-browser-based-3d-game-engine-editor-with/92049>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/github-mariojgt-featherengine-agentic-browser-based-3d-game-engine-editor-with/92049>)
+
+### [Forge Godot](<https://github.com/gamesmiths-guild/forge-godot>)
+
+**What it is:** repo · local · Add reusable gameplay attributes, abilities and effects\.
+
+- **Setup:** Install Godot plug\-in; follow example scenes\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Multiplayer and replication not implemented in author discussion\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gamesmiths-guild/forge-godot>) · [Source 2](<https://forum.godotengine.org/t/does-godot-have-an-equivalent-to-unreal-engines-gas/130063>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/does-godot-have-an-equivalent-to-unreal-engines-gas/130063>)
+
+### [Forge Studio](<https://github.com/kinaforge-studio/forge-studio>)
+
+**What it is:** repo · local · Inspect and edit a running Three\.js scene and export non\-destructive patches\.
+
+- **Setup:** Install desktop editor or browser proxy; point at a local app\.
+- **Access and cost:** MIT local editor; hosting/application dependencies separate\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Live attachment depends on renderer hooks; test on a copy\. Last repository push 2026\-12\-05\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Kinaforge-studio/forge-studio>) · [Source 2](<https://discourse.threejs.org/t/forge-studio-an-open-source-visual-scene-editor-for-live-three-js-apps/98657>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/forge-studio-an-open-source-visual-scene-editor-for-live-three-js-apps/98657>)
 
 ### [Game Development Cheat Sheet](<https://gamedev-cheatsheet.com>)
 
@@ -2348,6 +4866,39 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Game engine, Game architecture
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/godotengine/godot>) · [Source 2](<https://github.com/godotengine/godot/blob/HEAD/README.md>) · [Source 3](<https://github.com/godotengine/godot/blob/HEAD/LICENSE.txt>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT engine explicitly free and open source\. (2026-12-30) · [Evidence 1](<https://github.com/godotengine/godot/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Desktop macOS export and support documented\. (2026-12-30) · [Evidence 1](<https://github.com/godotengine/godot/blob/HEAD/README.md>)
+
+### [Godot Glitch Intro](<https://github.com/kraasch/godot-glitch-intro>)
+
+**What it is:** repo · local · Create customizable glitch\-style game startup transitions\.
+
+- **Setup:** Install Godot plugin and configure intro scene\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Visual effect only; check flashing suitability and accessibility\. Last repository push 2026\-02\-04\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kraasch/godot-glitch-intro>) · [Source 2](<https://forum.godotengine.org/t/glitch-intro-as-godot-plugin/132495>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/glitch-intro-as-godot-plugin/132495>)
+
+### [Godot Tween Shortcut](<https://github.com/airotto/godot-tween-shortcut>)
+
+**What it is:** repo · local · Preview easing and insert tween parameters into scripts\.
+
+- **Setup:** Install Godot editor plug\-in\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Convenience tool; still review motion/timing visually\. Last repository push 2026\-12\-12\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/airotto/Godot-Tween-Shortcut>) · [Source 2](<https://forum.godotengine.org/t/tween-shortcut-a-plugin-that-lets-you-visually-select-a-tween-from-within-the-script-editor-and-insert-it-into-your-code/137721>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/tween-shortcut-a-plugin-that-lets-you-visually-select-a-tween-from-within-the-script-editor-and-insert-it-into-your-code/137721>)
+
 ### [Half Breath / Thin Air](<https://half-breath.kviskr.workers.dev?chapter=thinair>)
 
 **What it is:** site · unknown · Mountain atmosphere, scale and first\-person movement reference\.
@@ -2407,6 +4958,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Educational reference only; verify medical claims separately\.
 - **Tags:** general, Game examples and learning
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://opengame.io/@0xdeadf1sh/islets-of-langerhans>)
+
+### [JSlug](<https://github.com/manthrax/jslug>)
+
+**What it is:** repo · local · Render font curves directly on GPU for scalable Three\.js world text\.
+
+- **Setup:** Use repository Three\.js integration examples\.
+- **Access and cost:** Public code visible; commercial rights/cost not verified\.
+- **License:** License not identified by primary repository metadata; verify explicit terms before reuse\.
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Complex font shaping and shader compatibility need testing; font rights separate\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/manthrax/JSlug>) · [Source 2](<https://discourse.threejs.org/t/three-slugtext-gpu-text-renderer/90599>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/manthrax/JSlug>) · [Evidence 2](<https://discourse.threejs.org/t/three-slugtext-gpu-text-renderer/90599>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/three-slugtext-gpu-text-renderer/90599>)
 
 ### [Last Chair](<https://lastchair.dev>)
 
@@ -2504,6 +5073,38 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Game examples and learning
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://mud-wheels.mindblown.ai>)
 
+### [NixieFX runtime](<https://github.com/azakhary/nixie-fx>)
+
+**What it is:** repo · local · Load visually\-authored deterministic particle effects into Three\.js or PixiJS\.
+
+- **Setup:** Export effect bundle from editor and add runtime renderer adapter\.
+- **Access and cost:** MIT runtime; editor access and pricing separate, not verified\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Editor terms and runtime license separate; check renderer compatibility\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/azakhary/nixie-fx>) · [Source 2](<https://discourse.threejs.org/t/nixiefx-browser-particle-editor-with-an-open-source-three-js-runtime/93646>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/azakhary/nixie-fx>) · [Evidence 2](<https://discourse.threejs.org/t/nixiefx-browser-particle-editor-with-an-open-source-three-js-runtime/93646>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/nixiefx-browser-particle-editor-with-an-open-source-three-js-runtime/93646>)
+
+### [Normal Maps for Sprite3D](<https://github.com/nerisal/normal-maps-for-sprite3d-plugin>)
+
+**What it is:** repo · local · Support animated sprite lighting using aligned normal\-map frames in 3D\.
+
+- **Setup:** Install Godot 4 plugin, author matching albedo/normal spritesheets\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Forum reports material override problems; test your intended materials\. Last repository push 2026\-05\-04\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/nerisal/Normal-Maps-for-Sprite3D-Plugin>) · [Source 2](<https://forum.godotengine.org/t/3d-sprites-normal-mapping/79106>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/3d-sprites-normal-mapping/79106>)
+
 ### [onetake](<https://github.com/feitangyuan/onetake>)
 
 **What it is:** repo · unknown · Design continuous\-camera product and feature sequences\.
@@ -2528,6 +5129,26 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Rendering &amp; denoising, Rendering and denoising, Other AI resources
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/RenderKit/oidn>) · [Source 2](<https://github.com/RenderKit/oidn/blob/HEAD/README.md>) · [Source 3](<https://github.com/RenderKit/oidn/blob/HEAD/LICENSE.txt>) · [Source 4](<https://x.com/cryptowluha/status/2134960392505897367>)
 
+### [OpenAssets](<https://github.com/open-era/openassets>)
+
+**What it is:** repo · both · Search openly declared CC0 asset metadata and retrieve only needed assets with verifiable checksum\.
+
+- **Setup:** Node22\+ optional local search after cloning; use current catalog at openvfx\.ai/assets/ and inspect individual records\.
+- **Access and cost:** CC0 catalog as documented; verify each downloaded asset record; hosting/compute separate\.
+- **License:** CC0\-1\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Offline catalog search does not download media; confirm individual provenance and rights before incorporating assets\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community, successor\-project
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/open-era/OpenAssets>) · [Source 2](<https://github.com/open-era/OpenAssets/blob/HEAD/README.md>) · [Source 3](<https://github.com/open-era/OpenAssets/blob/HEAD/LICENSE.txt>) · [Source 4](<https://dev.to/antgamesai/opengames-stopping-ai-coding-agents-from-shipping-primitive-browser-game-slop-42jp>) · [Source 5](<https://raw.githubusercontent.com/open-era/OpenGames/HEAD/README.md>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free hosted use: **yes** · Public free CC0 catalog (2026-12-30) · [Evidence 1](<https://github.com/open-era/OpenAssets/blob/HEAD/README.md>)
+- Offline use: **yes** · Local catalog search only after cloning (2026-12-30) · [Evidence 1](<https://github.com/open-era/OpenAssets/blob/HEAD/README.md>)
+- Browser-based: **yes** · Hosted asset search (2026-12-30) · [Evidence 1](<https://github.com/open-era/OpenAssets/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/antgamesai/opengames-stopping-ai-coding-agents-from-shipping-primitive-browser-game-slop-42jp>)
+
 ### [OpenGame](<https://opengame.io>)
 
 **What it is:** site · unknown · Discover playable browser games and creator resources, SDK and publishing documentation\.
@@ -2539,6 +5160,40 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Review platform submission and rights terms; do not assume all games can be reused\. Potential demo destination after a playable release\.
 - **Tags:** general, Game publishing and discovery
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://opengame.io>)
+
+### [OpenVAT for Godot](<https://github.com/antzgames/openvat-for-godot>)
+
+**What it is:** repo · local · Instance GPU\-driven animated crowds/objects using vertex animation textures\.
+
+- **Setup:** Install Godot plug\-in; import OpenVAT geometry and configuration\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Needs compatible VAT exporter; no arbitrary skeletal editing at runtime\. Last repository push 2026\-12\-11\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/antzGames/OpenVAT-for-Godot>) · [Source 2](<https://forum.godotengine.org/t/openvat-for-godot-animated-multimeshinstance3d-using-vertex-animation-textures/139440>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.godotengine.org/t/openvat-for-godot-animated-multimeshinstance3d-using-vertex-animation-textures/139440>)
+
+### [OpenVFX](<https://github.com/open-era/openvfx>)
+
+**What it is:** repo · both · Find and adapt reusable browser visual effects for common 2D and 3D engines\.
+
+- **Setup:** Review effect bundles or use npx openvfx find; verify engine compatibility and specific asset terms\.
+- **Access and cost:** Zlib source; documented free online search/MCP without sign\-in\.
+- **License:** Zlib
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Effect quality and frame budget vary; license, preview, and runtime still need separate review\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community, successor\-project
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/open-era/OpenVFX>) · [Source 2](<https://github.com/open-era/OpenVFX/blob/HEAD/README.md>) · [Source 3](<https://github.com/open-era/OpenVFX/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/antgamesai/opengames-stopping-ai-coding-agents-from-shipping-primitive-browser-game-slop-42jp>) · [Source 5](<https://raw.githubusercontent.com/open-era/OpenGames/HEAD/README.md>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free hosted use: **yes** · Free hosted search/MCP without account (2026-12-30) · [Evidence 1](<https://github.com/open-era/OpenVFX/blob/HEAD/README.md>)
+- Browser-based: **yes** · Public effect browser and browser\-engine bundles (2026-12-30) · [Evidence 1](<https://github.com/open-era/OpenVFX/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex integration documented (2026-12-30) · [Evidence 1](<https://github.com/open-era/OpenVFX/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/antgamesai/opengames-stopping-ai-coding-agents-from-shipping-primitive-browser-game-slop-42jp>)
 
 ### [Razorline · Apex](<https://razorline.openai.chatgpt.site>)
 
@@ -2684,6 +5339,11 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Browser game graphics, Rendering and effects
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mrdoob/three.js>) · [Source 2](<https://github.com/mrdoob/three.js/blob/HEAD/README.md>) · [Source 3](<https://github.com/mrdoob/three.js/blob/HEAD/LICENSE>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · MIT library can be built locally; optional deployment separate\. (2026-12-30) · [Evidence 1](<https://github.com/mrdoob/three.js/blob/HEAD/README.md>)
+- Browser-based: **yes** · Cross\-browser WebGL/WebGPU 3D library\. (2026-12-30) · [Evidence 1](<https://github.com/mrdoob/three.js/blob/HEAD/README.md>)
+
 ### [Three\.js Grassworks](<https://grassworks.techredux.co>)
 
 **What it is:** site · unknown · WebGPU grass system featuring terrain\-aware placement, LOD and wind\.
@@ -2707,6 +5367,98 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Tilemaps do not solve game collision or camera logic; validate coordinate scales\.
 - **Tags:** general, 2D level design
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mapeditor/tiled>) · [Source 2](<https://github.com/mapeditor/tiled/blob/HEAD/README.md>) · [Source 3](<https://github.com/mapeditor/tiled/blob/HEAD/COPYING>)
+
+### [Unity SDF UI Toolkit](<https://github.com/tlabaltoh/unity-sdf-ui-toolkit>)
+
+**What it is:** repo · local · Draw scalable UI shapes, outlines and shadows via signed distance fields\.
+
+- **Setup:** Install Unity package; use uGUI components\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Full\-rectangle geometry can cause overdraw; test UI batching\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/TLabAltoh/Unity-SDF-UI-Toolkit>) · [Source 2](<https://discussions.unity.com/t/unity-sdf-ui-toolkit-sdf-based-vector-ui-package/1584234>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discussions.unity.com/t/unity-sdf-ui-toolkit-sdf-based-vector-ui-package/1584234>)
+
+### [Unity Shader Globals](<https://github.com/fredmoreau/com.unity.shader-globals>)
+
+**What it is:** repo · local · Centralize shader parameter editing across shared weather or effects materials\.
+
+- **Setup:** Install Unity package; configure project settings\.
+- **Access and cost:** Free local code under Unlicense; dependencies and assets may carry separate terms\.
+- **License:** Unlicense
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Unity\-only; global values can affect unrelated materials\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/FredMoreau/com.unity.shader-globals>) · [Source 2](<https://discussions.unity.com/t/global-properties-for-vfx-graph/1542716>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discussions.unity.com/t/global-properties-for-vfx-graph/1542716>)
+
+### [Unity Trackpad Navigation](<https://github.com/kyubuns/unitytrackpadnavigation>)
+
+**What it is:** repo · local · Use native\-feeling pan, pinch and orbit across Unity editor windows\.
+
+- **Setup:** Apple Silicon Mac; add Git package URL via Unity Package Manager\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Editor only; not a game runtime feature; tested Unity 6000\.3\. Last repository push 2026\-10\-09\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/kyubuns/UnityTrackpadNavigation>) · [Source 2](<https://discussions.unity.com/t/navigate-unity-with-your-mac-trackpad-pinch-pan-orbit-trackpad-navigation/1737671>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Maintainer explicitly documents macOS Apple Silicon only\. (2026-12-30) · [Evidence 1](<https://github.com/kyubuns/UnityTrackpadNavigation>) · [Evidence 2](<https://discussions.unity.com/t/navigate-unity-with-your-mac-trackpad-pinch-pan-orbit-trackpad-navigation/1737671>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discussions.unity.com/t/navigate-unity-with-your-mac-trackpad-pinch-pan-orbit-trackpad-navigation/1737671>)
+
+### [VAT3 WGSL TypeScript](<https://github.com/floating-world-lda/vat3-wgsl-ts>)
+
+**What it is:** repo · local · Replay Houdini vertex animation texture simulations in compatible browser graphics pipelines\.
+
+- **Setup:** Export Houdini VAT3 assets; integrate WGSL and TypeScript examples\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Houdini licensing separate; changing\-topology fluids have limitations\. Last repository push 2026\-11\-26\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/floating-world-lda/vat3-wgsl-ts>) · [Source 2](<https://discourse.threejs.org/t/houdini-vertex-animation-textures-vat-3-0-for-wgsl/92245>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/houdini-vertex-animation-textures-vat-3-0-for-wgsl/92245>)
+
+### [VFX Graph Clocked and Loaded](<https://github.com/orsonfavrel/vfxgraph-clockedandloaded>)
+
+**What it is:** repo · local · Study grass particles and graphics\-effect authoring in Unity VFX Graph\.
+
+- **Setup:** Open documented Unity sample project\.
+- **Access and cost:** Free local code under CC0\-1\.0; dependencies and assets may carry separate terms\.
+- **License:** CC0\-1\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Reference project, not general terrain system; version dependencies\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/OrsonFavrel/VFXGraph-ClockedAndLoaded>) · [Source 2](<https://discussions.unity.com/t/vfx-grass-with-vfx-graph-unity-livestream/1706554>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discussions.unity.com/t/vfx-grass-with-vfx-graph-unity-livestream/1706554>)
+
+### [VG](<https://github.com/kaiyao-ge/vg-api>)
+
+**What it is:** repo · local · Explore a parallel CPU/GPU programming language that handles selected transfers and synchronization\.
+
+- **Setup:** Use documented release on Linux/Windows or build on macOS26\+ Apple silicon; Vulkan1\.3 for examples\.
+- **Access and cost:** MIT source; compatible GPU/driver required\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Experimental compiler/runtime; no demonstrated performance advantage for a real game\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Kaiyao-Ge/vg-api>) · [Source 2](<https://github.com/Kaiyao-Ge/vg-api/blob/HEAD/README.md>) · [Source 3](<https://github.com/Kaiyao-Ge/vg-api/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51113247>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Apple silicon macOS26 build documented (2026-12-30) · [Evidence 1](<https://github.com/Kaiyao-Ge/vg-api/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51113247>)
 
 ### [video\-talkcraft](<https://github.com/vincentwei1021/video-talkcraft>)
 
@@ -2758,6 +5510,12 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Image &amp; multimodal creation, Generative visual assets
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Comfy-Org/ComfyUI>) · [Source 2](<https://github.com/Comfy-Org/ComfyUI/blob/HEAD/README.md>) · [Source 3](<https://github.com/Comfy-Org/ComfyUI/blob/HEAD/LICENSE>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Local graph runner; models and optional cloud/API services have separate terms\. (2026-12-30) · [Evidence 1](<https://github.com/Comfy-Org/ComfyUI/blob/HEAD/README.md>)
+- Offline use: **yes** · Core explicitly supports offline mode; optional API nodes excluded\. (2026-12-30) · [Evidence 1](<https://github.com/Comfy-Org/ComfyUI/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · Desktop/local installation documented on macOS\. (2026-12-30) · [Evidence 1](<https://github.com/Comfy-Org/ComfyUI/blob/HEAD/README.md>)
+
 ### [Depth Anything V2](<https://github.com/depthanything/depth-anything-v2>)
 
 **What it is:** repo · unknown · Estimate relative depth from single images to prototype parallax, compositing masks and 3D reference structure\.
@@ -2769,6 +5527,18 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Monocular depth is inferred, not surveyed geometry; noncommercial restrictions for larger weights\.
 - **Tags:** general, Image depth estimation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/DepthAnything/Depth-Anything-V2>) · [Source 2](<https://github.com/DepthAnything/Depth-Anything-V2/blob/HEAD/README.md>) · [Source 3](<https://github.com/DepthAnything/Depth-Anything-V2/blob/HEAD/LICENSE>)
+
+### [DiffSynth\-Studio](<https://github.com/modelscope/diffsynth-studio>)
+
+**What it is:** repo · local · Research and reusable training/inference scripts for image/video diffusion, including layer\-control/matting experiments\.
+
+- **Setup:** Python/PyTorch environment, select supported pipeline and checkpoint; download only required models\.
+- **Access and cost:** Free source; model licensing and GPU/cloud computation separate\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** High
+- **Limits / check first:** Overlaps with general Diffusers workbench but provides specialized implementations; choose only if pipeline addresses measured work\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/modelscope/diffsynth-studio>) · [Source 2](<https://github.com/modelscope/DiffSynth-Studio>) · [Source 3](<https://github.com/modelscope/DiffSynth-Studio/blob/HEAD/README.md>) · [Source 4](<https://github.com/modelscope/DiffSynth-Studio/blob/HEAD/LICENSE>) · [Source 5](<https://huggingface.co/DiffSynth-Studio>) · [Source 6](<https://huggingface.co/blog/kelseye/qwen-image-layered-control>)
 
 ### [Diffusers](<https://github.com/huggingface/diffusers>)
 
@@ -2782,6 +5552,23 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Image &amp; multimodal creation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/diffusers>) · [Source 2](<https://github.com/huggingface/diffusers/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/diffusers/blob/HEAD/LICENSE>)
 
+### [Diffusers\.js](<https://github.com/huggingface/diffusers.js>)
+
+**What it is:** repo · local · Run image generation, editing, upscaling and supported video pipelines in\-browser with WebGPU, using Hub checkpoint formats directly\.
+
+- **Setup:** Install npm package and serve over HTTPS or localhost; compatible WebGPU browser, weights and memory; agent guidance in AGENTS\.md\.
+- **Access and cost:** Free source and local runtime; no API key/server necessary for ungated model paths; model terms, storage and hardware still apply\.
+- **License:** Apache\-2\.0 code; all checkpoint licenses separate\.
+- **Suggested model effort:** High
+- **Limits / check first:** Initial weights download, device/WebGPU compatibility and memory limits; gated models may need access; generation fidelity untested here\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/diffusers.js>) · [Source 2](<https://github.com/huggingface/diffusers.js/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/diffusers.js/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/diffusersjs>) · [Source 5](<https://huggingface.co/spaces/webgpu-kernels/diffusers.js>) · [Source 6](<https://huggingface.co/blog/Monster-Code/diffusersjs-studio>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Apache\-licensed runtime for ungated downloaded models; checkpoints have separate terms\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/diffusers.js/blob/HEAD/README.md>)
+- Browser-based: **yes** · Runs local WebGPU pipelines in a supported browser over HTTPS or localhost\. (2026-12-30) · [Evidence 1](<https://github.com/huggingface/diffusers.js/blob/HEAD/README.md>)
+
 ### [FLUX\.1](<https://github.com/black-forest-labs/flux>)
 
 **What it is:** repo · local · Reference open\-weight model inference for high\-detail images and structural/painting workflows\.
@@ -2793,6 +5580,43 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Don't equate code license with dev weights or unrestricted output rights; check exact model\.
 - **Tags:** general, Image generation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/black-forest-labs/flux>) · [Source 2](<https://github.com/black-forest-labs/flux/blob/HEAD/README.md>) · [Source 3](<https://github.com/black-forest-labs/flux/blob/HEAD/LICENSE>) · [Source 4](<https://github.com/black-forest-labs/flux/tree/main/model_licenses>)
+
+### [G'MIC Studio](<https://github.com/greyclab/gmic-studio>)
+
+**What it is:** repo · local · Run G'MIC image filters via a modern local web UI\.
+
+- **Setup:** Install G'MIC and documented Python modules; launch local server\.
+- **Access and cost:** Public code visible; commercial rights/cost not verified\.
+- **License:** License not identified by primary repository metadata; verify explicit terms before reuse\.
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** New work in progress; filter coverage and UI may change\. Last repository push 2026\-12\-29\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/GreycLab/gmic-studio>) · [Source 2](<https://discuss.pixls.us/t/project-introducing-gmic-studio/63665>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/GreycLab/gmic-studio>) · [Evidence 2](<https://discuss.pixls.us/t/project-introducing-gmic-studio/63665>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discuss.pixls.us/t/project-introducing-gmic-studio/63665>)
+
+### [Impeccable](<https://github.com/pbakaus/impeccable>)
+
+**What it is:** repo · local · Review generated frontend design using skills and source/rendered checks rather than aesthetics claims alone\.
+
+- **Setup:** npx impeccable detect src/; optionally install reviewed skills and hooks\. Render checks use Chrome/Edge\.
+- **Access and cost:** Apache code; local detector requires no LLM/API, agent usage separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Can flag design symptoms but not prove usability or brand quality; don't weaken browser security to satisfy checks\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/pbakaus/impeccable>) · [Source 2](<https://github.com/pbakaus/impeccable/blob/HEAD/README.md>) · [Source 3](<https://github.com/pbakaus/impeccable/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/nexonictech/fix-generic-ai-web-design-impeccable-for-coding-agents-15a2>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Standalone detector needs no LLM/API (2026-12-30) · [Evidence 1](<https://github.com/pbakaus/impeccable/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex supported (2026-12-30) · [Evidence 1](<https://github.com/pbakaus/impeccable/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/nexonictech/fix-generic-ai-web-design-impeccable-for-coding-agents-15a2>)
 
 ### [InvokeAI](<https://github.com/invoke-ai/invokeai>)
 
@@ -2818,6 +5642,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, 2D graphics &amp; editor UI, animation &amp; motion graphics, Animation &amp; motion graphics, 3D modeling &amp; animation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/konvajs/konva>) · [Source 2](<https://github.com/konvajs/konva/blob/HEAD/README.md>) · [Source 3](<https://github.com/konvajs/konva/blob/HEAD/LICENSE>) · [Source 4](<https://github.com/konvajs/konva/blob/master/README.md>) · [Source 5](<https://github.com/konvajs/konva/blob/master/LICENSE>)
 
+### [Krita Smart Select](<https://github.com/bmfreed/krita-smart-select>)
+
+**What it is:** repo · local · Generate selection masks inside an artist\-defined lasso\.
+
+- **Setup:** Install Krita plugin; initial model/runtime download required\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Review hair, edges and model rights; local resource use varies\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/BMFreed/krita-smart-select>) · [Source 2](<https://discuss.pixls.us/t/krita-smart-select-ai-powered-lasso-selection-plugin-for-soft-object-masks/58545>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discuss.pixls.us/t/krita-smart-select-ai-powered-lasso-selection-plugin-for-soft-object-masks/58545>)
+
 ### [Pixelorama](<https://github.com/orama-interactive/pixelorama>)
 
 **What it is:** repo · local · Pixel\-art editor for sprite frames, tile graphics and browser\-game texture assets\.
@@ -2829,6 +5667,18 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** 2D pixel styles, not photorealistic characters; consistent sprite dimensions and timing still needed\. README and repository identity checked; no installation, technical benchmark, or pricing verification performed\.
 - **Tags:** general, 2D art &amp; sprite animation, animation &amp; motion graphics, Animation &amp; motion graphics, 3D modeling &amp; animation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/Orama-Interactive/Pixelorama>) · [Source 2](<https://github.com/Orama-Interactive/Pixelorama/blob/HEAD/README.md>) · [Source 3](<https://github.com/Orama-Interactive/Pixelorama/blob/HEAD/LICENSE>) · [Source 4](<https://github.com/Orama-Interactive/Pixelorama/blob/master/README.md>) · [Source 5](<https://github.com/Orama-Interactive/Pixelorama/blob/master/LICENSE>)
+
+### [Qwen\-Image / 2\.1](<https://github.com/qwenlm/qwen-image>)
+
+**What it is:** repo · local · Text\-to\-image and editable visual asset workflow; 2\.1 model also supports transparent RGBA generation and layer edits\.
+
+- **Setup:** Use model\-supported Diffusers version and exact checkpoint; test alpha/visual results and memory\.
+- **Access and cost:** Free repository code; downloadable model access/usage subject to checkpoint\-specific terms and compute\.
+- **License:** Apache\-2\.0 repository; Qwen\-Image\-2\.1 model uses separate Qwen Research License Agreement\.
+- **Suggested model effort:** High
+- **Limits / check first:** Not general unrestricted rights for 2\.1 weights; verify transparency and output permissions, not just visual appearance\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/qwenlm/qwen-image>) · [Source 2](<https://github.com/QwenLM/Qwen-Image>) · [Source 3](<https://github.com/QwenLM/Qwen-Image/blob/HEAD/README.md>) · [Source 4](<https://github.com/QwenLM/Qwen-Image/blob/HEAD/LICENSE>) · [Source 5](<https://huggingface.co/Qwen/Qwen-Image-2.1>)
 
 ### [Real\-ESRGAN](<https://github.com/xinntao/real-esrgan>)
 
@@ -2853,6 +5703,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Not a final compositor; validate masks, missed frames and occlusion\.
 - **Tags:** general, Image &amp; video segmentation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/facebookresearch/sam2>) · [Source 2](<https://github.com/facebookresearch/sam2/blob/HEAD/README.md>) · [Source 3](<https://github.com/facebookresearch/sam2/blob/HEAD/LICENSE>)
+
+### [STAG](<https://github.com/divisio-ai/stag>)
+
+**What it is:** repo · local · Tag batches of local photos and write searchable metadata sidecars\.
+
+- **Setup:** Install GUI or CLI and download specified models\.
+- **Access and cost:** Free local code under Apache\-2\.0; dependencies and assets may carry separate terms\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Review generated tags; preserve original sidecar metadata\. Last repository push 2025\-08\-19\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/DIVISIO-AI/stag>) · [Source 2](<https://discuss.pixls.us/t/stag-an-open-source-tool-for-automatic-image-tagging/48369>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discuss.pixls.us/t/stag-an-open-source-tool-for-automatic-image-tagging/48369>)
 
 ### [SVG Scope Check](<https://github.com/itsdways/svg-scope-check>)
 
@@ -3078,6 +5942,111 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Education and spaced repetition
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ankitects/anki>) · [Source 2](<https://github.com/ankitects/anki/blob/main/LICENSE>)
 
+### [AnythingLLM](<https://github.com/mintplex-labs/anything-llm>)
+
+**What it is:** repo · unknown · Build document chat workspaces with local or remote inference\.
+
+- **Setup:** Choose desktop or Docker and configure model/embedding provider\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mintplex-labs/anything-llm>) · [Source 2](<https://github.com/Mintplex-Labs/anything-llm>) · [Source 3](<https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md>) · [Source 4](<https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1t7vp9v>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README links desktop Mac download\. (2026-12-30) · [Evidence 1](<https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1t7vp9v>)
+
+### [CodeExplorer](<https://github.com/vmikhailov/code-explorer>)
+
+**What it is:** repo · local · Build a local static graph of services, call sites and routes for navigation and agent context\.
+
+- **Setup:** brew install vmikhailov/tap/ce; follow index/MCP instructions; optional VS Code integration\.
+- **Access and cost:** MIT source; no hosted requirement documented\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Static analysis misses some dynamic runtime calls; check language coverage before relying on graph\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vmikhailov/code-explorer>) · [Source 2](<https://github.com/vmikhailov/code-explorer/blob/HEAD/README.md>) · [Source 3](<https://github.com/vmikhailov/code-explorer/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51008389>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS Homebrew setup documented (2026-12-30) · [Evidence 1](<https://github.com/vmikhailov/code-explorer/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51008389>)
+
+### [fiche](<https://github.com/ameesme/fiche>)
+
+**What it is:** repo · local · Import exported agent conversations into a searchable self\-hosted archive\.
+
+- **Setup:** Docker Compose; access local browser at localhost:4747 and try a sanitized export first\.
+- **Access and cost:** MIT source; own hosting costs separate\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Chat transcripts may contain secrets; limit network access and never expose an archive publicly by default\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ameesme/fiche>) · [Source 2](<https://github.com/ameesme/fiche/blob/HEAD/README.md>) · [Source 3](<https://github.com/ameesme/fiche/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51108949>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Local browser interface (2026-12-30) · [Evidence 1](<https://github.com/ameesme/fiche/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51108949>)
+
+### [Gortex](<https://github.com/zzet/gortex>)
+
+**What it is:** repo · local · Index code relationships across projects and worktrees so agents can retrieve precise source and dependencies\.
+
+- **Setup:** Local index daemon with client integrations; inspect which folders are read and how updates are tracked\.
+- **Access and cost:** Public source; local code indexing not necessarily model\-free across every mode\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** Index can go stale or miss language features; verify identified files directly, exclude secrets\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/zzet/gortex>) · [Source 2](<https://github.com/zzet/gortex/blob/HEAD/README.md>) · [Source 3](<https://github.com/zzet/gortex/commit/b582ca9d85c513c6cb55cb2550a38cdfe8284db0>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly identifies Codex support and macOS\. (2026-12-30) · [Evidence 1](<https://github.com/zzet/gortex/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README explicitly identifies Codex support and macOS\. (2026-12-30) · [Evidence 1](<https://github.com/zzet/gortex/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md>)
+
+### [GraphRAG](<https://github.com/microsoft/graphrag>)
+
+**What it is:** repo · local · Build graph\-augmented document retrieval to handle questions needing relational context\.
+
+- **Setup:** Python pipeline and compatible LLM/embedding provider; work from a small permitted dataset\.
+- **Access and cost:** Public source; graph indexing and model calls can cost substantially\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** May be expensive and less useful for simple keyword retrieval; source claims still need verification\. Default\-branch commit dated 2026\-12\-14\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/graphrag>) · [Source 2](<https://github.com/microsoft/graphrag/blob/HEAD/README.md>) · [Source 3](<https://github.com/microsoft/graphrag/commit/9f837908c0cac04e3673f52db5f64800ac1cadb9>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md>)
+
+### [Jade](<https://github.com/ianchitdas/jade>)
+
+**What it is:** repo · local · Manage a local Markdown knowledge workspace with optional AI features\.
+
+- **Setup:** Tauri prerequisites, clone, pnpm install \-\-frozen\-lockfile; use the documented dev build\.
+- **Access and cost:** MIT source; optional model usage may cost\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Preview binaries may be unsigned; local editing is distinct from optional remote model requests\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ianchitdas/Jade>) · [Source 2](<https://github.com/ianchitdas/Jade/blob/HEAD/README.md>) · [Source 3](<https://github.com/ianchitdas/Jade/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51022099>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · Core Markdown editing works offline (2026-12-30) · [Evidence 1](<https://github.com/ianchitdas/Jade/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51022099>)
+
 ### [LlamaIndex](<https://github.com/run-llama/llama_index>)
 
 **What it is:** repo · local · Framework for document ingestion, indexing, retrieval and model\-backed answer generation\.
@@ -3090,6 +6059,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Search and retrieval
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/run-llama/llama_index>)
 
+### [Local Rag](<https://github.com/jillesvangurp/local-rag>)
+
+**What it is:** repo · local · Read and filter RSS/Atom feeds in a personal local browser workspace with optional AI\.
+
+- **Setup:** Node24\.12\+; npm ci then npm start; documented desktop launchers and localhost UI\.
+- **Access and cost:** MIT source; optional model usage separate\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Fetching feeds requires internet; local storage does not imply remote models work offline\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/jillesvangurp/local-rag>) · [Source 2](<https://github.com/jillesvangurp/local-rag/blob/HEAD/README.md>) · [Source 3](<https://github.com/jillesvangurp/local-rag/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51048791>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS launcher documented (2026-12-30) · [Evidence 1](<https://github.com/jillesvangurp/local-rag/blob/HEAD/README.md>)
+- Browser-based: **yes** · Localhost browser UI (2026-12-30) · [Evidence 1](<https://github.com/jillesvangurp/local-rag/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51048791>)
+
 ### [Meilisearch](<https://github.com/meilisearch/meilisearch>)
 
 **What it is:** repo · both · Fast full\-text search with filters and typo tolerance for structured document indexes\.
@@ -3101,6 +6089,113 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Search and retrieval
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/meilisearch/meilisearch>) · [Source 2](<https://github.com/meilisearch/meilisearch/blob/main/LICENSE>)
+
+### [Memvid](<https://github.com/memvid/memvid>)
+
+**What it is:** repo · local · Package searchable persistent memory for agent workflows\.
+
+- **Setup:** Follow repository SDK/CLI instructions and choose embedding method\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/memvid/memvid>) · [Source 2](<https://github.com/memvid/memvid/blob/main/README.md>) · [Source 3](<https://github.com/memvid/memvid/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLM/comments/1rn9yr1>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README explicitly says it works fully offline\. (2026-12-30) · [Evidence 1](<https://github.com/memvid/memvid/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLM/comments/1rn9yr1>)
+
+### [Obsidian Vault Graph MCP](<https://github.com/rrocketter/obsidian-vault-graph>)
+
+**What it is:** repo · local · Explore backlinks, link paths, missing notes and graph hubs through a local read\-only MCP plugin\.
+
+- **Setup:** Enable desktop plugin and configure authorized MCP client using token\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Keyword search; desktop Obsidian must stay open; assistants may read private content even without write permissions\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, obsidian\-forum
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/rrocketter/obsidian-vault-graph>) · [Source 2](<https://github.com/Rrocketter/obsidian-vault-graph>) · [Source 3](<https://github.com/Rrocketter/obsidian-vault-graph/blob/main/README.md>) · [Source 4](<https://github.com/Rrocketter/obsidian-vault-graph/blob/main/LICENSE>) · [Source 5](<https://forum.obsidian.md/t/vault-graph-mcp-let-claude-code-cursor-or-codex-read-the-link-graph-of-your-vault-local-read-only/122895>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README says local loopback endpoint with no outgoing network requests\. (2026-12-30) · [Evidence 1](<https://github.com/Rrocketter/obsidian-vault-graph/blob/main/README.md>)
+- Mac compatibility: **yes** · README documents desktop macOS support; author reported testing Mac\. (2026-12-30) · [Evidence 1](<https://github.com/Rrocketter/obsidian-vault-graph/blob/main/README.md>)
+- Codex workflow: **yes** · README explicitly documents Codex\. (2026-12-30) · [Evidence 1](<https://github.com/Rrocketter/obsidian-vault-graph/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.obsidian.md/t/vault-graph-mcp-let-claude-code-cursor-or-codex-read-the-link-graph-of-your-vault-local-read-only/122895>)
+
+### [Onyx \(formerly Danswer\)](<https://github.com/onyx-dot-app/onyx>)
+
+**What it is:** repo · unknown · Connect and search organizational information through a chat and search interface\.
+
+- **Setup:** Deploy service and configure authorized connectors and model\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Mixed MIT / enterprise license
+- **Suggested model effort:** High
+- **Limits / check first:** Enterprise modules have separate licensing; verify feature restrictions\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/onyx-dot-app/onyx>) · [Source 2](<https://github.com/onyx-dot-app/onyx/blob/main/README.md>) · [Source 3](<https://github.com/onyx-dot-app/onyx/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1cm6u9f>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1cm6u9f>)
+
+### [OpenResearch](<https://github.com/alphaxiv/openresearch>)
+
+**What it is:** repo · local · Add research\-oriented evidence gathering and references to a coding\-agent workflow\.
+
+- **Setup:** Read its client\-specific setup and dependency documentation; external research sources may need network access\.
+- **Access and cost:** Public source; underlying models and service usage separate\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Citation links still need human/agent review; search breadth is not proof of correctness\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/alphaxiv/openresearch>) · [Source 2](<https://github.com/alphaXiv/OpenResearch>) · [Source 3](<https://github.com/alphaXiv/OpenResearch/blob/HEAD/README.md>) · [Source 4](<https://github.com/alphaXiv/OpenResearch/commit/66a48da91d428d7e5783250bc47db1414e75d4b0>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README explicitly lists macOS and Codex setup\. (2026-12-30) · [Evidence 1](<https://github.com/alphaXiv/OpenResearch/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README explicitly lists macOS and Codex setup\. (2026-12-30) · [Evidence 1](<https://github.com/alphaXiv/OpenResearch/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md>)
+
+### [Orlok](<https://github.com/rylos/orlok>)
+
+**What it is:** repo · unknown · Organize self\-hosted notes and documents into linked searchable knowledge pages\.
+
+- **Setup:** Deploy per docs; configure authorized document and model sources\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** AGPL\-3\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/rylos/orlok>) · [Source 2](<https://github.com/rylos/orlok/blob/main/README.md>) · [Source 3](<https://github.com/rylos/orlok/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/SelfHostedAI/comments/1xs31ux/orlok_a_selfhosted_ai_wiki_that_reads_your_notes>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README explicitly documents offline deployment with local models\. (2026-12-30) · [Evidence 1](<https://github.com/rylos/orlok/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/SelfHostedAI/comments/1xs31ux/orlok_a_selfhosted_ai_wiki_that_reads_your_notes>)
+
+### [Project Golem](<https://github.com/cybermagician/project_golem>)
+
+**What it is:** repo · local · Visualize what document\-embedding retrieval activates during RAG queries\.
+
+- **Setup:** Use documented Python dependencies and ingest demo data\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/cybermagician/project_golem>) · [Source 2](<https://github.com/CyberMagician/Project_Golem>) · [Source 3](<https://github.com/CyberMagician/Project_Golem/blob/main/README.md>) · [Source 4](<https://github.com/CyberMagician/Project_Golem/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/LocalLLaMA/comments/1q998is>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · README specifies local browser UI\. (2026-12-30) · [Evidence 1](<https://github.com/CyberMagician/Project_Golem/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1q998is>)
 
 ### [QBank Preflight](<https://github.com/itsdways/qbank-preflight>)
 
@@ -3126,6 +6221,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Search and retrieval
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/qdrant/qdrant>)
 
+### [QMD](<https://github.com/tobi/qmd>)
+
+**What it is:** repo · local · Index and search local project notes and documentation for grounded retrieval before changing code\.
+
+- **Setup:** Local CLI with documented indexing and search modes, optional local model files\.
+- **Access and cost:** Public source; optional embedding/reranking model download and hardware required\.
+- **License:** MIT
+- **Suggested model effort:** Medium
+- **Limits / check first:** Search results can omit relevant evidence; inspect model/data and cache requirements\. Default\-branch commit dated 2026\-12\-18\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/tobi/qmd>) · [Source 2](<https://github.com/tobi/qmd/blob/HEAD/README.md>) · [Source 3](<https://github.com/tobi/qmd/commit/efce8a2f0e4a4e0a7de00757e1dd4c786691d779>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README lists macOS Homebrew SQLite requirements; initial local model downloads may be required\. (2026-12-30) · [Evidence 1](<https://github.com/tobi/qmd/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
 ### [Quiz Figure Fairness](<https://github.com/itsdways/quiz-figure-fairness>)
 
 **What it is:** repo · local · Spot missing alt text and potential answer giveaways in exported quiz figures\.
@@ -3138,6 +6251,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** community, local, verified source, Education &amp; knowledge
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/quiz-figure-fairness>)
 
+### [RAGFlow](<https://github.com/infiniflow/ragflow>)
+
+**What it is:** repo · unknown · Build document retrieval and grounded question\-answering pipelines\.
+
+- **Setup:** Deploy documented stack and configure parsing/inference resources\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/infiniflow/ragflow>) · [Source 2](<https://github.com/infiniflow/ragflow/blob/main/README.md>) · [Source 3](<https://github.com/infiniflow/ragflow/blob/main/LICENSE>) · [Source 4](<https://www.reddit.com/r/LocalLLaMA/comments/1cm6u9f>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1cm6u9f>)
+
 ### [Recall Queue](<https://github.com/itsdways/recall-queue>)
 
 **What it is:** repo · local · Schedule self\-authored recall cues with repeat intervals and atomic progress\.
@@ -3149,6 +6276,58 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Not a sourced question bank or medical accuracy check\.
 - **Tags:** community, local, verified source, Education &amp; knowledge
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/recall-queue>)
+
+### [sqlite\-vec](<https://github.com/asg017/sqlite-vec>)
+
+**What it is:** repo · local · Add vector search to a SQLite\-based application without a standalone vector server\.
+
+- **Setup:** Load SQLite extension using repository instructions\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** See repository license text
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/asg017/sqlite-vec>) · [Source 2](<https://github.com/asg017/sqlite-vec/blob/main/README.md>) · [Source 3](<https://www.reddit.com/r/LocalLLaMA/comments/1wzn14o>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README lists macOS among supported platforms\. (2026-12-30) · [Evidence 1](<https://github.com/asg017/sqlite-vec/blob/main/README.md>)
+- Browser-based: **yes** · README explicitly lists browser WASM\. (2026-12-30) · [Evidence 1](<https://github.com/asg017/sqlite-vec/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/LocalLLaMA/comments/1wzn14o>)
+
+### [Synapse](<https://github.com/keutonim/synapse>)
+
+**What it is:** repo · local · Expose a local, evidence\-oriented knowledge graph to agents through MCP\.
+
+- **Setup:** Follow local dependency and data\-import setup\.
+- **Access and cost:** Public repository; check model licenses, hosting/hardware and optional provider fees before use\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** README and unarchived public repository verified; no installation or independent runtime benchmark\. Community discussion is discovery evidence, not a product\-quality endorsement\.
+- **Tags:** community\-discovery, reddit, public repository
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/keutonim/synapse>) · [Source 2](<https://github.com/Keutonim/Synapse>) · [Source 3](<https://github.com/Keutonim/Synapse/blob/main/README.md>) · [Source 4](<https://github.com/Keutonim/Synapse/blob/main/LICENSE>) · [Source 5](<https://www.reddit.com/r/OpenSourceAI/comments/1yatwzh/i_built_a_local_knowledge_base_that_ai_agents_can>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://www.reddit.com/r/OpenSourceAI/comments/1yatwzh/i_built_a_local_knowledge_base_that_ai_agents_can>)
+
+### [Vault Graph MCP Engine](<https://github.com/rrocketter/vault-graph-mcp>)
+
+**What it is:** repo · local · Expose the Obsidian link graph to MCP clients without keeping the app open\.
+
+- **Setup:** Configure npm package, vault location and optional local embeddings\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Separate standalone engine for headless use; constrain vault scope to non\-sensitive authorized notes\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, obsidian\-forum
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/rrocketter/vault-graph-mcp>) · [Source 2](<https://github.com/Rrocketter/vault-graph-mcp>) · [Source 3](<https://github.com/Rrocketter/vault-graph-mcp/blob/main/README.md>) · [Source 4](<https://github.com/Rrocketter/vault-graph-mcp/blob/main/LICENSE>) · [Source 5](<https://forum.obsidian.md/t/vault-graph-mcp-let-claude-code-cursor-or-codex-read-the-link-graph-of-your-vault-local-read-only/122895>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · README states only optional local Ollama requests; no embeddings mode makes no network calls after setup\. (2026-12-30) · [Evidence 1](<https://github.com/Rrocketter/vault-graph-mcp/blob/main/README.md>)
+- Codex workflow: **yes** · README includes Codex MCP setup\. (2026-12-30) · [Evidence 1](<https://github.com/Rrocketter/vault-graph-mcp/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.obsidian.md/t/vault-graph-mcp-let-claude-code-cursor-or-codex-read-the-link-graph-of-your-vault-local-read-only/122895>)
 
 ## Testing &amp; performance
 
@@ -3163,6 +6342,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** README and repository identity checked; no installation, technical benchmark, or pricing verification performed\. Verify server permission scope and use least\-privilege credentials\.
 - **Tags:** general, Developer testing and quality, coding &amp; agent workflows, Coding &amp; agent workflows, Coding agents &amp; skills
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vercel-labs/agent-browser>) · [Source 2](<https://github.com/vercel-labs/agent-browser/blob/main/README.md>) · [Source 3](<https://github.com/vercel-labs/agent-browser/blob/main/LICENSE>)
+
+### [Agent Lightning](<https://github.com/microsoft/agent-lightning>)
+
+**What it is:** repo · local · Study training and optimization of existing agent workflows through recorded interactions\.
+
+- **Setup:** Python/uv project with training configuration and compatible runtimes\.
+- **Access and cost:** Public source; model training, deployment and compute may be expensive\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Research tooling, not an automatic quality upgrade; confirm experiment design and provider support\. Default\-branch commit dated 2026\-12\-18\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/agent-lightning>) · [Source 2](<https://github.com/microsoft/agent-lightning/blob/HEAD/README.md>) · [Source 3](<https://github.com/microsoft/agent-lightning/commit/3c7741de4d2e5cc67878c28ac2b1f9729bd2b739>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md>)
 
 ### [agent\-scan](<https://github.com/snyk/agent-scan>)
 
@@ -3188,6 +6381,25 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Developer testing and quality
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/browser-use/browser-use>)
 
+### [Caliper](<https://github.com/edonadei/caliper>)
+
+**What it is:** repo · local · Compare the same agent with and without a skill or MCP, including repeated\-run outcome and token costs\.
+
+- **Setup:** Caliper CLI via Homebrew or npm, configured with actual agent harness and evaluation assertions\.
+- **Access and cost:** Free evaluation tool; underlying agent and optional judge model calls may cost\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Control model, task and environment; stochastic run differences require more than one repetition\. Default\-branch commit dated 2026\-12\-23\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/edonadei/caliper>) · [Source 2](<https://github.com/edonadei/caliper/blob/HEAD/README.md>) · [Source 3](<https://github.com/edonadei/caliper/commit/0faa52af2cc9d2d55f8b1730a9dc693b696de487>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · README documents Homebrew installation and named Codex harness\. (2026-12-30) · [Evidence 1](<https://github.com/edonadei/caliper/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README documents Homebrew installation and named Codex harness\. (2026-12-30) · [Evidence 1](<https://github.com/edonadei/caliper/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/enhansome/enhansome-evals>)
+
 ### [Claude Code Action](<https://github.com/anthropics/claude-code-action>)
 
 **What it is:** repo · both · GitHub Actions integration for reviewable Claude Code assistance on issues/PRs\.
@@ -3200,6 +6412,38 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Developer testing and quality
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/anthropics/claude-code-action>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>)
 
+### [Cloudflare Security Audit Skill](<https://github.com/cloudflare/security-audit-skill>)
+
+**What it is:** repo · local · Structure defensive source\-code audits, evidence\-backed findings, triage, and remediation verification on systems you own\.
+
+- **Setup:** Coding\-agent skill; inspect requirements and choose authorized repository scope\.
+- **Access and cost:** Public skill source; agent and optional infrastructure costs separate\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Not a compliance certification or proof of no vulnerabilities; verify each finding and only audit authorized systems\. Default\-branch commit dated 2026\-12\-17\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/cloudflare/security-audit-skill>) · [Source 2](<https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md>) · [Source 3](<https://github.com/cloudflare/security-audit-skill/commit/ff8913ca900023b4b50b7d0db54fb9c321d7d29f>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md>)
+
+### [Coder Eval](<https://github.com/uipath/coder_eval>)
+
+**What it is:** repo · local · Evaluate whether coding agents discover the right skill or tool and meet deterministic and scored checks in controlled cases\.
+
+- **Setup:** Sandboxed YAML test suites with repository's provider adapters; consult exact runner docs\.
+- **Access and cost:** Free framework; real model runs and infrastructure can incur charges\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** Agent skill activation and benchmark grades are not a guarantee of production security or quality\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/uipath/coder_eval>) · [Source 2](<https://github.com/UiPath/coder_eval>) · [Source 3](<https://github.com/UiPath/coder_eval/blob/HEAD/README.md>) · [Source 4](<https://github.com/UiPath/coder_eval/commit/09c56f257538d7078314cdf877076489eb39a012>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README lists Codex among supported coding agent evaluation adapters\. (2026-12-30) · [Evidence 1](<https://github.com/UiPath/coder_eval/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/enhansome/enhansome-evals>)
+
 ### [Codex Action](<https://github.com/openai/codex-action>)
 
 **What it is:** repo · unknown · Use Codex in GitHub Actions for scoped review, checks or automated routine coding tasks\.
@@ -3210,7 +6454,87 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Medium for initial workflow; ordinary tests should remain deterministic\.
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Developer testing and quality
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/codex-action>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/openai/codex-action>) · [Source 2](<https://github.com/openai/codex-action/blob/HEAD/README.md>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Official GitHub action integrates Codex CLI; API access and runner costs separate\. (2026-12-30) · [Evidence 1](<https://github.com/openai/codex-action/blob/HEAD/README.md>)
+
+### [DeepEval](<https://github.com/confident-ai/deepeval>)
+
+**What it is:** repo · local · Write reproducible evaluations for LLM outputs, retrieval and multi\-step agents with defined metrics\.
+
+- **Setup:** Python package with local test suite and explicit evaluator/model configuration\.
+- **Access and cost:** Free framework; judge model calls and optional cloud tools may cost\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** LLM judges can be biased or mistaken; use deterministic gates and human review too\. Default\-branch commit dated 2026\-12\-29\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/confident-ai/deepeval>) · [Source 2](<https://github.com/confident-ai/deepeval/blob/HEAD/README.md>) · [Source 3](<https://github.com/confident-ai/deepeval/commit/faddf9fdd909f3aa79c564ca24955739570ff8f1>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md>)
+
+### [E2E](<https://github.com/e2e-inc/e2e>)
+
+**What it is:** repo · local · Build browser and application tests from exact locators or bounded natural\-language tasks, with reusable replay evidence\.
+
+- **Setup:** Node test framework/CLI; configure target and choose deterministic checks when possible\.
+- **Access and cost:** Free source framework; model\-backed exploration may need provider access\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Medium
+- **Limits / check first:** Recorded paths do not guarantee all app states; no unsupported claims about physical devices\. Review cache behavior\. Default\-branch commit dated 2026\-12\-30\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/e2e-inc/e2e>) · [Source 2](<https://github.com/e2e-inc/e2e/blob/HEAD/README.md>) · [Source 3](<https://github.com/e2e-inc/e2e/commit/1ee0db2f4d854ce7401e32cbc0849ef4be375d2e>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · README names Codex, documents no\-model/no\-key replay and states macOS desktop engine is experimental; model exploration costs separate\. (2026-12-30) · [Evidence 1](<https://github.com/e2e-inc/e2e/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · README names Codex, documents no\-model/no\-key replay and states macOS desktop engine is experimental; model exploration costs separate\. (2026-12-30) · [Evidence 1](<https://github.com/e2e-inc/e2e/blob/HEAD/README.md>)
+- Codex workflow: **yes** · README names Codex, documents no\-model/no\-key replay and states macOS desktop engine is experimental; model exploration costs separate\. (2026-12-30) · [Evidence 1](<https://github.com/e2e-inc/e2e/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md>)
+
+### [EvalScope](<https://github.com/modelscope/evalscope>)
+
+**What it is:** repo · both · Model evaluation and serving performance tests across supported tasks/backends, useful before choosing model or fine\-tuning strategy\.
+
+- **Setup:** Python package/configured benchmark, dataset and compatible local or API model endpoint\.
+- **Access and cost:** Free code; model inference providers and GPU compute may cost\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Benchmark scores can vary with prompt, model revisions and judge; avoid claiming universal performance\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/modelscope/evalscope>) · [Source 2](<https://github.com/modelscope/evalscope/blob/HEAD/README.md>) · [Source 3](<https://github.com/modelscope/evalscope/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age>)
+
+### [Evaluate](<https://github.com/huggingface/evaluate>)
+
+**What it is:** repo · local · Reusable metrics and evaluation module loading for reproducible model/output comparisons on permitted datasets\.
+
+- **Setup:** Python package, pin metric module and model/data versions; inspect exact metric configuration\.
+- **Access and cost:** Free code/local metric execution; model/API\-based evaluations may cost\.
+- **License:** Apache\-2\.0\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Select metrics to match user task; benchmark validity and human review remain necessary\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/evaluate>) · [Source 2](<https://github.com/huggingface/evaluate/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/evaluate/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/evaluate/main/index>)
+
+### [FlowGuard](<https://github.com/liuyingxuvka/flowguard>)
+
+**What it is:** repo · local · Write test\-time agreements about duplicated business rules, permitted writes, and errors that must not be silently swallowed\.
+
+- **Setup:** Python package for pytest, or JavaScript/Vitest integration; configure specific evidence\-based contracts in a branch\.
+- **Access and cost:** Free local guardrail; model calls only if a user chooses an external coding assistant\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Only catches explicitly defined and exercised invariants; not a substitute for coverage or human review\. Default\-branch commit dated 2026\-12\-22\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/liuyingxuvka/flowguard>) · [Source 2](<https://github.com/liuyingxuvka/FlowGuard>) · [Source 3](<https://github.com/liuyingxuvka/FlowGuard/blob/HEAD/README.md>) · [Source 4](<https://github.com/liuyingxuvka/FlowGuard/commit/b00095befa4f32b7e27d2b5f31883bc88db6d344>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README names Codex among supported assistants and provides local pytest/Vitest examples; offline guarantee not evaluated\. (2026-12-30) · [Evidence 1](<https://github.com/liuyingxuvka/FlowGuard/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/openai/codex/discussions/65856>)
 
 ### [FrameStall](<https://github.com/itsdways/framestall>)
 
@@ -3224,6 +6548,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** community, local, verified source
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/framestall>)
 
+### [Future AGI](<https://github.com/future-agi/future-agi>)
+
+**What it is:** repo · both · Trace agent interactions and evaluate tool behaviors on controlled test examples\.
+
+- **Setup:** Self\-host API/observability stack or Python/JS instrumentation with provider configuration\.
+- **Access and cost:** Public source and self\-host options; hosted plans, evaluations and inference may cost\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** Trace data may contain secrets; evaluate with redacted fixtures and scoped retention\. Default\-branch commit dated 2026\-12\-28\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/future-agi/future-agi>) · [Source 2](<https://github.com/future-agi/future-agi/blob/HEAD/README.md>) · [Source 3](<https://github.com/future-agi/future-agi/commit/633abc4a8b67c2726ce24058ddf471e690d056af>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md>)
+
 ### [Game Launch Check](<https://github.com/itsdways/game-launch-check>)
 
 **What it is:** repo · local · Verify browser game loading, save/resume, animation playback, sound loops, renderer parity and 3D geometry persistence\.
@@ -3235,6 +6573,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Fixtures are not certification of arbitrary games or physical device performance\.
 - **Tags:** community, local, verified source
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/itsdways/game-launch-check>)
+
+### [Gauge CLI](<https://github.com/gauge-sh/gauge-cli>)
+
+**What it is:** repo · local · Evaluate SDKs, APIs, skills and onboarding with agents in clean containers rather than judging prompts by intuition\.
+
+- **Setup:** Node22\.13\+, Docker; npm install \-g @withgauge/cli; preview a plan before executing with a supported agent\.
+- **Access and cost:** MIT CLI; agent calls and container resources separate\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Linux Docker sandbox testing does not establish production usability; actual evaluation consumes model quota\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gauge-sh/gauge-cli>) · [Source 2](<https://github.com/gauge-sh/gauge-cli/blob/HEAD/README.md>) · [Source 3](<https://github.com/gauge-sh/gauge-cli/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50371090>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Supports signed\-in Codex (2026-12-30) · [Evidence 1](<https://github.com/gauge-sh/gauge-cli/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50371090>)
 
 ### [Gitleaks](<https://github.com/gitleaks/gitleaks>)
 
@@ -3248,6 +6604,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Developer testing and quality
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/gitleaks/gitleaks>)
 
+### [Inspect AI](<https://github.com/ukgovernmentbeis/inspect_ai>)
+
+**What it is:** repo · both · Evaluation harness for models and agents using tasks, solvers, scorers and structured logs; useful for safe isolated acceptance testing\.
+
+- **Setup:** Python package, sandbox configuration where needed, supported model endpoint and test task\.
+- **Access and cost:** Free code; model API and compute costs may apply\.
+- **License:** MIT\.
+- **Suggested model effort:** High
+- **Limits / check first:** Do not execute third\-party submitted code beside live credentials; benchmark/scorer choices are not safety certification\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ukgovernmentbeis/inspect_ai>) · [Source 2](<https://github.com/UKGovernmentBEIS/inspect_ai>) · [Source 3](<https://github.com/UKGovernmentBEIS/inspect_ai/blob/HEAD/README.md>) · [Source 4](<https://github.com/UKGovernmentBEIS/inspect_ai/blob/HEAD/LICENSE>) · [Source 5](<https://huggingface.co/docs/inference-providers/en/guides/evaluation-inspect-ai>) · [Source 6](<https://huggingface.co/blog/community-evals>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://huggingface.co/blog/community-evals>)
+
 ### [k6](<https://github.com/grafana/k6>)
 
 **What it is:** repo · local · Scriptable load testing for web service latency and throughput, distinct from unit\-test results\.
@@ -3259,6 +6629,96 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Developer testing and quality
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/grafana/k6>)
+
+### [Lighteval](<https://github.com/huggingface/lighteval>)
+
+**What it is:** repo · both · Evaluation toolkit for model comparisons with sample\-level logs, local/served model support and custom tasks\.
+
+- **Setup:** Python library and supported backend; pin test data, model and scorer; save per\-sample results\.
+- **Access and cost:** Free code; local hardware or inference provider charges\.
+- **License:** MIT\.
+- **Suggested model effort:** High
+- **Limits / check first:** Automated scores and judge models require task\-specific review; report prompt/revision/backend\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/lighteval>) · [Source 2](<https://github.com/huggingface/lighteval/blob/HEAD/README.md>) · [Source 3](<https://github.com/huggingface/lighteval/blob/HEAD/LICENSE>) · [Source 4](<https://huggingface.co/docs/lighteval/index>) · [Source 5](<https://huggingface.co/docs/lighteval/inspect-ai>)
+
+### [LLM Budget Guard](<https://github.com/chaladshop/llm-budget-guard>)
+
+**What it is:** repo · local · Estimate request spending and keep an explicit local accounting trail for routed model calls\.
+
+- **Setup:** Python3\.9\+; pip install \. from reviewed checkout, supply current pricing and optional endpoint configuration\.
+- **Access and cost:** MIT core; local tracking, optional endpoints/services charge separately\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Only observed and correctly priced calls are counted; not a provider\-side hard spend cap\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/chaladshop/llm-budget-guard>) · [Source 2](<https://github.com/chaladshop/llm-budget-guard/blob/HEAD/README.md>) · [Source 3](<https://github.com/chaladshop/llm-budget-guard/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free local accounting CLI (2026-12-30) · [Evidence 1](<https://github.com/chaladshop/llm-budget-guard/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
+### [LM Evaluation Harness](<https://github.com/eleutherai/lm-evaluation-harness>)
+
+**What it is:** repo · both · Run language\-model benchmarks against local models or supported remote APIs with controlled prompts and reproducible configs\.
+
+- **Setup:** Python environment; choose model/backend/tasks and dataset revision; run small held\-out samples first\.
+- **Access and cost:** Free code; GPUs, API calls and data access may cost\.
+- **License:** MIT\.
+- **Suggested model effort:** High
+- **Limits / check first:** Leaderboard scores are not equivalent to task usefulness or medical accuracy; avoid training contamination and prompt cherry\-picking\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/eleutherai/lm-evaluation-harness>) · [Source 2](<https://github.com/EleutherAI/lm-evaluation-harness>) · [Source 3](<https://github.com/EleutherAI/lm-evaluation-harness/blob/HEAD/README.md>) · [Source 4](<https://github.com/EleutherAI/lm-evaluation-harness/blob/HEAD/LICENSE.md>) · [Source 5](<https://huggingface.co/docs/leaderboards/en/open_llm_leaderboard/about>) · [Source 6](<https://huggingface.co/blog/open-llm-leaderboard-mmlu>)
+
+### [Math\-Verify](<https://github.com/huggingface/math-verify>)
+
+**What it is:** repo · local · Parse and compare mathematical answers symbolically instead of naive string matching for suitable evaluation problems\.
+
+- **Setup:** Python package and supported answer extraction; verify equivalence on your own examples\.
+- **Access and cost:** Free local library\.
+- **License:** Apache\-2\.0 per official repository metadata\.
+- **Suggested model effort:** Medium
+- **Limits / check first:** Equivalent parsed math is not proof of reasoning correctness; extraction/format corner cases remain\.
+- **Tags:** Hugging Face ecosystem, AI production tooling
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/huggingface/math-verify>) · [Source 2](<https://github.com/huggingface/Math-Verify>) · [Source 3](<https://github.com/huggingface/Math-Verify/blob/HEAD/README.md>) · [Source 4](<https://huggingface.co/blog/math_verify_leaderboard>)
+
+### [OpenSync](<https://github.com/waynesutton/opensync>)
+
+**What it is:** repo · unknown · Track coding\-agent session activity and token use, and export evaluation examples\.
+
+- **Setup:** Inspect local sync plugin, choose self\-host or configured service\.
+- **Access and cost:** Public repository; check third\-party model, app, provider and hardware costs separately\. No purchase or setup performed\.
+- **License:** MIT
+- **Suggested model effort:** High
+- **Limits / check first:** Session contents may include private data; scrutinize upload filters and use a restricted test project\. Community announcement is discovery evidence; no independent runtime or security audit\.
+- **Tags:** community\-discovery, openai\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/waynesutton/opensync>) · [Source 2](<https://github.com/waynesutton/opensync/blob/main/README.md>) · [Source 3](<https://github.com/waynesutton/opensync/blob/main/LICENSE>) · [Source 4](<https://community.openai.com/t/codex-cli-dashboard-to-monitor-session-activity-token-spend-and-eval-export-open-source/1372449>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · README lists Codex CLI sync plugin\. (2026-12-30) · [Evidence 1](<https://github.com/waynesutton/opensync/blob/main/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://community.openai.com/t/codex-cli-dashboard-to-monitor-session-activity-token-spend-and-eval-export-open-source/1372449>)
+
+### [PatchProof](<https://github.com/jayadityavetsa/patchproof>)
+
+**What it is:** repo · local · Check whether changed regression tests actually fail before and pass after the code fix\.
+
+- **Setup:** Use npx @jayadityavetsa/patchproof check \-\-head HEAD in a reviewed test environment; pytest/Jest/Vitest support\.
+- **Access and cost:** No model or account needed for local checker; Apache code\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Validates selected tests and revisions, not exhaustive behavior or security\. Audit CI changes separately\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/JayadityaVetsa/PatchProof>) · [Source 2](<https://github.com/JayadityaVetsa/PatchProof/blob/HEAD/README.md>) · [Source 3](<https://github.com/JayadityaVetsa/PatchProof/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=51044922>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Local checker has no model or account required (2026-12-30) · [Evidence 1](<https://github.com/JayadityaVetsa/PatchProof/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51044922>)
 
 ### [Phoenix](<https://github.com/arize-ai/phoenix>)
 
@@ -3296,6 +6756,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Developer testing and quality
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/microsoft/playwright-cli>)
 
+### [Prompt Diff](<https://github.com/chaladshop/prompt-diff>)
+
+**What it is:** repo · local · Compare revisions of prompts and run deterministic textual assertions in CI\.
+
+- **Setup:** Use repository Python CLI with its compare command and reviewed fixture prompts\.
+- **Access and cost:** MIT code; local estimation without sending prompts to a model\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Text assertions are not behavior tests; estimated pricing can change and must be reviewed\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/chaladshop/prompt-diff>) · [Source 2](<https://github.com/chaladshop/prompt-diff/blob/HEAD/README.md>) · [Source 3](<https://github.com/chaladshop/prompt-diff/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
 ### [Promptfoo](<https://github.com/promptfoo/promptfoo>)
 
 **What it is:** repo · local · Compare prompts/models with repeatable eval cases and assertions; distinguish measured behavior from impressions\.
@@ -3320,6 +6794,26 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Model evaluation and testing
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/vibrantlabsai/ragas>)
 
+### [rsim](<https://github.com/runtypelabs/rsim>)
+
+**What it is:** repo · local · Inspect simulated agent context, traces and runtime scenarios with explicit reproducible switches\.
+
+- **Setup:** Node20\+; npm install \-\-global @runtypelabs/rsim; use \-\-plan \-\-json and RSIM\_OFFLINE=1 for offline planning/mock runs\.
+- **Access and cost:** MIT source; live model tests still cost tokens\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Offline simulations don't prove live agent behavior; distinguish mocked and actual runs\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/runtypelabs/rsim>) · [Source 2](<https://github.com/runtypelabs/rsim/blob/HEAD/README.md>) · [Source 3](<https://github.com/runtypelabs/rsim/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50892330>)
+
+**Documented capabilities (missing = unknown):**
+
+- Offline use: **yes** · Offline mock/planning modes only (2026-12-30) · [Evidence 1](<https://github.com/runtypelabs/rsim/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · macOS supported (2026-12-30) · [Evidence 1](<https://github.com/runtypelabs/rsim/blob/HEAD/README.md>)
+- Codex workflow: **yes** · Codex skill documented (2026-12-30) · [Evidence 1](<https://github.com/runtypelabs/rsim/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50892330>)
+
 ### [Ruff](<https://github.com/astral-sh/ruff>)
 
 **What it is:** repo · local · Fast Python linting and formatting to automate mechanical quality checks\.
@@ -3331,6 +6825,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Unknown — verify before use
 - **Tags:** general, Developer testing and quality
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/astral-sh/ruff>)
+
+### [SkillsBench](<https://github.com/benchflow-ai/skillsbench>)
+
+**What it is:** repo · local · Measure whether coding\-agent skills help on a suite of controlled benchmark tasks rather than guessing from one demo\.
+
+- **Setup:** Python/uv workflow; use documented runner, task environments and provider credentials as needed\.
+- **Access and cost:** Free benchmark source; model calls and container compute can cost\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** High
+- **Limits / check first:** Benchmark task distributions and scoring do not establish all\-purpose skill quality; avoid ranking on one sample\. Default\-branch commit dated 2026\-12\-09\.
+- **Tags:** general, GitHub community discovery
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/benchflow-ai/skillsbench>) · [Source 2](<https://github.com/benchflow-ai/skillsbench/blob/HEAD/README.md>) · [Source 3](<https://github.com/benchflow-ai/skillsbench/commit/c4fd665ad7221c9071263668fd77adf6ad3703d7>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://github.com/enhansome/enhansome-evals>)
 
 ### [trufflehog](<https://github.com/trufflesecurity/trufflehog>)
 
@@ -3380,7 +6888,11 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Low
 - **Limits / check first:** Check actual build license and codec patents where relevant; encodes aren't quality guarantees\. Repeatable render delivery and media QA; build license can vary\.
 - **Tags:** general, Video &amp; audio assembly, Video and media tooling
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/FFmpeg/FFmpeg>) · [Source 2](<https://github.com/FFmpeg/FFmpeg/blob/HEAD/README.md>) · [Source 3](<https://github.com/FFmpeg/FFmpeg/blob/HEAD/LICENSE.md>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/FFmpeg/FFmpeg>) · [Source 2](<https://github.com/FFmpeg/FFmpeg/blob/HEAD/README.md>) · [Source 3](<https://github.com/FFmpeg/FFmpeg/blob/HEAD/LICENSE.md>) · [Source 4](<https://x.com/everyonebpup/status/2137120456121409974>) · [Source 5](<https://ffmpeg.org/download.html>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Official site links macOS builds\. (2026-12-30) · [Evidence 1](<https://ffmpeg.org/download.html>)
 
 ### [ffmpeg\-skill](<https://github.com/kajisho5/ffmpeg-skill>)
 
@@ -3418,6 +6930,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Video delivery &amp; encoding
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/HandBrake/HandBrake>) · [Source 2](<https://github.com/HandBrake/HandBrake/blob/HEAD/README.markdown>) · [Source 3](<https://github.com/HandBrake/HandBrake/blob/HEAD/LICENSE>)
 
+### [HandOff](<https://github.com/simonheggie/handoff>)
+
+**What it is:** repo · local · Export layered PSD/SVG/OCA and editable composition assets from Blender\.
+
+- **Setup:** Install compositor add\-on; configure File Output node\.
+- **Access and cost:** Free local code under GPL\-3\.0; dependencies and assets may carry separate terms\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Verify layer ordering and format fidelity in target tool\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/SimonHeggie/HandOff>) · [Source 2](<https://blenderartists.org/t/handoff-export-layered-psds-svgs-oca-and-blend-files-from-the-compositor-free-gpl/1660239>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://blenderartists.org/t/handoff-export-layered-psds-svgs-oca-and-blend-files-from-the-compositor-free-gpl/1660239>)
+
 ### [HunyuanVideo 1\.5](<https://github.com/tencent-hunyuan/hunyuanvideo-1.5>)
 
 **What it is:** repo · unknown · 8\.3B model for short text/image\-driven video clips and motion tests\.
@@ -3440,7 +6966,11 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Low
 - **Limits / check first:** Native UI workflow and codecs vary by platform; verify export\. Hands\-on editorial finishing, captions and review\.
 - **Tags:** general, Video editor, Video and media tooling
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/KDE/kdenlive>) · [Source 2](<https://github.com/KDE/kdenlive/blob/HEAD/README.md>) · [Source 3](<https://github.com/KDE/kdenlive/blob/HEAD/COPYING>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/KDE/kdenlive>) · [Source 2](<https://github.com/KDE/kdenlive/blob/HEAD/README.md>) · [Source 3](<https://github.com/KDE/kdenlive/blob/HEAD/COPYING>) · [Source 4](<https://kdenlive.org/download>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Apple silicon and Intel packages; macOS 14\.4\+ listed\. (2026-12-30) · [Evidence 1](<https://kdenlive.org/download>)
 
 ### [LTX\-2 / LTX\-2\.5](<https://github.com/lightricks/ltx-2>)
 
@@ -3464,7 +6994,43 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Medium \(suggested reasoning effort; not benchmarked\)
 - **Limits / check first:** Not a general cinematic character animator; complex scenes take render time\. Educational science videos and reproducible explanations\.
 - **Tags:** general, Motion graphics &amp; video, Explainer motion graphics
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ManimCommunity/manim>) · [Source 2](<https://github.com/ManimCommunity/manim/blob/HEAD/README.md>) · [Source 3](<https://github.com/ManimCommunity/manim/blob/HEAD/LICENSE>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ManimCommunity/manim>) · [Source 2](<https://github.com/ManimCommunity/manim/blob/HEAD/README.md>) · [Source 3](<https://github.com/ManimCommunity/manim/blob/HEAD/LICENSE>) · [Source 4](<https://docs.manim.community/en/stable/installation/uv.html>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · Official macOS installation and dependencies documented\. (2026-12-30) · [Evidence 1](<https://docs.manim.community/en/stable/installation/uv.html>)
+
+### [MLT Multimedia Framework](<https://github.com/mltframework/mlt>)
+
+**What it is:** repo · local · Compose timeline\-based media processing through programmable filters\.
+
+- **Setup:** Build/install MLT and compatible media dependencies\.
+- **Access and cost:** Free local code under LGPL\-2\.1; dependencies and assets may carry separate terms\.
+- **License:** LGPL\-2\.1
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Codec and plug\-in rights vary; low\-level API requires integration\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mltframework/mlt>) · [Source 2](<https://forum.shotcut.org/t/10bit-frei0r-plugin-format/51173>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.shotcut.org/t/10bit-frei0r-plugin-format/51173>)
+
+### [Nanolize](<https://github.com/nvlabs/nanolize>)
+
+**What it is:** repo · local · Explore official NVIDIA experiments in nano\-coding and procedural 3D/code\-driven video\.
+
+- **Setup:** Python3\.12 via uv, Blender4\.5 LTS, FFmpeg, bubblewrap; full harness requires suitable CUDA/Slurm infrastructure\.
+- **Access and cost:** Apache code; high GPU and model costs for full harness\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** CPU smoke tests are mocked; not evidence that full production works on modest hardware\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/NVlabs/nanolize>) · [Source 2](<https://github.com/NVlabs/nanolize/blob/HEAD/README.md>) · [Source 3](<https://github.com/NVlabs/nanolize/blob/HEAD/LICENSE>) · [Source 4](<https://news.ycombinator.com/item?id=50810048>)
+
+**Documented capabilities (missing = unknown):**
+
+- Codex workflow: **yes** · Codex plugin/skill documented (2026-12-30) · [Evidence 1](<https://github.com/NVlabs/nanolize/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=50810048>)
 
 ### [OBS Studio](<https://github.com/obsproject/obs-studio>)
 
@@ -3476,7 +7042,12 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Suggested model effort:** Low
 - **Limits / check first:** Ask consent for personal recordings, verify audio tracks and captured frame pacing; capture load can affect gameplay\.
 - **Tags:** general, Capture &amp; recording
-- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/obsproject/obs-studio>) · [Source 2](<https://github.com/obsproject/obs-studio/blob/HEAD/README.rst>) · [Source 3](<https://github.com/obsproject/obs-studio/blob/HEAD/COPYING>)
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/obsproject/obs-studio>) · [Source 2](<https://github.com/obsproject/obs-studio/blob/HEAD/README.rst>) · [Source 3](<https://github.com/obsproject/obs-studio/blob/HEAD/COPYING>) · [Source 4](<https://obsproject.com>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free and open source capture/streaming software\. (2026-12-30) · [Evidence 1](<https://obsproject.com>)
+- Mac compatibility: **yes** · Official Intel and Apple silicon macOS installers; OS requirements apply\. (2026-12-30) · [Evidence 1](<https://obsproject.com>)
 
 ### [OpenChatCut](<https://github.com/0xsline/openchatcut>)
 
@@ -3514,6 +7085,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** video &amp; editing, local, Video &amp; editing, general, Video interchange &amp; edit automation
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/AcademySoftwareFoundation/OpenTimelineIO>) · [Source 2](<https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/README.md>) · [Source 3](<https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/LICENSE.txt>) · [Source 4](<https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/HEAD/README.md>) · [Source 5](<https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/HEAD/LICENSE.txt>)
 
+### [Phase Viz](<https://github.com/7g3n/phase-viz>)
+
+**What it is:** repo · local · Build audio\-reactive 3D visualizations for user\-provided audio and export browser video\.
+
+- **Setup:** Run local browser app from repository; import your own track/artwork\.
+- **Access and cost:** Free local code under MIT; dependencies and assets may carry separate terms\.
+- **License:** MIT
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Export codec availability varies; only use licensed input audio/art\. Last repository push 2026\-11\-18\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/7g3n/phase-viz>) · [Source 2](<https://discourse.threejs.org/t/audio-reactive-3d-visualizer-three-js-web-audio-api-with-in-browser-mp4-export/92234>)
+
+**Documented capabilities (missing = unknown):**
+
+- Browser-based: **yes** · Browser runtime or web interface described by maintainers\. (2026-12-30) · [Evidence 1](<https://github.com/7g3n/phase-viz>) · [Evidence 2](<https://discourse.threejs.org/t/audio-reactive-3d-visualizer-three-js-web-audio-api-with-in-browser-mp4-export/92234>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://discourse.threejs.org/t/audio-reactive-3d-visualizer-three-js-web-audio-api-with-in-browser-mp4-export/92234>)
+
 ### [PyAV](<https://github.com/pyav-org/pyav>)
 
 **What it is:** repo · local · Python bindings for FFmpeg with explicit control over streams, packets, timestamps and frame decode\.
@@ -3550,6 +7139,26 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Video analysis
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/JuneYaooo/rea-video>) · [Source 2](<https://x.com/renproton/status/2134008163154403406>)
 
+### [Reelpack](<https://github.com/chaladshop/reelpack>)
+
+**What it is:** repo · local · Create cover frames, contact sheets, loudness and technical checks for short\-video exports\.
+
+- **Setup:** Python3\.9\+, Pillow, FFmpeg/FFprobe; pip install \. after review\.
+- **Access and cost:** Free local MIT utility; no uploads required\.
+- **License:** MIT
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Not a substitute for rights checks, editorial review or platform\-specific requirements; no reach guarantee\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, dev\-community
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/chaladshop/reelpack>) · [Source 2](<https://github.com/chaladshop/reelpack/blob/HEAD/README.md>) · [Source 3](<https://github.com/chaladshop/reelpack/blob/HEAD/LICENSE>) · [Source 4](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
+**Documented capabilities (missing = unknown):**
+
+- Free local use: **yes** · Free local core (2026-12-30) · [Evidence 1](<https://github.com/chaladshop/reelpack/blob/HEAD/README.md>)
+- Offline use: **yes** · Local source media processed without uploads/API (2026-12-30) · [Evidence 1](<https://github.com/chaladshop/reelpack/blob/HEAD/README.md>)
+- Mac compatibility: **yes** · macOS FFmpeg setup documented (2026-12-30) · [Evidence 1](<https://github.com/chaladshop/reelpack/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://dev.to/chaladshop/i-built-6-local-first-mit-agent-skills-mcp-servers-in-pure-python-zero-saas-bloat-36eh>)
+
 ### [Remotion](<https://github.com/remotion-dev/remotion>)
 
 **What it is:** repo · unknown · React/TypeScript programmatic compositions, reusable lower thirds and frame\-controlled video rendering\.
@@ -3574,6 +7183,20 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Tags:** general, Video enhancement
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/hzwer/ECCV2022-RIFE>) · [Source 2](<https://github.com/hzwer/ECCV2022-RIFE/blob/HEAD/README.md>) · [Source 3](<https://github.com/hzwer/ECCV2022-RIFE/blob/HEAD/LICENSE>)
 
+### [Shotcut](<https://github.com/mltframework/shotcut>)
+
+**What it is:** repo · local · Edit video locally; new 27\.1 alpha exposes local MCP control for undoable operations\.
+
+- **Setup:** Install stable release or isolate optional alpha preview\.
+- **Access and cost:** Free GPL editor; 27\.1 alpha features may change\.
+- **License:** GPL\-3\.0
+- **Suggested model effort:** Suggested: Medium for setup; High for complex integration and verification \(not benchmarked\)\.
+- **Limits / check first:** Vulkan/MCP is alpha December 2026; do not assume production stability\. Repository page verified; last maintenance date not independently established\.
+- **Tags:** community\-discovery, creative workflow
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/mltframework/shotcut>) · [Source 2](<https://forum.shotcut.org/t/try-out-alpha-version-26-12-26-a-preview-of-27-1/52454>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://forum.shotcut.org/t/try-out-alpha-version-26-12-26-a-preview-of-27-1/52454>)
+
 ### [video\-use](<https://github.com/browser-use/video-use>)
 
 **What it is:** repo · unknown · Helps coding agents carry out video edits through an explicit workflow\.
@@ -3597,6 +7220,24 @@ Model/effort suggestions are editorial recommendations. Costs and licenses may c
 - **Limits / check first:** Artistic texture and motion changes need frame review; no evidence restored details were real\.
 - **Tags:** general, Video enhancement
 - **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/k4yt3x/video2x>) · [Source 2](<https://github.com/k4yt3x/video2x/blob/HEAD/README.md>) · [Source 3](<https://github.com/k4yt3x/video2x/blob/HEAD/LICENSE>)
+
+### [VideoShell](<https://github.com/parzivalhack/videoshell>)
+
+**What it is:** repo · local · Replay actual terminal command output and timing into a video instead of filming a terminal window\.
+
+- **Setup:** Python3\.9\+; follow official pip install instructions, macOS source build; Bash/Zsh/PowerShell supported\.
+- **Access and cost:** Apache source; render resources separate\.
+- **License:** Apache\-2\.0
+- **Suggested model effort:** Suggested Medium for routine use; High for integration or difficult debugging\. Judgment, not benchmark\.
+- **Limits / check first:** Commands/output can leak secrets; review captures and use synthetic demos when possible\. Primary documentation reviewed; runtime and performance not independently tested\.
+- **Tags:** community, hacker\-news
+- **Primary-source evidence (2026-12-30):** [Source 1](<https://github.com/ParzivalHack/VideoShell>) · [Source 2](<https://github.com/ParzivalHack/VideoShell/blob/HEAD/README.md>) · [Source 3](<https://github.com/ParzivalHack/VideoShell/blob/HEAD/LICENSE.md>) · [Source 4](<https://news.ycombinator.com/item?id=51021839>)
+
+**Documented capabilities (missing = unknown):**
+
+- Mac compatibility: **yes** · macOS source setup documented (2026-12-30) · [Evidence 1](<https://github.com/ParzivalHack/VideoShell/blob/HEAD/README.md>)
+
+**Community discovery (not primary capability evidence):** [Discussion 1](<https://news.ycombinator.com/item?id=51021839>)
 
 ### [Wan2\.2](<https://github.com/wan-video/wan2.2>)
 
@@ -3903,7 +7544,8 @@ Primary destination checked; unreviewed detail remains unknown.
 | [Iconify](<https://github.com/iconify/iconify>) | Work with icon tooling spanning multiple icon collections\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. · MIT | Medium \(suggested reasoning effort; not benchmarked\) | Find an appropriate icon set; each collection has separate license terms\. | [Source 1](<https://github.com/iconify/iconify>) |
 | [Image to Sculpt](<https://github.com/gokayfem/image-to-sculpt>) | Experiment with iterative image\-matched editable 3D sculpts\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. Model weights, datasets and assets may have separate access and license terms\. · MIT | High \(suggested reasoning effort; not benchmarked\) | Prop asset iteration and camera\-matched comparison\. | [Source 1](<https://github.com/gokayfem/image-to-sculpt>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) |
 | [img2threejs](<https://github.com/img2threejs/img2threejs>) | Explore rebuilding a reference image as editable procedural Three\.js geometry\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. Model weights, datasets and assets may have separate access and license terms\. · Apache\-2\.0 | High \(suggested reasoning effort; not benchmarked\) | Small asset design tests; compare generated code and geometry fidelity\. | [Source 1](<https://github.com/img2threejs/img2threejs>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) |
-| [Krita](<https://github.com/kde/krita>) | Paint and animate layered illustrations in a dedicated editor\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. · GPL\-3\.0 | Medium \(suggested reasoning effort; not benchmarked\) | Original storyboards, textures and painted backgrounds\. | [Source 1](<https://github.com/KDE/krita>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) |
+| [Krita](<https://github.com/kde/krita>) | Paint and animate layered illustrations in a dedicated editor\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. · GPL\-3\.0 | Medium \(suggested reasoning effort; not benchmarked\) | Original storyboards, textures and painted backgrounds\. | [Source 1](<https://github.com/KDE/krita>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) · [Source 3](<https://krita.org/en/download>) |
+| ↳ Krita | Free local use: yes — Developer identifies free/open source application and direct installer\. ([Evidence 1](<https://krita.org/en/download>)); Mac compatibility: yes — Official macOS installer and OS requirements listed\. ([Evidence 1](<https://krita.org/en/download>)) | | | | |
 | [Lenis](<https://github.com/darkroomengineering/lenis>) | Implement fluid document scrolling in a browser\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. · MIT | Medium \(suggested reasoning effort; not benchmarked\) | Landing\-page polish with reduced\-motion support and no gameplay dependency\. | [Source 1](<https://github.com/darkroomengineering/lenis>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) |
 | [Lottie Web](<https://github.com/airbnb/lottie-web>) | Display compatible vector animations in a web interface\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. · MIT | Medium \(suggested reasoning effort; not benchmarked\) | Lightweight splash screens, menu flourishes and animated UI icons\. | [Source 1](<https://github.com/airbnb/lottie-web>) · [Source 2](<https://x.com/everyonebpup/status/2137120456121409974>) |
 | [Lucide](<https://github.com/lucide-icons/lucide>) | Use a coherent open icon set with consistent stroke and visual weight\. | Public source page; no fee to browse\. Dependencies, services and hardware may incur costs\. · Not established from repository metadata; inspect terms | Medium \(suggested reasoning effort; not benchmarked\) | Minimalist HUD and application controls\. | [Source 1](<https://github.com/lucide-icons/lucide>) |

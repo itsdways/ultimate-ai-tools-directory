@@ -2,7 +2,7 @@
 
 **Review date: December 30, 2026.** This is a bounded, original directory, not a census of every AI tool on the internet.
 
-## What this release covers
+## What the original V1 release covered
 
 - 668 reviewed source records across 12 input research batches; 580 unique public resources after canonical deduplication (547 repository links, 29 sites, 4 documentation links).
 - 297 detailed editorial profiles and 283 compact verified link-index entries, organized in 20 broad workflow categories. An incomplete field is explicitly marked unknown; an editorial profile is not an installed-product test.
@@ -28,3 +28,63 @@ Original creators retain their rights. No unlicensed code or assets, long third-
 ## Maintainability
 
 The source JSON can be updated independently of the display. When a link moves, the license changes, or metadata becomes stale, cite the new primary source in a contribution. Use the repository's schema and merge tools to avoid duplicating links across workflows. Verify high-stakes claims and security-sensitive integrations separately.
+
+## V2 community expansion and capability review
+
+**Review date: 2026-12-30.** The original release and its coverage figures above are retained as historical context.
+
+- Previous directory: 580 unique resources. This round reviewed 218 community-discovery records across 216 distinct targets. 216 new canonical resources were added; 0 targets overlapped the baseline, and 2 discovery records repeated a target within this batch.
+- Current directory: **796 resources** (763 repositories, 29 sites, 4 documentation links; 513 detailed and 283 compact; 20 categories). 20 baseline profiles gained reviewed metadata or discovery references, including 20 capability backfills.
+- 129 distinct community discovery destinations (129 exact evidence URLs) across 181 profiles. Known repeated links to the same discussion are counted once. Community mentions support discovery, not claims of popularity, approval, performance or capability.
+
+### Community source coverage
+
+| Community source | Distinct identified links |
+| --- | ---: |
+| DEV Community | 11 |
+| GitHub community | 19 |
+| Hacker News | 28 |
+| Hugging Face community | 3 |
+| Reddit | 18 |
+| blenderartists\.org | 11 |
+| community\.openai\.com | 5 |
+| discourse\.threejs\.org | 9 |
+| discuss\.huggingface\.co | 2 |
+| discuss\.pixls\.us | 3 |
+| discussions\.unity\.com | 4 |
+| forum\.audacityteam\.org | 2 |
+| forum\.godotengine\.org | 7 |
+| forum\.obsidian\.md | 5 |
+| forum\.shotcut\.org | 2 |
+
+The reviewed discovery records contain 779 distinct exact source URLs, including primary verification and secondary context. Hugging Face ecosystem references account for 63 exact URLs across 41 reviewed canonical profiles: model cards, Spaces, blogs, documentation and forum threads. Only identified discussion/discovery URLs enter the community table; official documentation or a model card is not counted as a community endorsement.
+
+### Reviewed research batches
+
+Batch figures may overlap and are not added as unique resources.
+
+| Research channel | Reviewed rows | Unique targets in batch | New relative to V1 |
+| --- | ---: | ---: | ---: |
+| Reddit | 38 | 38 | 38 |
+| Hacker News &amp; DEV | 43 | 43 | 43 |
+| Hugging Face | 41 | 41 | 41 |
+| Creative specialist forums | 39 | 39 | 39 |
+| GitHub discovery | 46 | 46 | 46 |
+| OpenAI Community &amp; Obsidian forum | 11 | 11 | 11 |
+
+### Evidence-based capability filters
+
+Positive/negative statuses require a specific primary-source link and explanatory note; missing facts are unknown. A Reddit, Hacker News, DEV or other discussion may identify a tool, but it is not sufficient primary evidence of its features or cost. The local schema validates declarations, not remote truth. Claims have individual verification dates. No compatibility, installation, performance or licensing test is inferred merely from a public repository.
+
+| Capability | Documented yes | Documented no | Unknown |
+| --- | ---: | ---: | ---: |
+| Free local use | 42 | 0 | 754 |
+| Free hosted use | 3 | 1 | 792 |
+| Offline use | 26 | 0 | 770 |
+| Mac compatibility | 78 | 2 | 716 |
+| Browser\-based | 40 | 0 | 756 |
+| Codex workflow | 64 | 0 | 732 |
+
+Free local and free hosted are distinct claims. Free local means the reviewed source explicitly establishes usable cost-free local operation (hardware, dependencies, weights and services can still cost); free hosted means an established usable free hosted tier or demo, not just a free trial. Hosted quotas, eligibility, features and prices can change: check the linked current terms before depending on them. Offline use may require initial installation/download. Mac and browser claims establish documented support, not a performance guarantee. Codex workflow means explicit documented integration or a verified Codex-specific workflow, not a general assumption that any CLI is supported.
+
+Community discoveries were individually reviewed against primary destinations before inclusion. This is a bounded review, not exhaustive coverage of any forum or model ecosystem. Original creators retain rights, costs and terms. The next review should verify stale metadata rather than fill unknown fields with guesses.

@@ -25,7 +25,33 @@ CHOICES = {
     "detail_level": {"detailed", "link-index"},
 }
 OPTIONAL = {"execution": "unknown", "verification_level": "needs-review", "detail_level": "detailed"}
-FIELDS = set(TEXT_FIELDS) | set(LIST_FIELDS) | set(OPTIONAL)
+CAPABILITY_LABELS = {
+    "free_local": "Free local use",
+    "free_hosted": "Free hosted use",
+    "offline": "Offline use",
+    "mac_compatible": "Mac compatibility",
+    "browser_based": "Browser-based",
+    "codex_compatible": "Codex workflow",
+}
+CAPABILITY_STATUSES = {"yes", "no", "unknown"}
+# Community references are discovery evidence, not authoritative capability documentation.
+SECONDARY_DISCOVERY_DOMAINS = {"reddit.com", "redd.it", "news.ycombinator.com", "dev.to", "x.com", "twitter.com"}
+DISCUSSION_HOSTS = {"blenderartists.org","discuss.pixls.us","discussions.unity.com","community.openai.com","discuss.huggingface.co","forum.obsidian.md"}
+
+def is_secondary_evidence(url: str) -> bool:
+    p=urlsplit(url)
+    host=(p.hostname or "").removeprefix("www.")
+    path=p.path.casefold()
+    if any(host==dom or host.endswith("."+dom) for dom in SECONDARY_DISCOVERY_DOMAINS):
+        return True
+    if host=="github.com":
+        return path.startswith("/trending") or "/discussions/" in path or "/issues/" in path
+    if host=="huggingface.co":
+        return "/discussions" in path or "/community" in path
+    if host in DISCUSSION_HOSTS or host.startswith(("forum.","forums.","discourse.","discuss.","discussions.","community.")):
+        return "/t/" in path or "/threads/" in path or "/topic/" in path
+    return False
+FIELDS = set(TEXT_FIELDS) | set(LIST_FIELDS) | set(OPTIONAL) | {"capabilities", "community_sources"}
 ALLOWED_REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+$")
 # Known non-repository paths on github.com.
 GITHUB_NON_REPOS = {"about", "account", "apps", "collections", "contact",
@@ -95,6 +121,70 @@ def clean_text(value: object, field: str) -> str:
     return " ".join(value.split())
 
 
+
+def normalize_capabilities(raw: object, fallback_date: str) -> dict:
+    """No absent claim becomes a positive filter match; documented claims need primary evidence."""
+    if not isinstance(raw, dict):
+        raise CatalogError("capabilities: expected an object")
+    result = {}
+    for key, item in raw.items():
+        if key not in CAPABILITY_LABELS:
+            raise CatalogError(f"capabilities: unknown key {key!r}")
+        if not isinstance(item, dict) or set(item) - {"status","note","evidence_urls","verified_date"}:
+            raise CatalogError(f"capabilities.{key}: expected status/note/evidence_urls/optional verified_date")
+        status = item.get("status")
+        if not isinstance(status,str) or status not in CAPABILITY_STATUSES:
+            raise CatalogError(f"capabilities.{key}: status must be yes, no or unknown")
+        note = clean_text(item.get("note", "Not established by a reviewed primary source." if status=="unknown" else None), f"capabilities.{key}.note")
+        refs = item.get("evidence_urls", [])
+        if not isinstance(refs,list):
+            raise CatalogError(f"capabilities.{key}.evidence_urls: expected array")
+        urls = list(dict.fromkeys(clean_url(v) for v in refs))
+        if status != "unknown" and not any(not is_secondary_evidence(url) for url in urls):
+            raise CatalogError(f"capabilities.{key}: yes/no requires at least one original project evidence URL, not only community discovery evidence")
+        checked = item.get("verified_date",fallback_date)
+        try:
+            if not isinstance(checked,str) or date.fromisoformat(checked).isoformat()!=checked:
+                raise ValueError()
+        except ValueError as exc:
+            raise CatalogError(f"capabilities.{key}.verified_date: expected YYYY-MM-DD") from exc
+        result[key] = {"status":status,"note":note,"evidence_urls":urls,"verified_date":checked}
+    return result
+
+
+def normalize_community_sources(raw: object) -> list[str]:
+    if not isinstance(raw,list):
+        raise CatalogError("community_sources: expected array of public HTTPS URLs")
+    return list(dict.fromkeys(clean_url(v) for v in raw))
+
+
+def merge_capabilities(left: dict, right: dict) -> dict:
+    """Prefer evidence over absent/unknown. Conflicting evidence becomes unknown, not guessed yes."""
+    out = {k:dict(v) for k,v in left.items()}
+    for key, b in right.items():
+        a=out.get(key)
+        if not a:
+            out[key]=dict(b)
+            continue
+        urls=list(dict.fromkeys(a["evidence_urls"]+b["evidence_urls"]))
+        checked=max(a["verified_date"],b["verified_date"])
+        conflict=(a["status"] != b["status"] and "unknown" not in (a["status"],b["status"])) or a["note"].startswith("Conflicting source evidence:") or b["note"].startswith("Conflicting source evidence:")
+        if conflict:
+            out[key]={"status":"unknown","note":"Conflicting source evidence: review the linked primary sources before relying on this capability.","evidence_urls":urls,"verified_date":checked}
+        else:
+            preferred=b if a["status"]=="unknown" and b["status"]!="unknown" else a
+            other=a if preferred is b else b
+            note=preferred["note"]
+            if preferred["status"]==other["status"] and other["note"].casefold() not in note.casefold() and len(note)+len(other["note"])<600:
+                note=note.rstrip(".")+". "+other["note"]
+            out[key]={"status":preferred["status"],"note":note,"evidence_urls":urls,"verified_date":preferred["verified_date"]}
+    return out
+
+
+def capability_status(entry: dict, key: str) -> str:
+    return entry.get("capabilities",{}).get(key,{}).get("status","unknown")
+
+
 def normalize_entry(raw: dict, *, require_primary: bool = False) -> dict:
     if not isinstance(raw, dict):
         raise CatalogError("Entry must be an object")
@@ -127,6 +217,10 @@ def normalize_entry(raw: dict, *, require_primary: bool = False) -> dict:
             if item not in vals:
                 vals.append(item)
         entry[k] = vals
+    if "capabilities" in raw:
+        entry["capabilities"] = normalize_capabilities(raw["capabilities"],entry["verified_date"])
+    if "community_sources" in raw:
+        entry["community_sources"] = normalize_community_sources(raw["community_sources"])
     if require_primary and entry["verification_level"] != "primary-verified":
         raise CatalogError("Only primary-verified entries belong in the public catalog")
     return entry
@@ -229,6 +323,10 @@ def prepare_entries(raw: object, *, assume_primary: bool = False,
             "verified_date":pick("verified_date","checked_date","date_verified",fallback=verified_date or ""),
             "execution":execution,"verification_level":verification,"detail_level":detail,
         }
+        if "capabilities" in item:
+            row["capabilities"]=item["capabilities"]
+        if "community_sources" in item:
+            row["community_sources"]=item["community_sources"]
         if not row["verified_date"]:
             raise CatalogError(f"Adapter row {i} ({name!r}): missing checked date; supply --verified-date only if this is the actual verification date")
         try:
@@ -279,12 +377,16 @@ def merge_entries(*groups: list, require_primary: bool = False) -> tuple[list[di
             else:
                 winner, other = existing, entry
             winner = dict(winner)
-            changed = [k for k in FIELDS - set(LIST_FIELDS)
+            changed = [k for k in FIELDS - set(LIST_FIELDS) - {"capabilities","community_sources"}
                        if winner.get(k) != other.get(k)]
             if changed:
                 conflicts.append(f"{key}: retained {winner['name']!r} ({winner['verification_level']}); differed: {', '.join(sorted(changed))}")
             for k in LIST_FIELDS:
                 winner[k] = list(dict.fromkeys(winner[k] + other[k]))
+            if "capabilities" in winner or "capabilities" in other:
+                winner["capabilities"]=merge_capabilities(winner.get("capabilities",{}),other.get("capabilities",{}))
+            if "community_sources" in winner or "community_sources" in other:
+                winner["community_sources"]=list(dict.fromkeys(winner.get("community_sources",[])+other.get("community_sources",[])))
             merged[key] = winner
     return sort_entries(validate_entries(list(merged.values()), require_primary=require_primary)), conflicts
 
@@ -322,6 +424,12 @@ def readme(entries: list[dict]) -> str:
         "[Open the searchable directory website](https://itsdways.github.io/ultimate-ai-tools-directory/) · [Full detailed catalog](CATALOG.md) · [Machine-readable catalog](data/catalog.json) · [Download or clone this repository and open the offline search page](index.html) · [Model and effort guide](MODEL-GUIDE.md) · [Why this exists](WHY.md) · [Sources and coverage](SOURCES.md) · [Contributing](CONTRIBUTING.md)",
         "",
         "Detailed profiles include original usage notes, setup guidance, cost/access and license metadata when verified, limitations and source references. Compact link-index records verify the public destination but intentionally leave unreviewed metadata unknown. Model-effort suggestions are **editorial recommendations**, not benchmarks or guarantees. A linked project retains its own license, costs and terms; availability may change. Primary verification means the authoritative public resource was checked, not that every product was installed or independently benchmarked.",
+        "",
+        "## Evidence-based filters",
+        "",
+        "The searchable directory distinguishes documented free local use from documented free hosted use, offline use, Mac compatibility, browser-based execution and Codex-specific workflow compatibility. A missing or inconclusive claim is **unknown**, not a negative result and not a match for a positive filter. Free source code does not establish free hosting, hardware, model weights, API use or an ongoing free plan.",
+        "",
+        "Capability counts (documented yes): " + " · ".join(f"{label}: {sum(capability_status(e,key)=='yes' for e in entries)}" for key,label in CAPABILITY_LABELS.items()) + ".",
         "",
         "## Start here",
         "",
@@ -393,6 +501,16 @@ def catalog_markdown(entries: list[dict]) -> str:
                 f"- **Primary-source evidence ({e['verified_date']}):** " + " · ".join(md_link(f"Source {i}", u) for i, u in enumerate(e["source_urls"], 1)),
                 "",
             ])
+            if e.get("capabilities"):
+                lines.extend(["**Documented capabilities (missing = unknown):**", ""])
+                for key,label in CAPABILITY_LABELS.items():
+                    claim=e["capabilities"].get(key)
+                    if not claim: continue
+                    links=" · ".join(md_link(f"Evidence {i}",u) for i,u in enumerate(claim["evidence_urls"],1))
+                    lines.append(f"- {label}: **{claim['status']}** · {md_text(claim['note'])} ({claim['verified_date']})" + (" · "+links if links else ""))
+                lines.append("")
+            if e.get("community_sources"):
+                lines.extend(["**Community discovery (not primary capability evidence):** "+" · ".join(md_link(f"Discussion {i}",u) for i,u in enumerate(e["community_sources"],1)),""])
     compact = [e for e in entries if e["detail_level"] == "link-index"]
     if compact:
         lines.extend(["# Compact verified link index", "",
@@ -402,6 +520,17 @@ def catalog_markdown(entries: list[dict]) -> str:
             for e in rows:
                 evidence = " · ".join(md_link(f"Source {i}", u) for i,u in enumerate(e["source_urls"],1))
                 lines.append(f"| {md_link(e['name'],e['url'])} | {md_text(e['use_case'])} | {md_text(e['access_cost'])} · {md_text(e['license'])} | {md_text(e['model_effort'])} | {md_text(e['limitations'])} | {evidence} |")
+                if e.get("capabilities") or e.get("community_sources"):
+                    details=[]
+                    for key,label in CAPABILITY_LABELS.items():
+                        if key not in e.get("capabilities",{}): continue
+                        claim=e["capabilities"][key]
+                        detail=label+": "+claim["status"]+" — "+md_text(claim["note"])
+                        links=" · ".join(md_link(f"Evidence {i}",u) for i,u in enumerate(claim["evidence_urls"],1))
+                        details.append(detail+(" ("+links+")" if links else ""))
+                    if e.get("community_sources"):
+                        details.append("Community discovery: "+" · ".join(md_link(f"Discussion {i}",u) for i,u in enumerate(e["community_sources"],1)))
+                    lines.append(f"| ↳ {md_text(e['name'])} | {'; '.join(details)} | | | | |")
             lines.append("")
     return "\n".join(lines)
 
